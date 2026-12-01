@@ -54,3 +54,5 @@ from master_schedules import master_schedules
 STAGES['master_schedules']=(master_schedules,True)
 from full_round import full_round
 STAGES['full_round']=(full_round,False)
+from independent_full import independent_full
+STAGES['independent_full_round']=(independent_full,False)

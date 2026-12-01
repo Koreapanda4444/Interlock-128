@@ -1,0 +1,8 @@
+{
+  "data": {
+    "independent_full_round_tests_executed": 0,
+    "missing_is_not_negative_evidence": true,
+    "reason": "no grounded registered28R hypothesis; independent28R claim validation not entered"
+  },
+  "status": "not_run_gate_unmet"
+}

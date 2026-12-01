@@ -50,3 +50,7 @@ if(BUILD_TESTING)
   add_test(NAME phase2_full_round_gates COMMAND ${Python3_EXECUTABLE}
       ${CMAKE_CURRENT_SOURCE_DIR}/research/phase2/test_gates.py)
 endif()
+if(BUILD_TESTING)
+  add_test(NAME phase2_independent_predicates COMMAND ${Python3_EXECUTABLE}
+      ${CMAKE_CURRENT_SOURCE_DIR}/research/phase2/test_independent.py)
+endif()
