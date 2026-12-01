@@ -1,0 +1,67 @@
+{
+  "metrics": {
+    "blocks": 983040,
+    "master_key_expansions": 15,
+    "requests": 15,
+    "wall_seconds": 0.5163969489997271
+  },
+  "rows": [
+    {
+      "blocks_per_sample": 65536,
+      "elapsed_seconds": [
+        0.023603460000003906,
+        0.02069670700007009,
+        0.01762136300021666
+      ],
+      "median_blocks_per_second": 3166494.070761018,
+      "output_sha256": "8d54cd1cf656c9ad7391e91e81c3be3201d92d46931ef6b1d92a61cfe3693988",
+      "rounds": 4
+    },
+    {
+      "blocks_per_sample": 65536,
+      "elapsed_seconds": [
+        0.01650775099983548,
+        0.020024351000074603,
+        0.017611993999935294
+      ],
+      "median_blocks_per_second": 3721100.5182173452,
+      "output_sha256": "f5fef29fa403a24b7125e0ac28a65f448e6bb7f5c2b9c117eb2f81b013f9698d",
+      "rounds": 5
+    },
+    {
+      "blocks_per_sample": 65536,
+      "elapsed_seconds": [
+        0.020306633000018337,
+        0.026084880999860616,
+        0.01888993800002936
+      ],
+      "median_blocks_per_second": 3227319.861443343,
+      "output_sha256": "9861f8d34a01152ea049b1116b420be5cb5001649e63a5a2739e55b7c099d3c2",
+      "rounds": 6
+    },
+    {
+      "blocks_per_sample": 65536,
+      "elapsed_seconds": [
+        0.027177617999996073,
+        0.02490835399999014,
+        0.026687302000027557
+      ],
+      "median_blocks_per_second": 2455699.718163055,
+      "output_sha256": "41aa5858fa9a35bdda09c90d8686e622a091210c3d87af9063fe2a1991a4ebe0",
+      "rounds": 8
+    },
+    {
+      "blocks_per_sample": 65536,
+      "elapsed_seconds": [
+        0.08914357200001177,
+        0.08663598799989813,
+        0.08065107400011584
+      ],
+      "median_blocks_per_second": 756452.3878930896,
+      "output_sha256": "0b353b128ba6650e11b357ba61c68fb5c96f39be750c804d7ebf96143657b388",
+      "rounds": 28
+    }
+  ],
+  "scope": "private schedule-reusing batch oracle; includes Python spawn and binary I/O, excludes data generation",
+  "status": "complete"
+}
