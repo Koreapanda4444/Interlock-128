@@ -30,3 +30,5 @@ def model_validation(ctx):
     ctx.deadline.remaining();result=check(ctx.args.driver);ctx.deadline.remaining();ctx.accept('exact-model-values')
     return result
 STAGES['model']=(model_validation,True)
+from witness import cross_validate
+STAGES['witnesses']=(cross_validate,True)
