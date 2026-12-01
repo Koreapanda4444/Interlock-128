@@ -1,0 +1,77 @@
+{
+  "A_valid_quartets": 16384,
+  "B_keys": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "B_valid_quartets": 16384,
+  "alpha_words": [
+    1,
+    0,
+    0,
+    0
+  ],
+  "beta_words": [
+    67127297,
+    0,
+    0,
+    0
+  ],
+  "candidate_rule": "highest positive-success nonzero round; then highest rate, ties smallest key",
+  "degenerate_rule": "discard quartets with any repeated point among four plaintexts; separately count",
+  "discovery_attempts_per_key": 1024,
+  "discovery_family": 56,
+  "duplicate_rule": "discard every quartet with any ciphertext query shared with any other issued query; no hidden dedup",
+  "id": "P2-BOOM-v1",
+  "keys": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "minimum_success_probability": 0.000244140625,
+  "null_conditional_probability": "1/(2^128-3), conditioned on four distinct queries/points",
+  "oracle_model": "chosen plaintext AND chosen ciphertext (encryption + decryption)",
+  "planning_note": "rare-event-specific threshold registered before any boomerang data; exact binomial power required; not the .02 bit-bias threshold",
+  "replication_keys": [
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "revision": 1,
+  "rounds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8
+  ],
+  "success": "D(E(p)^beta) XOR D(E(p^alpha)^beta) == alpha with four distinct points",
+  "validation_max_attempts": 32768
+}
