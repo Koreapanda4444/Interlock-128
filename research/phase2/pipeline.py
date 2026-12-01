@@ -38,3 +38,5 @@ from differential import discovery
 STAGES['differential']=(discovery,True)
 from validate_differential import validate as validate_differential
 STAGES['differential_validation']=(validate_differential,True)
+from integral import integral
+STAGES['integral']=(integral,True)

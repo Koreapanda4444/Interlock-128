@@ -1,0 +1,538 @@
+{
+  "data": {
+    "all_keys_or_all_basepoints_proved": false,
+    "conditional_groups_entered": 0,
+    "encrypted_blocks": 139264,
+    "exploratory_validation": [],
+    "groups": [
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 4,
+        "structure": {
+          "bits": 4,
+          "id": 0,
+          "word": 0
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 4,
+        "structure": {
+          "bits": 8,
+          "id": 1,
+          "word": 0
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 4,
+        "structure": {
+          "bits": 4,
+          "id": 2,
+          "word": 1
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 4,
+        "structure": {
+          "bits": 8,
+          "id": 3,
+          "word": 1
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 4,
+        "structure": {
+          "bits": 4,
+          "id": 4,
+          "word": 2
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 4,
+        "structure": {
+          "bits": 8,
+          "id": 5,
+          "word": 2
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 4,
+        "structure": {
+          "bits": 4,
+          "id": 6,
+          "word": 3
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 4,
+        "structure": {
+          "bits": 8,
+          "id": 7,
+          "word": 3
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 5,
+        "structure": {
+          "bits": 4,
+          "id": 0,
+          "word": 0
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 5,
+        "structure": {
+          "bits": 8,
+          "id": 1,
+          "word": 0
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 5,
+        "structure": {
+          "bits": 4,
+          "id": 2,
+          "word": 1
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 5,
+        "structure": {
+          "bits": 8,
+          "id": 3,
+          "word": 1
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 5,
+        "structure": {
+          "bits": 4,
+          "id": 4,
+          "word": 2
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 5,
+        "structure": {
+          "bits": 8,
+          "id": 5,
+          "word": 2
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 5,
+        "structure": {
+          "bits": 4,
+          "id": 6,
+          "word": 3
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 5,
+        "structure": {
+          "bits": 8,
+          "id": 7,
+          "word": 3
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 6,
+        "structure": {
+          "bits": 4,
+          "id": 0,
+          "word": 0
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 6,
+        "structure": {
+          "bits": 8,
+          "id": 1,
+          "word": 0
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 6,
+        "structure": {
+          "bits": 4,
+          "id": 2,
+          "word": 1
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 6,
+        "structure": {
+          "bits": 8,
+          "id": 3,
+          "word": 1
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 6,
+        "structure": {
+          "bits": 4,
+          "id": 4,
+          "word": 2
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 6,
+        "structure": {
+          "bits": 8,
+          "id": 5,
+          "word": 2
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 6,
+        "structure": {
+          "bits": 4,
+          "id": 6,
+          "word": 3
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 6,
+        "structure": {
+          "bits": 8,
+          "id": 7,
+          "word": 3
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 8,
+        "structure": {
+          "bits": 4,
+          "id": 0,
+          "word": 0
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 8,
+        "structure": {
+          "bits": 8,
+          "id": 1,
+          "word": 0
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 8,
+        "structure": {
+          "bits": 4,
+          "id": 2,
+          "word": 1
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 8,
+        "structure": {
+          "bits": 8,
+          "id": 3,
+          "word": 1
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 8,
+        "structure": {
+          "bits": 4,
+          "id": 4,
+          "word": 2
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 8,
+        "structure": {
+          "bits": 8,
+          "id": 5,
+          "word": 2
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 8,
+        "structure": {
+          "bits": 4,
+          "id": 6,
+          "word": 3
+        }
+      },
+      {
+        "bits_zero_in_every_sampled_xor": "00000000000000000000000000000000",
+        "discovery_cohorts": 32,
+        "rounds": 8,
+        "structure": {
+          "bits": 8,
+          "id": 7,
+          "word": 3
+        }
+      }
+    ],
+    "identity_controls": [
+      {
+        "base_index": 0,
+        "input_sha256": "56394ccf716efcfaf9215e8796a33fe3ca71a1009fd234cdd28932a18293b8e5",
+        "key_index": 0,
+        "n": 16,
+        "output_sha256": "56394ccf716efcfaf9215e8796a33fe3ca71a1009fd234cdd28932a18293b8e5",
+        "rounds": 0,
+        "structure": {
+          "bits": 4,
+          "id": 0,
+          "word": 0
+        },
+        "sum_words_mod2_32": [
+          277394296,
+          3440328176,
+          1241906752,
+          684050352
+        ],
+        "xor_words": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "base_index": 0,
+        "input_sha256": "78f4fea056b934401e35bb75b4f8ccf909014a3f0083c59737d52bd44c723ff5",
+        "key_index": 0,
+        "n": 256,
+        "output_sha256": "78f4fea056b934401e35bb75b4f8ccf909014a3f0083c59737d52bd44c723ff5",
+        "rounds": 0,
+        "structure": {
+          "bits": 8,
+          "id": 1,
+          "word": 0
+        },
+        "sum_words_mod2_32": [
+          3937501056,
+          4099451904,
+          1749263872,
+          1800734976
+        ],
+        "xor_words": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "base_index": 0,
+        "input_sha256": "954268835e06df990a9385e3976b2b49f06da2b95bf9f229633f9f4b614b1b6c",
+        "key_index": 0,
+        "n": 16,
+        "output_sha256": "954268835e06df990a9385e3976b2b49f06da2b95bf9f229633f9f4b614b1b6c",
+        "rounds": 0,
+        "structure": {
+          "bits": 4,
+          "id": 2,
+          "word": 1
+        },
+        "sum_words_mod2_32": [
+          3672000656,
+          3722473848,
+          3260414064,
+          1003485152
+        ],
+        "xor_words": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "base_index": 0,
+        "input_sha256": "dd14ff625a8e2a181f40791e69e3c572c79cd5a63da0a9c3681ed4a8a29848a0",
+        "key_index": 0,
+        "n": 256,
+        "output_sha256": "dd14ff625a8e2a181f40791e69e3c572c79cd5a63da0a9c3681ed4a8a29848a0",
+        "rounds": 0,
+        "structure": {
+          "bits": 8,
+          "id": 3,
+          "word": 1
+        },
+        "sum_words_mod2_32": [
+          1673762304,
+          1099071360,
+          2774918912,
+          3460440064
+        ],
+        "xor_words": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "base_index": 0,
+        "input_sha256": "b4c44711d4f27dac11d4f7ea8eaebffc5ec9bb2f33a6a95bff695a0bdae7651a",
+        "key_index": 0,
+        "n": 16,
+        "output_sha256": "b4c44711d4f27dac11d4f7ea8eaebffc5ec9bb2f33a6a95bff695a0bdae7651a",
+        "rounds": 0,
+        "structure": {
+          "bits": 4,
+          "id": 4,
+          "word": 2
+        },
+        "sum_words_mod2_32": [
+          1892251856,
+          1404184064,
+          3336862328,
+          2082986480
+        ],
+        "xor_words": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "base_index": 0,
+        "input_sha256": "eed927c0b055f58dafa2516aff07b49714f9ae131d230fa01c47703b3eaee308",
+        "key_index": 0,
+        "n": 256,
+        "output_sha256": "eed927c0b055f58dafa2516aff07b49714f9ae131d230fa01c47703b3eaee308",
+        "rounds": 0,
+        "structure": {
+          "bits": 8,
+          "id": 5,
+          "word": 2
+        },
+        "sum_words_mod2_32": [
+          4173140736,
+          1367572992,
+          289374080,
+          1746199040
+        ],
+        "xor_words": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "base_index": 0,
+        "input_sha256": "d7d8cdb775c66dd172da5f91beeb9f2ec8d23a1f099ff912090ad1141fc23d70",
+        "key_index": 0,
+        "n": 16,
+        "output_sha256": "d7d8cdb775c66dd172da5f91beeb9f2ec8d23a1f099ff912090ad1141fc23d70",
+        "rounds": 0,
+        "structure": {
+          "bits": 4,
+          "id": 6,
+          "word": 3
+        },
+        "sum_words_mod2_32": [
+          3407329072,
+          3629064960,
+          281404896,
+          3555885432
+        ],
+        "xor_words": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "base_index": 0,
+        "input_sha256": "0e42aa5a2c383602cfe6d03eff41f18ec24d388bd39c0ab759a32fc2d221db49",
+        "key_index": 0,
+        "n": 256,
+        "output_sha256": "0e42aa5a2c383602cfe6d03eff41f18ec24d388bd39c0ab759a32fc2d221db49",
+        "rounds": 0,
+        "structure": {
+          "bits": 8,
+          "id": 7,
+          "word": 3
+        },
+        "sum_words_mod2_32": [
+          912079360,
+          1641162752,
+          289373440,
+          1478000512
+        ],
+        "xor_words": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "inference": "exact exhaustions of named structures only; no simultaneous statistical claim",
+    "raw_file": "/workspace/scratch/9d53c7de70ec/Interlock/build-phase2/p13/integral-structures.jsonl",
+    "raw_sha256": "cfd6083ea546504cadd4311e756fca8e8bedd8eb29ae464cb5d02d1e65bcacbc",
+    "registration_sha256": "a1bdc770d186efed62e8047fd5c3e4a91ccdea66286de51960f5934f44f88587",
+    "structures_exhausted": 1024
+  },
+  "status": "complete"
+}
