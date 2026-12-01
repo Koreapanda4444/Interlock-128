@@ -52,3 +52,5 @@ from subkey import subkey
 STAGES['subkey']=(subkey,True)
 from master_schedules import master_schedules
 STAGES['master_schedules']=(master_schedules,True)
+from full_round import full_round
+STAGES['full_round']=(full_round,False)

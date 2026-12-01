@@ -23,8 +23,8 @@
 | 17 | `feat: construct bounded boomerang experiments` | 완료 | `5c897d46b11baf10049abae1119a137f72a506c0` / CCA 정역 quartet·퇴화/중복 query 제외/비용분리·0R대조·1/2/3R 독립E/D검사·Sbox BCT전수; 0/1/2/3/4/5/6/8R 각8키×1024시도·희귀성공률 임계값 사전등록
 | 18 | `test: verify boomerang and subkey-recovery candidates` | 완료 | `f980ef6cf2f1ffe26e56aae28bc7ddb37d748f6d` / 2R CCA A1/B16/복제8 재현·2R k3 후보필터/다중차분32키32비트복구·정보경계 검증; CI 중간실행 누적 제한은 별도fix
 | 19 | `docs: compare attack families and search gaps` | 완료 | `4ce6c899e940c994e5d04f138f905bd73e628487` / 차분/적분/선형/CCA boomerang/1R·2R확장서브키의 가정·질의·결과 비교; 새2R결과/전체trail-hull·관련키·4R+복구 공백과28R미연결 구분
-| 20 | `feat: validate candidates with master-key schedules` | 완료 | 32마스터키112워드 C/Python/BV확장 대조 및8prefix actual/free 동치·SAT8개 실제SHAKE 키0실현·56개2R서브키target 재확인; 자유키 일반실현성/독립SHAKE provider 주장 없음
-| 21 | `feat: evaluate registered full-round hypotheses` | 대기 | — |
+| 20 | `feat: validate candidates with master-key schedules` | 완료 | `510306e9a886c710d80789cd2e46a30e72b19f03` / 32마스터키112워드 C/Python/BV확장 대조 및8prefix actual/free 동치·SAT8개 실제SHAKE 키0실현·56개2R서브키target 재확인; 자유키 일반실현성/독립SHAKE provider 주장 없음
+| 21 | `feat: evaluate registered full-round hypotheses` | 완료 | 8R의독립A/B관심효과+적용가능구조근거 gate 평가·pinned/저라운드/미확증거부 대조; 후보없음으로28R가설0·not_run_gate_unmet, 전라운드음성/안전성 주장 안함
 | 22 | `test: independently validate full-round findings` | 대기 | — |
 | 23 | `feat: estimate attack time data and memory costs` | 대기 | — |
 | 24 | `docs: record negative and unresolved findings` | 대기 | — |

@@ -1,0 +1,37 @@
+{
+  "data": {
+    "full_round_hypotheses_executed": 0,
+    "full_round_negative_result": false,
+    "full_round_safety_proof": false,
+    "qualifications": [
+      {
+        "eligible": false,
+        "family": "differential",
+        "id": "differential:3",
+        "scope": "only this registered mask/relation; requires an unpinned exact free-key8R relation plus independent A/B effect",
+        "source_rounds": 8,
+        "statistical_gate": false,
+        "structural_basis": []
+      },
+      {
+        "eligible": false,
+        "family": "linear",
+        "id": "linear:3",
+        "scope": "only this registered mask/relation; requires an unpinned exact free-key8R relation plus independent A/B effect",
+        "source_rounds": 8,
+        "statistical_gate": false,
+        "structural_basis": []
+      },
+      {
+        "eligible": false,
+        "id": "boomerang",
+        "reason": "no structurally established8R quartet candidate; a2R CCA success cannot be extended by assumption",
+        "source_rounds": 2,
+        "statistical_gate": false
+      }
+    ],
+    "reason": "\uc804\ub77c\uc6b4\ub4dc \uc5f0\uacb0 \ud6c4\ubcf4 \ubbf8\ud655\ubcf4",
+    "registry_sha256": "1217f53b3de2933c3725adadd6a015a8b5116311a2143cac523982f370df3811"
+  },
+  "status": "not_run_gate_unmet"
+}

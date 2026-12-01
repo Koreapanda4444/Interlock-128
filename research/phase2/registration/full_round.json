@@ -1,0 +1,30 @@
+{
+  "controls_are_separate": "28R KAT/prefix/schedule controls are not cryptanalytic hypothesis tests",
+  "decision": "No8R candidate passed both independently reproduced interest-effect and an applicable structural relation. Do not run random28R sweeps.",
+  "discovery_keys": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "discovery_n": 1024,
+  "hypotheses": [],
+  "id": "P2-FULL-v1",
+  "independent_keys": [
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "independent_n": 16384,
+  "registration_timing": "after reduced-round A/B and model results, before any28R hypothesis data",
+  "revision": 1
+}
