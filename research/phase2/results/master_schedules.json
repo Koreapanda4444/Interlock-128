@@ -1,0 +1,216 @@
+{
+  "data": {
+    "SAT_witnesses_concretely_realized": [
+      {
+        "all112_words_realized": true,
+        "concrete_master_index": 0,
+        "original_key_model": "free_subkeys",
+        "query_id": "P2-IMP-v1-r4-free_subkeys",
+        "scope": "this extracted witness, not every free-key solution"
+      },
+      {
+        "all112_words_realized": true,
+        "concrete_master_index": 0,
+        "original_key_model": "fixed_master",
+        "query_id": "P2-IMP-v1-r4-fixed_master",
+        "scope": "this extracted witness, not every free-key solution"
+      },
+      {
+        "all112_words_realized": true,
+        "concrete_master_index": 0,
+        "original_key_model": "free_subkeys",
+        "query_id": "P2-IMP-v1-r5-free_subkeys",
+        "scope": "this extracted witness, not every free-key solution"
+      },
+      {
+        "all112_words_realized": true,
+        "concrete_master_index": 0,
+        "original_key_model": "fixed_master",
+        "query_id": "P2-IMP-v1-r5-fixed_master",
+        "scope": "this extracted witness, not every free-key solution"
+      },
+      {
+        "all112_words_realized": true,
+        "concrete_master_index": 0,
+        "original_key_model": "free_subkeys",
+        "query_id": "P2-IMP-v1-r6-free_subkeys",
+        "scope": "this extracted witness, not every free-key solution"
+      },
+      {
+        "all112_words_realized": true,
+        "concrete_master_index": 0,
+        "original_key_model": "fixed_master",
+        "query_id": "P2-IMP-v1-r6-fixed_master",
+        "scope": "this extracted witness, not every free-key solution"
+      },
+      {
+        "all112_words_realized": true,
+        "concrete_master_index": 0,
+        "original_key_model": "free_subkeys",
+        "query_id": "P2-IMP-v1-r8-free_subkeys",
+        "scope": "this extracted witness, not every free-key solution"
+      },
+      {
+        "all112_words_realized": true,
+        "concrete_master_index": 0,
+        "original_key_model": "fixed_master",
+        "query_id": "P2-IMP-v1-r8-fixed_master",
+        "scope": "this extracted witness, not every free-key solution"
+      }
+    ],
+    "actual_master_schedules": [
+      {
+        "key_index": 0,
+        "schedule448_sha256": "2ad7fab299365974983b69ce19c74f1a4d1db751f4457e0ae70f7fe898a05575"
+      },
+      {
+        "key_index": 1,
+        "schedule448_sha256": "2cc4845114474446caa4f581a80e2fc61e04f6de13842497ea4ca925269b6c8c"
+      },
+      {
+        "key_index": 2,
+        "schedule448_sha256": "1f5f2c3f0edb085944fa065f025dd3f3eac3cdb39bcb596825705a8c4d64dca7"
+      },
+      {
+        "key_index": 3,
+        "schedule448_sha256": "6a22f1bea5d3eaa1682f3935a3795f856d30af87a90d76f5747d8265ded12e2e"
+      },
+      {
+        "key_index": 4,
+        "schedule448_sha256": "216a388716c249e27e4809ee53e53af87b6ee1f290785dd855e6edf698cda2b7"
+      },
+      {
+        "key_index": 5,
+        "schedule448_sha256": "95e9376e3d816d2f7fa9abdd31a54a06c2f8b96fde892e22b63c2f8ca18abd30"
+      },
+      {
+        "key_index": 6,
+        "schedule448_sha256": "7c1064f7118eca63aae327bc4e8cafb0ad54d58130ad0ce0cb750b4cf2da9d6d"
+      },
+      {
+        "key_index": 7,
+        "schedule448_sha256": "7c4a7fe1a3154d919b442832759f15065ad47ce45fa30e9c226a9c3972029ccb"
+      },
+      {
+        "key_index": 8,
+        "schedule448_sha256": "86dcecc0ef7fd68124a395ca44e808e0c3abcfc2e7aaae998232cd028e542dae"
+      },
+      {
+        "key_index": 9,
+        "schedule448_sha256": "ed1bf5240c302e957ef69732ea67662278c2173711e9f2ae6de4cd9c221adbe2"
+      },
+      {
+        "key_index": 10,
+        "schedule448_sha256": "ea3738de0d8e5b73cff9b751d36929f0b9e028237c505e1931dface460190a78"
+      },
+      {
+        "key_index": 11,
+        "schedule448_sha256": "7639b2af4cb32f611cb3dd0ff8374b2b05e0be02994561f92b9eff9a2c750777"
+      },
+      {
+        "key_index": 12,
+        "schedule448_sha256": "8eacdc439207892ebb6e14ae788127306b0f552a7922a12d85d40d091888b6d4"
+      },
+      {
+        "key_index": 13,
+        "schedule448_sha256": "6e93c4745960c8fe26624fb382672e951434a2c3f70c61318491910b1dabf6bf"
+      },
+      {
+        "key_index": 14,
+        "schedule448_sha256": "d87a41e3ecd76eafc94a39224c05258468fbf7ee40cf55e458cfd1217454d00a"
+      },
+      {
+        "key_index": 15,
+        "schedule448_sha256": "0c7c26cf6404a528dbe62036c33dc99116285bb49303155a9e00f81b59f7b15c"
+      },
+      {
+        "key_index": 16,
+        "schedule448_sha256": "5fa6f0f97bc56164b59c1ce019d036b655d02a3c95cfa6eb534e75498dbf4e9f"
+      },
+      {
+        "key_index": 17,
+        "schedule448_sha256": "c97f1c7ae370ace02ea35fcebb6c1b0a073b762864bd9db902e10257d3838a25"
+      },
+      {
+        "key_index": 18,
+        "schedule448_sha256": "c180d83734c0c65005b82447eb5a9742142fa2fd8dd1666290047309d189a632"
+      },
+      {
+        "key_index": 19,
+        "schedule448_sha256": "5bdf4c76a7e59d913f139a48e1f05ef9b9c97ea46cea62f304a3e3e428f0c6e8"
+      },
+      {
+        "key_index": 20,
+        "schedule448_sha256": "aa36aefbf02e863413f4dba99e0ef976b413f91d96e1e991f26fc69aef40407a"
+      },
+      {
+        "key_index": 21,
+        "schedule448_sha256": "5b8391f139ef34e67668b719c72381dbe4ae22e90023103a3cb01b2d83aa0b8f"
+      },
+      {
+        "key_index": 22,
+        "schedule448_sha256": "7b95d953281e4dd34973cb6edbe114d43af6edf975cffd3c7befc72af1547dbd"
+      },
+      {
+        "key_index": 23,
+        "schedule448_sha256": "8f8b4debe6d74e49c04b1db2577ebf91156d7abbb76b0068758fe7782ec2c9f0"
+      },
+      {
+        "key_index": 24,
+        "schedule448_sha256": "c6e3f0a1ea431c1fd6f53c794ebf455c52202c8917f2cd94365c796595b15a07"
+      },
+      {
+        "key_index": 25,
+        "schedule448_sha256": "ceb38c46dcfd8ac803b2ac620e812be4091e8d0f7a2bbe98210988344968df6b"
+      },
+      {
+        "key_index": 26,
+        "schedule448_sha256": "72bd79715822e2e59b0bd4ea6446ee6906b197760d9ada0080c40f9ea30aaa17"
+      },
+      {
+        "key_index": 27,
+        "schedule448_sha256": "978109241652f486e4a21043ed5d31bfb569f13b3787bbe2b15751a974608d6b"
+      },
+      {
+        "key_index": 28,
+        "schedule448_sha256": "6b32f638ba3d8b1a6d00d3b4458d60e14797086284472ed7aa53a89908816f5f"
+      },
+      {
+        "key_index": 29,
+        "schedule448_sha256": "41059cda96ef87eb5acc909ad1353606c2a76d089771f137e467ddd99593c034"
+      },
+      {
+        "key_index": 30,
+        "schedule448_sha256": "0ac3ad533dcb6f58b2d90a9e2bafa76febb4ff53aad4e03b5e157685b4ad04ca"
+      },
+      {
+        "key_index": 31,
+        "schedule448_sha256": "a4924d4fb60a7576acaaa2f97767cdb30f8117ed8dd23bd095d8e8ecba4288f4"
+      }
+    ],
+    "independent_SHAKE_provider_claim": false,
+    "legacy_C_schedule_requests": 32,
+    "matched_prefixes_per_key": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      28
+    ],
+    "protected_baseline": {
+      "baseline_commit": "0df38076c5eb682e1dac1685cdfb8e4a176986d1",
+      "first_phase_recorded_stages": 6,
+      "protected_files": 53,
+      "results_are_historical_not_new_runs": true,
+      "status": "passed"
+    },
+    "scope": "concrete actual master schedule realization; no related-master-key model or SHAKE inversion",
+    "status": "complete",
+    "subkey_case_targets_rechecked": 56,
+    "symbolic_SHAKE_model": false
+  },
+  "status": "complete"
+}

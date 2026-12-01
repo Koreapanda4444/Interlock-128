@@ -50,3 +50,5 @@ from validate_boomerang import validate_boomerang
 STAGES['boomerang_validation']=(validate_boomerang,False)
 from subkey import subkey
 STAGES['subkey']=(subkey,True)
+from master_schedules import master_schedules
+STAGES['master_schedules']=(master_schedules,True)
