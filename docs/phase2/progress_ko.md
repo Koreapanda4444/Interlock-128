@@ -14,8 +14,8 @@
 | 08 | `feat: probe bounded impossible differentials` | 완료 | `8954ea4de659c712c1e1604ff61761c2de9c88df` / 정확 반례존재12질의: 2R/3R 자유/고정키 UNSAT4개·4/5/6/8R 실제구체 반례 SAT8개 C/Python재실행; SMT원문압축/hash·가정·solver버전·증명checker미실행 보존
 | 09 | `docs: report exact-model assumptions and limits` | 완료 | `2b143504d214e28201e2895a87cea1cb26e6d9b4` / 자유/고정 master 양화범위·2/3R 조건부 UNSAT·4~8R pinned SAT의 존재반례 해석·실제4R PC/key 예시·proof checker 미실행 및 공백 명시; SMT 압축/hash 복원 확인
 | 10 | `feat: register multibit differential families` | 완료 | `c41145a16decd94e6f27b8f79992e298dba25d7c` / 중복없는134차분·166사건·711808가설·동률/선정/A/B규칙을 표본 전 JSON 고정; 직렬화·정확 귀무확률·가설/도메인namespace 검사
-| 11 | `feat: search bounded differential candidates` | 완료 | 4/5/6/8R×134차분×8키×1024쌍=4390912쌍·711808사건가설 전부 탐색/Holm·원시계수 hash·라운드별후보4개 고정; 반복 원시계수/선정 동일·166사건/unsigned-zero 회귀
-| 12 | `test: reproduce differential candidates independently` | 대기 | — |
+| 11 | `feat: search bounded differential candidates` | 완료 | `308892f1bfe8fc11dbccd9aa3017d62ce00bf0ef` / 4/5/6/8R×134차분×8키×1024쌍=4390912쌍·711808사건가설 전부 탐색/Holm·원시계수 hash·라운드별후보4개 고정; 반복 원시계수/선정 동일·166사건/unsigned-zero 회귀
+| 12 | `test: reproduce differential candidates independently` | 완료 | 후보4개고정 A4×16384·B64×16384 분리·사전 power/Holm·평문겹침0·새key/표본검증·원시hash검사; 관심효과 재현없음, 복제gate미진입; 약키/반대상관 부호 단위대조
 | 13 | `feat: probe small integral structures` | 대기 | — |
 | 14 | `docs: classify differential and integral evidence` | 대기 | — |
 | 15 | `feat: screen registered linear masks` | 대기 | — |
