@@ -1,5 +1,4 @@
 {
-  "analysis_source_sha256": "3b95e959eb88b0909a6516163925f75ef77eeec045f65e5cf319aea1ae87dc80",
   "data": {
     "attack_targets": [
       {
@@ -22,9 +21,9 @@
         "keys_tested": 24,
         "memory": "input PC payload plus at most128 nibble candidates and32 inverse rows; Python object/RSS overhead not equal to packed state",
         "offline_filter_seconds": {
-          "max": 0.0011276660006842576,
-          "median": 0.0007405199999084289,
-          "min": 0.0006404959995052195
+          "max": 0.0021928779997324455,
+          "median": 0.0008577194998906634,
+          "min": 0.0006076909994590096
         },
         "precomputation": "public32x32 GF(2) inverse,128packed bytes; S/Si tables16packed bytes; no key-specific precomputation",
         "remaining_word_candidates_min_max": [
@@ -54,9 +53,9 @@
         "keys_tested": 32,
         "memory": "input PC payload plus at most128 nibble candidates and32 inverse rows; Python object/RSS overhead not equal to packed state",
         "offline_filter_seconds": {
-          "max": 0.0024170659999072086,
-          "median": 0.0019380544999876292,
-          "min": 0.0017751360001057037
+          "max": 0.00616090899984556,
+          "median": 0.0024524105006094032,
+          "min": 0.0017818199994508177
         },
         "precomputation": "public32x32 GF(2) inverse,128packed bytes; S/Si tables16packed bytes; no key-specific precomputation",
         "remaining_word_candidates_min_max": [
@@ -248,18 +247,17 @@
     },
     "runtime": {
       "batch_metrics_scope": "pipeline-owned adapters include spawn/I/O; separate model/unit-test adapters and legacy schedule requests are not folded into this counter",
-      "elapsed_at_analysis_seconds": 64.601999,
+      "elapsed_at_analysis_seconds": 69.28529383900059,
       "not_estimated_from_product_core_benchmark": true,
       "pipeline_batch_oracle_metrics": {
         "blocks": 14218961,
         "master_key_expansions": 6045,
         "requests": 6332,
-        "wall_seconds": 28.501613205021386
+        "wall_seconds": 29.63282739405713
       },
       "total_wall_time_scope": "supervisor includes model generation, solver, replay, aggregation and child processes; final supervisor JSON is authoritative"
     },
     "solver_queries_in_search": 14
   },
-  "input_report_sha256": "b6940f6f97d1f1d640bf1d130e4676f4b23dd7da1cc98f4fc9e4a9acd191bb35",
   "status": "complete"
 }

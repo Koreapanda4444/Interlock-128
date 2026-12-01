@@ -8,18 +8,18 @@
 
 | 라운드 | 키 모델 | 결과 | 양화/고정 범위 | solver 전체초 |
 | ---: | --- | --- | --- | ---: |
-| 2 | free_subkeys | unsat | 모든 평문·동일 자유 서브키 | 0.275 |
-| 2 | fixed_master | unsat | 모든 평문·고정 SHAKE 키0 | 0.283 |
-| 3 | free_subkeys | unsat | 모든 평문·동일 자유 서브키 | 0.257 |
-| 3 | fixed_master | unsat | 모든 평문·고정 SHAKE 키0 | 0.253 |
-| 4 | free_subkeys | sat | 구체 평문·일정에 고정한 존재 반례 | 0.462 |
-| 4 | fixed_master | sat | 구체 평문·일정에 고정한 존재 반례 | 0.657 |
-| 5 | free_subkeys | sat | 구체 평문·일정에 고정한 존재 반례 | 1.047 |
-| 5 | fixed_master | sat | 구체 평문·일정에 고정한 존재 반례 | 0.871 |
-| 6 | free_subkeys | sat | 구체 평문·일정에 고정한 존재 반례 | 0.852 |
-| 6 | fixed_master | sat | 구체 평문·일정에 고정한 존재 반례 | 0.987 |
-| 8 | free_subkeys | sat | 구체 평문·일정에 고정한 존재 반례 | 1.452 |
-| 8 | fixed_master | sat | 구체 평문·일정에 고정한 존재 반례 | 1.588 |
+| 2 | free_subkeys | unsat | 모든 평문·동일 자유 서브키 | 0.303 |
+| 2 | fixed_master | unsat | 모든 평문·고정 SHAKE 키0 | 0.230 |
+| 3 | free_subkeys | unsat | 모든 평문·동일 자유 서브키 | 0.268 |
+| 3 | fixed_master | unsat | 모든 평문·고정 SHAKE 키0 | 0.334 |
+| 4 | free_subkeys | sat | 구체 평문·일정에 고정한 존재 반례 | 0.553 |
+| 4 | fixed_master | sat | 구체 평문·일정에 고정한 존재 반례 | 0.496 |
+| 5 | free_subkeys | sat | 구체 평문·일정에 고정한 존재 반례 | 0.786 |
+| 5 | fixed_master | sat | 구체 평문·일정에 고정한 존재 반례 | 0.638 |
+| 6 | free_subkeys | sat | 구체 평문·일정에 고정한 존재 반례 | 0.769 |
+| 6 | fixed_master | sat | 구체 평문·일정에 고정한 존재 반례 | 0.724 |
+| 8 | free_subkeys | sat | 구체 평문·일정에 고정한 존재 반례 | 2.011 |
+| 8 | fixed_master | sat | 구체 평문·일정에 고정한 존재 반례 | 1.474 |
 
 2R/3R 자유 서브키 모델의 UNSAT은 인코딩과 solver가 건전하다는 조건에서 모든 평문과 동일 자유 서브키에 대해 해당 반례가 없다는 결과다. 실제 SHAKE 일정은 이 집합에 포함된다. 고정 마스터키 결과는 등록한 키0에 한정하며 SHAKE 자체를 기호적으로 풀거나 모든 마스터키를 열거한 결과가 아니다.3R의0비트는 별도로 도출한 지원집합 상계와도 일치한다.
 

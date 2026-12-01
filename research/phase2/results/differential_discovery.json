@@ -5,13 +5,13 @@
     "discovery_is_exploratory": true,
     "familywise_holm_rejections": 0,
     "frozen_before_validation": true,
-    "generator_binding": "163b44998cbba663cd42180cb5a31d86ede9645c592284542779f52ff1b45641",
+    "generator_binding": "a4847859f6a30ab5d966eafc7cdb3447b1230a1c18af041a878e71400aadbc3a",
     "hypotheses": 711808,
     "minimum_effect_planned_for_confirmation": 0.02,
     "pairs": 4390912,
     "planned_rows": 4288,
     "profile": "full",
-    "raw_count_file": "/workspace/scratch/9d53c7de70ec/Interlock/build-phase2/p11-final/differential-counts.jsonl",
+    "raw_count_file": "/workspace/scratch/9d53c7de70ec/Interlock/build-phase2/final-full-before25/differential-counts.jsonl",
     "raw_count_sha256": "a79e929edbabddb1a84b70c2d18c319583c48333bd464538ffe9d25d341b07c1",
     "registration_sha256": "c056348ebe4cfc172493dfa8602b2d75f4e9ea97786c32b5c4683371b1490b5a",
     "selected_candidates": [
@@ -42,7 +42,7 @@
         },
         "input_sha256": "9212e0c89cf5004a3bace81fc51eeb10dd1c8e6abe4718526a3d93ec656e8a9b",
         "n": 1024,
-        "raw_p": 4.198184920102427e-06,
+        "raw_p": 4.198184920102428e-06,
         "rounds": 4
       },
       {
@@ -72,7 +72,7 @@
         },
         "input_sha256": "5e5418b53d226a59737093b8db2dec18b93bea4620b9357357ba39418836b270",
         "n": 1024,
-        "raw_p": 2.2788200245018114e-06,
+        "raw_p": 2.2788200245018123e-06,
         "rounds": 5
       },
       {
@@ -102,7 +102,7 @@
         },
         "input_sha256": "bf9b6d4561bfac07166ca9ea043b401caaeb162f5a8600c779c3bc1b988e51b9",
         "n": 1024,
-        "raw_p": 4.198184920102427e-06,
+        "raw_p": 4.198184920102428e-06,
         "rounds": 6
       },
       {
@@ -136,7 +136,7 @@
         "rounds": 8
       }
     ],
-    "selected_sha256": "28afacc8eaf30553eaececbbcc0c11946e27ad3f4687203068954e0aa1a9a7f7"
+    "selected_sha256": "475b657e6cc66916578946bdb9cb9d7ccf2aadd774740b056e73c826dd7c2228"
   },
   "status": "complete"
 }

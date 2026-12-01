@@ -58,7 +58,7 @@
             "encrypt_block_queries": 128,
             "input_sha256": "b808f4937796742acbfc80ddcd1e097054008b9f3d7901d429f3cfdc20fafd91",
             "key_index": 0,
-            "offline_seconds": 0.000721212999906129,
+            "offline_seconds": 0.0009878649998427136,
             "output_sha256": "1c743d8f6a139077915d3ca804ddd9a76d2e5d925bc62c8bf292488a68c305e4",
             "result": {
               "Sbox_evaluations": 8976,
@@ -168,7 +168,7 @@
             "encrypt_block_queries": 128,
             "input_sha256": "fc37d1db9974d039013075ed0ec46ee2d928d6cf03b9ffee6d6a35491d8c64d6",
             "key_index": 1,
-            "offline_seconds": 0.0006326139996417623,
+            "offline_seconds": 0.0021928779997324455,
             "output_sha256": "6849eb71b33d0a651e600096fb7caf5a5fb9b9cb06d9dc78d1ad8548c20cb6ea",
             "result": {
               "Sbox_evaluations": 8968,
@@ -278,7 +278,7 @@
             "encrypt_block_queries": 128,
             "input_sha256": "eb1f3da90fe0f13d8c353d7a49b7d27182f522b8876bcf74a70a62c9b1d46c16",
             "key_index": 2,
-            "offline_seconds": 0.0010266660001434502,
+            "offline_seconds": 0.0009033090000230004,
             "output_sha256": "db7fcb2547cbd2ec4042ddc494b4a036e83552983abc084641e81dff63ac01b2",
             "result": {
               "Sbox_evaluations": 8974,
@@ -388,7 +388,7 @@
             "encrypt_block_queries": 128,
             "input_sha256": "3515f52ccd1c14efce8d98c6b38d3d8847a2f5658e5e335615300a97c56adac4",
             "key_index": 3,
-            "offline_seconds": 0.0007970819997353829,
+            "offline_seconds": 0.0007712030001130188,
             "output_sha256": "443a58ce1eb583fbea9c08c7b12040c09dc2cb7e1f80a5d78188daca438b5b73",
             "result": {
               "Sbox_evaluations": 8964,
@@ -498,7 +498,7 @@
             "encrypt_block_queries": 128,
             "input_sha256": "037e3c3d4017186030c7b4a863d7253908010adad3138da397c03029edc5e4d6",
             "key_index": 4,
-            "offline_seconds": 0.000805845999821031,
+            "offline_seconds": 0.0015782319997015293,
             "output_sha256": "db803192493482d9526b23dd39cea1a695d3d298c1b32a38cdd6489721c4b9cc",
             "result": {
               "Sbox_evaluations": 9000,
@@ -608,7 +608,7 @@
             "encrypt_block_queries": 128,
             "input_sha256": "1ad3e7b35eacb682e4efa6187638cd1ef99b29a2c37819b01ca469ba2616369e",
             "key_index": 5,
-            "offline_seconds": 0.000665029999709077,
+            "offline_seconds": 0.001155198000560631,
             "output_sha256": "e3fd3d88c81036c1600f2a971787fe76e21ce0e5213fddc0c50685062772fdff",
             "result": {
               "Sbox_evaluations": 8976,
@@ -718,7 +718,7 @@
             "encrypt_block_queries": 128,
             "input_sha256": "7917a7d361321927249054da39cd1a99c58b1049f47f819f4aa2af39b73362ab",
             "key_index": 6,
-            "offline_seconds": 0.0006453699998019147,
+            "offline_seconds": 0.00060805400062236,
             "output_sha256": "af57a529421e759d74ac37fcb0f4385c1bec64a21a3a2e34ef4a2f81b2ff445f",
             "result": {
               "Sbox_evaluations": 8976,
@@ -828,7 +828,7 @@
             "encrypt_block_queries": 128,
             "input_sha256": "007d8f2d68dcb2d7c9cd31e347a045fc0d32a6440cbd32ebedf3c873604fd781",
             "key_index": 7,
-            "offline_seconds": 0.0006631010001001414,
+            "offline_seconds": 0.0006881439994685934,
             "output_sha256": "55a707345ac4d269c974cd571f89c9e45d107aebf32de2e9d667241f26d7abbb",
             "result": {
               "Sbox_evaluations": 9032,
@@ -938,7 +938,7 @@
             "encrypt_block_queries": 128,
             "input_sha256": "11745fb86e78a37417f0243a7a5e53e3ac52d3ba11cde55670322f063bb3bbb1",
             "key_index": 8,
-            "offline_seconds": 0.0006656759996985784,
+            "offline_seconds": 0.0009125979995587841,
             "output_sha256": "0d928a4c4f198e19bbe90b8ba26ab17437f232d555008ca51994aa1b64314ca7",
             "result": {
               "Sbox_evaluations": 9030,
@@ -1048,7 +1048,7 @@
             "encrypt_block_queries": 128,
             "input_sha256": "0c73a33e4dd49fffa0fe86592321a9d4fcddff0ecfaabecb4d0beeddc5446525",
             "key_index": 9,
-            "offline_seconds": 0.0006961730000512034,
+            "offline_seconds": 0.0007840799999030423,
             "output_sha256": "a7d7081ad0f4d8b1d8312a83997f0734042f1ea7196e7de2b46eaa8d3b4f6a6a",
             "result": {
               "Sbox_evaluations": 9026,
@@ -1158,7 +1158,7 @@
             "encrypt_block_queries": 128,
             "input_sha256": "d757c6b4cfdbc5c876d51702b70f252959d482f2f082e0d519ec8bd46754d317",
             "key_index": 10,
-            "offline_seconds": 0.0007163740001487895,
+            "offline_seconds": 0.0018446480007696664,
             "output_sha256": "e0124659baa171ebb517c077d33eeb7f145b67c7508517142c5e0f783487bae4",
             "result": {
               "Sbox_evaluations": 8980,
@@ -1268,7 +1268,7 @@
             "encrypt_block_queries": 128,
             "input_sha256": "009049c365a164f6abfb8d05af61c7b225d2dbce51ffad3f675fa30f2d660fb7",
             "key_index": 11,
-            "offline_seconds": 0.0006700409999211843,
+            "offline_seconds": 0.0006472260001828545,
             "output_sha256": "2af86f05f2347ecded194b13f0ed83f59c9ae04cce8b1548418a44503ef34aeb",
             "result": {
               "Sbox_evaluations": 9088,
@@ -1378,7 +1378,7 @@
             "encrypt_block_queries": 128,
             "input_sha256": "4b91c01819494d50ccfe79448c7837a833b00f3711f6a4e1cdbbef3fa009db86",
             "key_index": 12,
-            "offline_seconds": 0.0006238020000637334,
+            "offline_seconds": 0.0008546589997422416,
             "output_sha256": "e923cbc0f63977a3a9666456b6ef83b0bde2c48deae321d03536b85fb06f0cdd",
             "result": {
               "Sbox_evaluations": 9000,
@@ -1488,7 +1488,7 @@
             "encrypt_block_queries": 128,
             "input_sha256": "1e31fe895ac4ae04c6dbb621a40e80e6790dcfdb304b3bfe90ff9297bd5627e7",
             "key_index": 13,
-            "offline_seconds": 0.0007207419998849218,
+            "offline_seconds": 0.0011226299993722932,
             "output_sha256": "d4ce893b064b696d0ec5a0b07eb2afe4ca0b18f2c1e3431da8bcaee83f10d566",
             "result": {
               "Sbox_evaluations": 8968,
@@ -1598,7 +1598,7 @@
             "encrypt_block_queries": 128,
             "input_sha256": "1fd68d5308cc2af15efdb9a46cedd6db8cbd973f55775d0c23d2bc41fef82290",
             "key_index": 14,
-            "offline_seconds": 0.0007080659997882321,
+            "offline_seconds": 0.0008644660001664306,
             "output_sha256": "0e212a607f3575634840fc805680a0ab1a2e28b6c16f7c1a385030c1c8da44a8",
             "result": {
               "Sbox_evaluations": 9030,
@@ -1708,7 +1708,7 @@
             "encrypt_block_queries": 128,
             "input_sha256": "db3c58ab52bdfc916f9f10e82ec04f6ecd14d375a2eca5dffeda45a418d8d418",
             "key_index": 15,
-            "offline_seconds": 0.000676354999995965,
+            "offline_seconds": 0.0008607800000390853,
             "output_sha256": "5b8c8972b334185272885212f4f9d9b641b61d872f66df34e43c3b4dc4dd2115",
             "result": {
               "Sbox_evaluations": 8972,
@@ -1818,7 +1818,7 @@
             "encrypt_block_queries": 128,
             "input_sha256": "57724669304f9ab42a671090b6a3031f805755ab44d70094f9abfd44b17d62de",
             "key_index": 16,
-            "offline_seconds": 0.0006475790000877168,
+            "offline_seconds": 0.0006076909994590096,
             "output_sha256": "f69729b24d0a69a1d09bc6145580b875a684760375d3d3d7dea38012d5d9280d",
             "result": {
               "Sbox_evaluations": 8960,
@@ -1928,7 +1928,7 @@
             "encrypt_block_queries": 128,
             "input_sha256": "1cb1cc89d666f88573fe188acb88d023b79fec5a80cf6dc8477a89f9fcd5f996",
             "key_index": 17,
-            "offline_seconds": 0.0007711920002293482,
+            "offline_seconds": 0.000767399000324076,
             "output_sha256": "72b0d06e037683acfe24c58a8660788f1323d028bbd900995bcac31d1250a0ba",
             "result": {
               "Sbox_evaluations": 8980,
@@ -2038,7 +2038,7 @@
             "encrypt_block_queries": 128,
             "input_sha256": "d5160811f8e396d87c828ff2df31c1aa01690a0d75076ad8c83dff00529979af",
             "key_index": 18,
-            "offline_seconds": 0.0007331910001084907,
+            "offline_seconds": 0.0008541489996787277,
             "output_sha256": "86e4902b7b2ebab7b618224ea7e55abb1e3a7c3aa7ca434a54a6bdee7cee996c",
             "result": {
               "Sbox_evaluations": 8984,
@@ -2148,7 +2148,7 @@
             "encrypt_block_queries": 128,
             "input_sha256": "9a0f1273e060fb07b916625052f9822ab674121069c1fce0dc88c38a42a90ae0",
             "key_index": 19,
-            "offline_seconds": 0.0006236849999368133,
+            "offline_seconds": 0.0011059709995606681,
             "output_sha256": "e43906d3d88cd03ac41339d7f680551a53247463edbf01c89850d5aa0051ec33",
             "result": {
               "Sbox_evaluations": 8988,
@@ -2258,7 +2258,7 @@
             "encrypt_block_queries": 128,
             "input_sha256": "7c9475e5a4368ee736de008eca170c31936da09bb94cbadf5ce492f78b0db218",
             "key_index": 20,
-            "offline_seconds": 0.0007176959998105303,
+            "offline_seconds": 0.00114564999967115,
             "output_sha256": "f20637d4790f02bc9dec9fb338b227a14baaaaa6b6d3ecf75262184fbe5da7ee",
             "result": {
               "Sbox_evaluations": 9080,
@@ -2368,7 +2368,7 @@
             "encrypt_block_queries": 128,
             "input_sha256": "94c8253673abd2c45075ed3a971c2c1e26a094d48b4a126e3a7e8959e636d039",
             "key_index": 21,
-            "offline_seconds": 0.0006825179998486419,
+            "offline_seconds": 0.0006524469999931171,
             "output_sha256": "053e23bf4f55ed19936d34881f2d25648ddf091939c7d3f918fb521d67b9247a",
             "result": {
               "Sbox_evaluations": 8980,
@@ -2478,7 +2478,7 @@
             "encrypt_block_queries": 128,
             "input_sha256": "0cf0a987c01f78ad0ebbec95f7a626ff5585b0d13c98de31fa8fcd4048104809",
             "key_index": 22,
-            "offline_seconds": 0.0006342579999909503,
+            "offline_seconds": 0.0006796689995098859,
             "output_sha256": "7135717e9ebf33a252325f17a847daff70bfbcd71f224ae9369d8fff85b13808",
             "result": {
               "Sbox_evaluations": 8966,
@@ -2588,7 +2588,7 @@
             "encrypt_block_queries": 128,
             "input_sha256": "ba913b0f02e6ab0897bdbb4cc46e6f7546f65caa27397b1d5568b1d3450502d4",
             "key_index": 23,
-            "offline_seconds": 0.0008073240001067461,
+            "offline_seconds": 0.0006844150002507376,
             "output_sha256": "21a9210e374e071f2d566638fdf5c8a634108dfd23289d291db63e598ef495c4",
             "result": {
               "Sbox_evaluations": 8980,
@@ -2706,7 +2706,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "3d6bbdd6642157b905cac40f28fc62f391c0d6f81979f012b4ed98e43ded43f5",
             "key_index": 0,
-            "offline_seconds": 0.0019627339997896343,
+            "offline_seconds": 0.0017818199994508177,
             "output_sha256": "be5b7b2c89885f4f88a91ed7fbc60d2a489df14d4a8d857702baf39dc7e2eb6b",
             "result": {
               "Sbox_evaluations": 10406,
@@ -2760,7 +2760,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "f8bdaf5eb3be276b758b4f9311269d8c4989c2694df3cd8560360c8f54ccfc8e",
             "key_index": 1,
-            "offline_seconds": 0.0017509230001451215,
+            "offline_seconds": 0.001989652999327518,
             "output_sha256": "b218c0ac1aef593c85f5c31f276ebd10d56d28338772647129d32f34f23e8651",
             "result": {
               "Sbox_evaluations": 10356,
@@ -2814,7 +2814,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "77ff9adc5aada34116277d7746981acf5e07edc09ba5646a1bf9d9560a8027f4",
             "key_index": 2,
-            "offline_seconds": 0.0019492609999360866,
+            "offline_seconds": 0.002333591000024171,
             "output_sha256": "9cac925a6e15c476cba6837020bac7ce46c1eed52ebd53b8527faf565603268d",
             "result": {
               "Sbox_evaluations": 10394,
@@ -2868,7 +2868,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "c218a418c9451e281554a036e63b31a39b1ea954f75b15b1ada014bdacf04046",
             "key_index": 3,
-            "offline_seconds": 0.0018438689999129565,
+            "offline_seconds": 0.002622482000333548,
             "output_sha256": "13a9d85f2d908a834122d9b0e4b71bafd38bd7a88d2d3bda6183ca90e899f6a7",
             "result": {
               "Sbox_evaluations": 10550,
@@ -2922,7 +2922,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "0b4fd3b44efeb011573484a2a869024e230e39aad77cc19ac34c1271d6863575",
             "key_index": 4,
-            "offline_seconds": 0.002781271999992896,
+            "offline_seconds": 0.0043822710003951215,
             "output_sha256": "5e585f706caedcb3f5868fed211d2799d6715668712a7953164640a9b10ead28",
             "result": {
               "Sbox_evaluations": 10508,
@@ -2976,7 +2976,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "54138a9ef398f3d649d31d6b008dfff3fc7f1fa2972a2081bd152cabfc114832",
             "key_index": 5,
-            "offline_seconds": 0.002308776000063517,
+            "offline_seconds": 0.0021311290001904126,
             "output_sha256": "99916f10b5ee39c85becf0fbb04d4b09003571f1a2d889cb98b2717d9144f7e1",
             "result": {
               "Sbox_evaluations": 10366,
@@ -3030,7 +3030,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "33443b44efaf4eb3487dd2999f0208a29d1fb6ca4cc7d42642fa3038e8560aa9",
             "key_index": 6,
-            "offline_seconds": 0.002214699000433029,
+            "offline_seconds": 0.004990246000488696,
             "output_sha256": "96451d277917de1a72417401afed3dcdfa752a5daa018667bd8f8d0b51ddfe55",
             "result": {
               "Sbox_evaluations": 10560,
@@ -3084,7 +3084,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "210ac86ffd02324250efcd9d2a478d2a2e48adf04a172d70ced0ab9a4afba3f0",
             "key_index": 7,
-            "offline_seconds": 0.0019828560002679296,
+            "offline_seconds": 0.0022063490005166386,
             "output_sha256": "e3e3ad82db0536c0c62092a7a2f8ec53a6ea2df2e921f1485860c55eb3124042",
             "result": {
               "Sbox_evaluations": 10424,
@@ -3138,7 +3138,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "be1e9d56756df8410c1b09a9203da40591961896cde8e7f10583c319bf27be71",
             "key_index": 8,
-            "offline_seconds": 0.0019327089999023883,
+            "offline_seconds": 0.0028251630001250305,
             "output_sha256": "5bb647ec56672ddc100e45f887ac8382ed61def51d2d20a4a6128e3e186e0c84",
             "result": {
               "Sbox_evaluations": 10644,
@@ -3192,7 +3192,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "2666321f139bc6a66c3bf5d1ecf8ac7b5b09f796b0d82fd22eba64e42364fc1e",
             "key_index": 9,
-            "offline_seconds": 0.001900541999930283,
+            "offline_seconds": 0.002674981999916781,
             "output_sha256": "b51947b92290f77c313fc854d8633773cfc28e8fd45af57d1357abdcd3e5325c",
             "result": {
               "Sbox_evaluations": 10502,
@@ -3246,7 +3246,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "a576699c0112fdcb7e65e94f6434d541ad66c235c8a150b3a096b27c39addd5a",
             "key_index": 10,
-            "offline_seconds": 0.0019272690001344017,
+            "offline_seconds": 0.0017910130000018398,
             "output_sha256": "0a9d09b5a21795154180717468e4c9011a048ba9db0d0750a747e1408817ed0e",
             "result": {
               "Sbox_evaluations": 10448,
@@ -3300,7 +3300,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "ad4f849410ffa4e6cf97f7081e00a487acb9f170111282f352ed6fad94a7bc56",
             "key_index": 11,
-            "offline_seconds": 0.0022217400000954513,
+            "offline_seconds": 0.001907839999148564,
             "output_sha256": "3794de9559fa1909d7dd22f79a0292bc648dabac60fe63b0827298bc8b412ddb",
             "result": {
               "Sbox_evaluations": 10422,
@@ -3354,7 +3354,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "18d55cf910aa0dcaff38cdeb19bde66355d970f82e5cfeee6e5168ee7d8ea5a3",
             "key_index": 12,
-            "offline_seconds": 0.0020494310001595295,
+            "offline_seconds": 0.0021819040002810652,
             "output_sha256": "e7a9ad7b12a5709ed331b28acec9e24d7d41b30c7f6afa819ff12fd0e965c6cc",
             "result": {
               "Sbox_evaluations": 10454,
@@ -3408,7 +3408,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "689349d93b7776b35af6f3f685053c1e11669c08b33c22cb1a2d7f9d1b9bd5be",
             "key_index": 13,
-            "offline_seconds": 0.0021617910001623386,
+            "offline_seconds": 0.003892968999934965,
             "output_sha256": "4a63ca8e5e916c521537233b61e6277e67d3e62c95a80e3563bda8f47eaca213",
             "result": {
               "Sbox_evaluations": 10512,
@@ -3462,7 +3462,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "3351f0ecd3cf6be79b45b57caa4badcaf881116bc46b32f19b74a1cfd3a3573b",
             "key_index": 14,
-            "offline_seconds": 0.002336522999939916,
+            "offline_seconds": 0.00616090899984556,
             "output_sha256": "b3a492fe0b7808ab51d03f5bdf70035ac2c26220f6641cd6b597f3c3d12b52b4",
             "result": {
               "Sbox_evaluations": 10394,
@@ -3516,7 +3516,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "47b7f73389c45f8dbb330fa91612751bf6985f2d1280a5080e085247770db1ce",
             "key_index": 15,
-            "offline_seconds": 0.0018555550000201038,
+            "offline_seconds": 0.0027883290003956063,
             "output_sha256": "fc06433d8c530265b02bc81d119d8a564dc518c1da4fe3ad00bcc216be39ada6",
             "result": {
               "Sbox_evaluations": 10530,
@@ -3570,7 +3570,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "2cf32b3bb5de94095b1f5c70c1c452b31fbbc05c558a556c86da8f82eb32ded5",
             "key_index": 16,
-            "offline_seconds": 0.001864646999820252,
+            "offline_seconds": 0.002865471999939473,
             "output_sha256": "0bd7d03334786bb89c5553c7012fa5576aad27c41a4f9263333a04770c6d185b",
             "result": {
               "Sbox_evaluations": 10438,
@@ -3624,7 +3624,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "5f7c7f8f17dc0ecd49f45f8a49fa8d20976e2eccd11ef3476a9ebc3dd308d020",
             "key_index": 17,
-            "offline_seconds": 0.001993479000248044,
+            "offline_seconds": 0.0023950890008563874,
             "output_sha256": "51bf5c4ed7c173b6a877d952ae01aa3d6fbb2028f6164bd7bfa48887d4bd7bc5",
             "result": {
               "Sbox_evaluations": 10368,
@@ -3678,7 +3678,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "2bb4e6929c91576eb2315c8af24f3d99736bd1168a0a57128000d8ab1018a8e8",
             "key_index": 18,
-            "offline_seconds": 0.001964972000223497,
+            "offline_seconds": 0.0019940660004067468,
             "output_sha256": "1532ff9b8f5cd7f4c71f84a71ea1c6d13b12cc1362b2b41afe97758072118412",
             "result": {
               "Sbox_evaluations": 10398,
@@ -3732,7 +3732,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "90fdfb8ce799303c8c669b69a6451fc679c73e2c903e73b011d38ccb379c2cac",
             "key_index": 19,
-            "offline_seconds": 0.001871633000064321,
+            "offline_seconds": 0.0019360629994480405,
             "output_sha256": "c574e33822e0f021a010a50bc9da6d49379ccc95628339da121a082af2f30140",
             "result": {
               "Sbox_evaluations": 10378,
@@ -3786,7 +3786,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "29ececdf7b9c9886d09e3305a3fd8fcc5c3f548c05eceda5dddbd721e1664958",
             "key_index": 20,
-            "offline_seconds": 0.0018278769998687494,
+            "offline_seconds": 0.002590898000562447,
             "output_sha256": "32c8943a654073044ad613b3490c9e5b6e85f9135ec72556f4dd8ca1ef7b528f",
             "result": {
               "Sbox_evaluations": 10518,
@@ -3840,7 +3840,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "5c04d90b52e741b5597ef57585bcf30901bc28894f9716543f1a2e5d2c960641",
             "key_index": 21,
-            "offline_seconds": 0.0019942470003115886,
+            "offline_seconds": 0.0042931849993692595,
             "output_sha256": "10aa4b8104047bd5bd9ddb30244563242491a1b65539298b254628f7c5720ba9",
             "result": {
               "Sbox_evaluations": 10446,
@@ -3894,7 +3894,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "5a7c672762fe4eb2caaaeb112d970e4c601c907fe69ff75838f3f11650e4b39e",
             "key_index": 22,
-            "offline_seconds": 0.001807224000003771,
+            "offline_seconds": 0.002276461000292329,
             "output_sha256": "a04854caaf6decade904994bfdb87641115ad9c56f04f86dd462f52bad564192",
             "result": {
               "Sbox_evaluations": 10564,
@@ -3948,7 +3948,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "5b58407058e416f36f85a03e52e9b975de756ddb2c90cce0b248ec3ce326e632",
             "key_index": 23,
-            "offline_seconds": 0.0018873359999815875,
+            "offline_seconds": 0.002516023000680434,
             "output_sha256": "9b95d3191774784f4b1c1e09e11ae4f6a175491b4b8179116315513db013dfaa",
             "result": {
               "Sbox_evaluations": 10464,
@@ -4002,7 +4002,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "0e070364a59afaf531592a442a8f9d2c8b7711186c1cbb4362c76c1b1e049f86",
             "key_index": 24,
-            "offline_seconds": 0.0019514270002218836,
+            "offline_seconds": 0.004418728999553423,
             "output_sha256": "f77e83b34ccc4fb31308f339c152637588b9eaf5821221963c8333e2e691d1ef",
             "result": {
               "Sbox_evaluations": 10396,
@@ -4056,7 +4056,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "6db6e67f0e879bcbaecdbb10085f7df7b3fef1ebd9e2b96ce594187c6c35d704",
             "key_index": 25,
-            "offline_seconds": 0.0018142180001632369,
+            "offline_seconds": 0.0021841339994352893,
             "output_sha256": "171fb0fae72b3605daf1858918b5d58a33e5219f7f5471be190ec64abae7d8fb",
             "result": {
               "Sbox_evaluations": 10474,
@@ -4110,7 +4110,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "40029d32b31e4e5971f8e3304e274a83efa77ecd0deed5297abe8f6723030b3e",
             "key_index": 26,
-            "offline_seconds": 0.0018270529999426799,
+            "offline_seconds": 0.0022304530002656975,
             "output_sha256": "13b4fb9e3c4893f9fb1933e9b27bec17ad1f4e4aa6f60f2136f4798f6f4a2e97",
             "result": {
               "Sbox_evaluations": 10402,
@@ -4164,7 +4164,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "b6b916c6db7f8269672e62a74b91bf7719a2d4c71d1654d2e4ba4abf1c7adebf",
             "key_index": 27,
-            "offline_seconds": 0.0018485960003999935,
+            "offline_seconds": 0.0020634740003515617,
             "output_sha256": "98f267ae16d6f81a677e3f3a9e3f3d8c1b06c9aba4be3cf250f50038ef8762b1",
             "result": {
               "Sbox_evaluations": 10394,
@@ -4218,7 +4218,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "a6675970924f0cac79da85adc9e22c1c224f52efb4c88b11ccba9198482d1d6e",
             "key_index": 28,
-            "offline_seconds": 0.0019421970000621513,
+            "offline_seconds": 0.002509732000362419,
             "output_sha256": "13ca6e7dcc7a47d8e61d7f387fc26bc1069f0ab4f65167169f6e673fdaa02220",
             "result": {
               "Sbox_evaluations": 10372,
@@ -4272,7 +4272,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "ac090579cea683dad043042e378dadd6d2320b5097078b7b527a6fb080a701e9",
             "key_index": 29,
-            "offline_seconds": 0.002260342000226956,
+            "offline_seconds": 0.002172649000385718,
             "output_sha256": "f95ec701dd9b6a611e430089bb4b33582661cc9ed1e3b401634ad3971039eb9b",
             "result": {
               "Sbox_evaluations": 10378,
@@ -4326,7 +4326,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "446e599d6b67ef9380eb893d26018ba4370b86640925bf91c782a5d9695fa2ef",
             "key_index": 30,
-            "offline_seconds": 0.001884826999685174,
+            "offline_seconds": 0.0028266719991734135,
             "output_sha256": "b99129646284e48e9b2ad23df5a6138758fc4085deaa94fe289daefaf6479d33",
             "result": {
               "Sbox_evaluations": 10448,
@@ -4380,7 +4380,7 @@
             "encrypt_block_queries": 512,
             "input_sha256": "c1c9dd983dac62b920f32f06b3e4a7a8f7e8ebf8d66d9538c09f05d6710b73ee",
             "key_index": 31,
-            "offline_seconds": 0.0021432869998534443,
+            "offline_seconds": 0.0058711359997687396,
             "output_sha256": "f073d5f9644a9da34951c01ac4006d588cce6e0a88d68f4c27e4e931b20f1d40",
             "result": {
               "Sbox_evaluations": 10502,

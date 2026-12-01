@@ -26,13 +26,15 @@
 | 20 | `feat: validate candidates with master-key schedules` | 완료 | `510306e9a886c710d80789cd2e46a30e72b19f03` / 32마스터키112워드 C/Python/BV확장 대조 및8prefix actual/free 동치·SAT8개 실제SHAKE 키0실현·56개2R서브키target 재확인; 자유키 일반실현성/독립SHAKE provider 주장 없음
 | 21 | `feat: evaluate registered full-round hypotheses` | 완료 | `1f2c17b2bfda5cb5266ef747c6e7cedf98c0316c` / 8R의독립A/B관심효과+적용가능구조근거 gate 평가·pinned/저라운드/미확증거부 대조; 후보없음으로28R가설0·not_run_gate_unmet, 전라운드음성/안전성 주장 안함
 | 22 | `test: independently validate full-round findings` | 완료 | `beeb4693e7ebde2067fc36c4e98bfdcc06f1e095` / 조건부 새키/새자료28R 전블록 독립Python/별도scalar사건·power/Holm 검증경로 구현; 166+55독립predicate 대조·실제후보없음 분기0검사로 기록, 성공/음성 미계수
-| 23 | `feat: estimate attack time data and memory costs` | 완료 | `094d199b100eb56fec90b4e5dc76c093e782959e` / 실제 공격질의/후보상자/오프라인/전처리/메모리 분리 완료; 추가fix는 이전선정질의 포함 귀무상계와 실패JSON 보강·최종재실행 예정
-| 24 | `docs: record negative and unresolved findings` | 완료 | 검출/관심효과 미재현·탐색 검정력 한계·적분 표본관측·boomerang3R+성공0·unknown/timeout/조건부미진입·28R미검사를 기계판정/한국어로 분리
-| 25 | `docs: write phase-two cryptanalysis report` | 대기 | — |
+| 23 | `feat: estimate attack time data and memory costs` | 완료 | `094d199b100eb56fec90b4e5dc76c093e782959e` / 실제 공격질의/후보상자/오프라인/전처리/메모리 분리 완료; 추가fix는 이전선정질의 포함 귀무상계와 실패JSON 보강·최종 full 재실행 완료: 원시계수·복구·독립검증 동일
+| 24 | `docs: record negative and unresolved findings` | 완료 | `aae79aca32ce1a3386cf862a5d9f0ee0e2b0333a` / 검출/관심효과 미재현·탐색 검정력 한계·적분 표본관측·boomerang3R+성공0·unknown/timeout/조건부미진입·28R미검사를 기계판정/한국어로 분리
+| 25 | `docs: write phase-two cryptanalysis report` | 완료 | 18단계 full과 보수적 상계 재실행·원시계수/복구/CCA 관측 동일 확인; 통합 한국어 보고서·실행명령·재귀hash/단계추적·축소공격과28R미검사 구분
 | 26 | `test: verify phase-two clean-checkout acceptance` | 대기 | — |
 
 추가 수정: 중간 커밋마다 쌓이는 CI가 최종 인수를 지연하지 않도록 두 workflow를 workflow/ref별 최신 실행으로 제한했다. 대체된 실행의 cancelled는 코드 실패나 성공으로 세지 않는다. 이 수정은 제품/연구 수식을 바꾸지 않는다.
 
-CI 자원 제한 수정 SHA: `0ec920b204874dad91c338627a39ba970adfdd78`. 계획26개 외 추가fix1개이며 대체된 중간 CI와 최종 CI를 구분한다.
+CI 자원 제한 수정 SHA: `0ec920b204874dad91c338627a39ba970adfdd78`. 계획26개 외 추가fix이며 대체된 중간 CI와 최종 CI를 구분한다.
 
 추가 수정: 후보선정의 이전 질의까지 보수적 TV 상계에 포함했다. 전체 등록 질의상한2^28을 oracle에서 제한하고 검정력에도 같은 보정을 적용했다. 임계값을 완화하지 않으며 최종 full에서 원래 계수·독립검증 결과를 재현 확인한다. 초기화 전 worker 실패의 JSON 상태도 failed로 보존한다.
+
+통계 상계 보강 SHA: `262d3b407f6fd88d51d6e19cda9f07f3d4e7ce63`. 계획26개 외 추가fix는 총2개다.

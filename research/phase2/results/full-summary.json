@@ -1,0 +1,592 @@
+{
+  "comparison_scope": "observations exclude explicitly listed local timings, paths, solver serialization and provenance; source/binary/original-stage hashes are preserved separately",
+  "conditional_not_run": [
+    "full_round",
+    "independent_full_round"
+  ],
+  "evidence_packager_sha256": "373ab529788d7514206229e9f1c959b75a76a24af36263f2f6b5546e363b1f37",
+  "findings": {
+    "boomerang_discovery": [
+      {
+        "attempts": 8192,
+        "rounds": 0,
+        "successes": 8192
+      },
+      {
+        "attempts": 8192,
+        "rounds": 1,
+        "successes": 8192
+      },
+      {
+        "attempts": 8192,
+        "rounds": 2,
+        "successes": 151
+      },
+      {
+        "attempts": 8192,
+        "rounds": 3,
+        "successes": 0
+      },
+      {
+        "attempts": 8192,
+        "rounds": 4,
+        "successes": 0
+      },
+      {
+        "attempts": 8192,
+        "rounds": 5,
+        "successes": 0
+      },
+      {
+        "attempts": 8192,
+        "rounds": 6,
+        "successes": 0
+      },
+      {
+        "attempts": 8192,
+        "rounds": 8,
+        "successes": 0
+      }
+    ],
+    "boomerang_validation": {
+      "A": [
+        {
+          "interest_effect_met": true,
+          "key_index": 1,
+          "successes": 382,
+          "valid_quartets": 16384
+        }
+      ],
+      "B": [
+        {
+          "interest_effect_met": true,
+          "key_index": 8,
+          "successes": 279,
+          "valid_quartets": 16384
+        },
+        {
+          "interest_effect_met": true,
+          "key_index": 9,
+          "successes": 384,
+          "valid_quartets": 16384
+        },
+        {
+          "interest_effect_met": true,
+          "key_index": 10,
+          "successes": 374,
+          "valid_quartets": 16384
+        },
+        {
+          "interest_effect_met": true,
+          "key_index": 11,
+          "successes": 260,
+          "valid_quartets": 16384
+        },
+        {
+          "interest_effect_met": true,
+          "key_index": 12,
+          "successes": 277,
+          "valid_quartets": 16384
+        },
+        {
+          "interest_effect_met": true,
+          "key_index": 13,
+          "successes": 223,
+          "valid_quartets": 16384
+        },
+        {
+          "interest_effect_met": true,
+          "key_index": 14,
+          "successes": 244,
+          "valid_quartets": 16384
+        },
+        {
+          "interest_effect_met": true,
+          "key_index": 15,
+          "successes": 423,
+          "valid_quartets": 16384
+        },
+        {
+          "interest_effect_met": true,
+          "key_index": 16,
+          "successes": 362,
+          "valid_quartets": 16384
+        },
+        {
+          "interest_effect_met": true,
+          "key_index": 17,
+          "successes": 386,
+          "valid_quartets": 16384
+        },
+        {
+          "interest_effect_met": true,
+          "key_index": 18,
+          "successes": 260,
+          "valid_quartets": 16384
+        },
+        {
+          "interest_effect_met": true,
+          "key_index": 19,
+          "successes": 349,
+          "valid_quartets": 16384
+        },
+        {
+          "interest_effect_met": true,
+          "key_index": 20,
+          "successes": 385,
+          "valid_quartets": 16384
+        },
+        {
+          "interest_effect_met": true,
+          "key_index": 21,
+          "successes": 246,
+          "valid_quartets": 16384
+        },
+        {
+          "interest_effect_met": true,
+          "key_index": 22,
+          "successes": 258,
+          "valid_quartets": 16384
+        },
+        {
+          "interest_effect_met": true,
+          "key_index": 23,
+          "successes": 390,
+          "valid_quartets": 16384
+        }
+      ],
+      "replication": [
+        {
+          "interest_effect_met": true,
+          "key_index": 24,
+          "successes": 399,
+          "valid_quartets": 16384
+        },
+        {
+          "interest_effect_met": true,
+          "key_index": 25,
+          "successes": 376,
+          "valid_quartets": 16384
+        },
+        {
+          "interest_effect_met": true,
+          "key_index": 26,
+          "successes": 408,
+          "valid_quartets": 16384
+        },
+        {
+          "interest_effect_met": true,
+          "key_index": 27,
+          "successes": 248,
+          "valid_quartets": 16384
+        },
+        {
+          "interest_effect_met": true,
+          "key_index": 28,
+          "successes": 361,
+          "valid_quartets": 16384
+        },
+        {
+          "interest_effect_met": true,
+          "key_index": 29,
+          "successes": 391,
+          "valid_quartets": 16384
+        },
+        {
+          "interest_effect_met": true,
+          "key_index": 30,
+          "successes": 392,
+          "valid_quartets": 16384
+        },
+        {
+          "interest_effect_met": true,
+          "key_index": 31,
+          "successes": 271,
+          "valid_quartets": 16384
+        }
+      ]
+    },
+    "differential_classifications": [
+      {
+        "A_reproduced_at_interest": false,
+        "B_keys_at_interest": [],
+        "candidate": 0,
+        "classification": "not reproduced at registered effect",
+        "full_round_statistical_gate_met": false,
+        "replication_entered": false,
+        "rounds": 4
+      },
+      {
+        "A_reproduced_at_interest": false,
+        "B_keys_at_interest": [],
+        "candidate": 1,
+        "classification": "not reproduced at registered effect",
+        "full_round_statistical_gate_met": false,
+        "replication_entered": false,
+        "rounds": 5
+      },
+      {
+        "A_reproduced_at_interest": false,
+        "B_keys_at_interest": [],
+        "candidate": 2,
+        "classification": "not reproduced at registered effect",
+        "full_round_statistical_gate_met": false,
+        "replication_entered": false,
+        "rounds": 6
+      },
+      {
+        "A_reproduced_at_interest": false,
+        "B_keys_at_interest": [],
+        "candidate": 3,
+        "classification": "not reproduced at registered effect",
+        "full_round_statistical_gate_met": false,
+        "replication_entered": false,
+        "rounds": 8
+      }
+    ],
+    "differential_holm_rejections": 0,
+    "differential_hypotheses": 711808,
+    "differential_pairs": 4390912,
+    "full_round": {
+      "execution_status": "not_run_gate_unmet",
+      "hypotheses_executed": 0,
+      "independent_status": "not_run_gate_unmet",
+      "meaning": "connection candidate unavailable; unperformed28R tests are not negative findings"
+    },
+    "integral_blocks": 139264,
+    "integral_structures": 1024,
+    "linear_classifications": [
+      {
+        "A_reproduced_at_interest": false,
+        "B_keys_at_interest": [],
+        "candidate": 0,
+        "classification": "not reproduced at registered effect",
+        "full_round_statistical_gate_met": false,
+        "replication_entered": false,
+        "rounds": 4
+      },
+      {
+        "A_reproduced_at_interest": false,
+        "B_keys_at_interest": [],
+        "candidate": 1,
+        "classification": "not reproduced at registered effect",
+        "full_round_statistical_gate_met": false,
+        "replication_entered": false,
+        "rounds": 5
+      },
+      {
+        "A_reproduced_at_interest": false,
+        "B_keys_at_interest": [],
+        "candidate": 2,
+        "classification": "not reproduced at registered effect",
+        "full_round_statistical_gate_met": false,
+        "replication_entered": false,
+        "rounds": 6
+      },
+      {
+        "A_reproduced_at_interest": false,
+        "B_keys_at_interest": [],
+        "candidate": 3,
+        "classification": "not reproduced at registered effect",
+        "full_round_statistical_gate_met": false,
+        "replication_entered": false,
+        "rounds": 8
+      }
+    ],
+    "linear_holm_rejections": 0,
+    "linear_hypotheses": 12288,
+    "master_key_recovered": false,
+    "security_proof": false,
+    "solver": {
+      "attempted_queries": 12,
+      "external_UNSAT_proof_checker_run": false,
+      "sat": 8,
+      "unknown_is_not_unsat": true,
+      "unknown_or_timeout": [],
+      "unsat": 4
+    },
+    "subkey": [
+      {
+        "actual_targets_retained": true,
+        "id": "P2-SUBKEY-v1-fixed-difference",
+        "queries_per_key": [
+          128
+        ],
+        "remaining_candidates": [
+          131072
+        ],
+        "tested_keys": 24,
+        "unique_words": 0
+      },
+      {
+        "actual_targets_retained": true,
+        "id": "P2-SUBKEY-v2-multiple-word0-differences",
+        "queries_per_key": [
+          512
+        ],
+        "remaining_candidates": [
+          1
+        ],
+        "tested_keys": 32,
+        "unique_words": 32
+      }
+    ]
+  },
+  "mandatory_attempts_executed": true,
+  "oracle_metrics": {
+    "blocks": 14218961,
+    "master_key_expansions": 6045,
+    "requests": 6332,
+    "wall_seconds": 29.63282739405713
+  },
+  "original_report_sha256": "58cd6360df41b58410ffe715df17fc8f29fb1d424b7709f9e248572a737a4c54",
+  "profile": "full",
+  "provenance": {
+    "baseline_commit": "0df38076c5eb682e1dac1685cdfb8e4a176986d1",
+    "binary_sha256": "18935cb9163af5624a42720fa2925489ec8ba35cee8701a7e7a2cca3ec2ce104",
+    "build_cache": {
+      "CMAKE_BUILD_TYPE": "Release",
+      "CMAKE_C_COMPILER": "/usr/bin/cc",
+      "CMAKE_C_FLAGS": "",
+      "CMAKE_C_FLAGS_RELEASE": "-O3 -DNDEBUG",
+      "CMAKE_GENERATOR": "Unix Makefiles",
+      "CRYPTO_ENABLE_SANITIZERS": "OFF"
+    },
+    "host": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "normative_spec_sha256": "0855f81b1ef34e856f756965e98ddbb55a514475db850cdf047d110d991da183",
+    "python": "3.12.14",
+    "source_manifest_sha256": "6a1d78b839bd8d11b96e1ba11932fa6758337ccefaef9b6da7e669968c4a51f5",
+    "source_sha256": {
+      "CMakeLists.txt": "b2f60167436626fe387254000304cd35fe13c0050e8cd9c63a0eed8d7c5c7066",
+      "cmake/Bench.cmake": "638f9369ce0e9da06c4836ff2c6c6873e3ae09e8cb406df7899835da3892f753",
+      "cmake/Interlock128Config.cmake.in": "fcfea0cc4a3d976334c07c7b181074cc1e34a5f91fc131611ce3337bec1cc794",
+      "cmake/Phase2.cmake": "ff234f1ed2464ee18cf170ad6b715f882662a9eff5e957415ed7b497140a943d",
+      "cmake/Research.cmake": "01cae6efe769997aa3ebe45481787b8776b43167f26e6432a54ec716ecddc73c",
+      "docs/phase2/protocol_ko.md": "be16922ebaea41122055a518f0a713944830c455ceda52ce35e31bb6edb2d484",
+      "docs/spec_ko.md": "0855f81b1ef34e856f756965e98ddbb55a514475db850cdf047d110d991da183",
+      "include/interlock.h": "8ecc990655407c33655b89fddac0843a3192f2e92fa2d6ae84c33266fe079da8",
+      "research/algebra.py": "2c9dc688ae99c034021effa7b59e4400787b5546e93c2ef6cf71f90e83a032b7",
+      "research/common.py": "55360812a26c4dcf5bded5db466485bc827333b3d220963dc73a070c12345749",
+      "research/components.py": "0b31ead27111a4e1146aaa6addb17d7d12b8308948af23c9f4f70182080fbf53",
+      "research/constraints.py": "b09bf9fa17874464926563f8b70848dbed0c20472f2fbecfa7ebc55916d50c97",
+      "research/experiments.py": "0d3e17014f31285a3e428612772cc7963d1ccddcf643d70f0807337c9ee92461",
+      "research/holdout.py": "d6eb324b42b35d3c1c1940e666599811def620d0121abdbf10a753d68da220f2",
+      "research/phase2/attacks.py": "01479c453d010f9a71827445f66f97eb262e101904f9639b8560c3d59207f9e4",
+      "research/phase2/baseline.py": "1d467fa31cddda084be8dfe888c6cccc011c234738ff5f5695be2bc72a64b375",
+      "research/phase2/baseline_manifest.json": "702e464fa3dd716411215382ec7e42d8aeacf315b76efe935e4759967e73d3e6",
+      "research/phase2/batch_oracle.c": "bfcff4ac2b464e4ddc0ff4a43f07be11bfe1e7bfe245f6b2171599caa92800b1",
+      "research/phase2/boomerang.py": "c8a799e88adb363f6d33d8206eb1950328e724fbf73a20077f81d79de139cdfa",
+      "research/phase2/common.py": "27d33acc7c71d984404dff880f724bd5fab89e3b0fa5378adf621755ad0622af",
+      "research/phase2/confirmation.py": "cd0d6fb748cfab69159e28697469fb7f7b9cb8601fc9a379600ac7c3ee18e5da",
+      "research/phase2/costs.py": "3b95e959eb88b0909a6516163925f75ef77eeec045f65e5cf319aea1ae87dc80",
+      "research/phase2/dependencies.py": "422f5fecc84c8bc083cb24fc27094f15f039cc350b02ff07d3d015231514cf52",
+      "research/phase2/differential.py": "402c49be487451bebccd274ce89bcef8a254044f7b9508a44246a67ac5ddc733",
+      "research/phase2/families.py": "f93d58692d45c1b5794468ad43346920e8ab397255e3e95cec8934a8732cbcf5",
+      "research/phase2/full_round.py": "2323a42f084f496474a2cd672beb420c4154435973393fe3a9f372bbfe29cc4c",
+      "research/phase2/impossible.py": "a012ea8b6102b42f574e736a94f26f6a38713af322cb23fd445c74e199d98de7",
+      "research/phase2/independent_full.py": "0e7302ea33da246e01ba4188993ed05f0d1511eb1446a58f45782f4380dddf2f",
+      "research/phase2/integral.py": "d8ba8143f4388608f1da390ed4f6bd9ff936587d78c9cd2d3b7bebfad4b39dd6",
+      "research/phase2/linear.py": "fdeec8d78c147ee6f2f67540c7669731685b1ebfedfb462bbef3fde3a8173d59",
+      "research/phase2/master_schedules.py": "c4df662281ca2eceeccec440d49795211d30a56234d9946ef2eb0ae8204b932e",
+      "research/phase2/model.py": "fabeaf6a8d7f6960984e06a69f63434851f348080e88a329756432a1528e8347",
+      "research/phase2/negative.py": "4365412b7072d3f59e8605fed167a00b04fc4fedaedbcb3f44ff33af679efb15",
+      "research/phase2/oracle.py": "f4c50a7f091e97faf691982c01da6769db837d837d0f9cd7de398b26b603d2dd",
+      "research/phase2/pipeline.py": "f07145b7a64d94ab4a245ec0219c10905610e54fced8309f93e16c552abfb5b0",
+      "research/phase2/registration/boomerang.json": "d83cf6789886c19cdb4f54df7faba6fd34e5ac9bbcb4e3b9b462f448b94046a6",
+      "research/phase2/registration/differential.json": "7615d0f667505d8b6827805239a9224dc1360fc33c2201818900ed1f72f01467",
+      "research/phase2/registration/full_round.json": "d665d4f09f2d97cff1cd44a593d4ff0627da3e7e4c6d7afec4544ac43d2ce2a8",
+      "research/phase2/registration/integral.json": "38292695b97578a4f74fc7399bed3041963f9299a1b1e02000d50bce42f982ec",
+      "research/phase2/registration/linear.json": "81fe4579c71e3512a62394e3fa4a6b73a2b7876a0e6f256c4aa29f9fa42004a0",
+      "research/phase2/registration/protocol.json": "28d5e2f3a59f18102787c7637ed14ac776eedda59a8f139e70d933dc414964f6",
+      "research/phase2/registration/subkey.json": "7c2e412a5b2e2af22b7f677714a654bbecc45f38d789e7dd97d239f0a8ff31ed",
+      "research/phase2/requirements.txt": "a344884691012d18dd9370e63954843ab308e27b112ef5eff8b20eac03539110",
+      "research/phase2/run.py": "63b2a54bf65192253c9d9492dead57907c2dc9f8c2bdcc29b64ada3ea7e7cd4f",
+      "research/phase2/solver_worker.py": "cc09d48df6af89b682df28b83db50e2bb8b54c52b318546bb5fda13d2d302039",
+      "research/phase2/stats_tools.py": "eb30ffa5c746a752a422b1d5466bc420e313f05dbfb6899460314abef09a5009",
+      "research/phase2/subkey.py": "6f37770f5e27579876d678685104dbdcb7424e02236ed88392d9f3478ec6db08",
+      "research/phase2/test_attacks.py": "c0c75bb3da64643bbfe26f001e76083c7eb11d5ed18e799827b07ad3886bb3b3",
+      "research/phase2/test_confirmation.py": "edf5ae122ef24a0aba9beedf4f1670a472af65965803304bb53dc5dfd902b623",
+      "research/phase2/test_differential.py": "ba6882a8448b3935b61f82384602461e4091e7bcccc4b3fd29d4d0dd45db0d9a",
+      "research/phase2/test_families.py": "e3532cdbfd27f909999b603dfd3a4547efaa09313ae7d3bb87b88491e8b72495",
+      "research/phase2/test_foundation.py": "9f3c7295c02b6856489e58934fe5779a12b3688802fb84296b1d7c462b68ad13",
+      "research/phase2/test_gates.py": "30528e067ac6630316c7e48b19a738242ccad495cf348b46180be3a2a55d1212",
+      "research/phase2/test_independent.py": "d2c18ed3e4b950edede3392fff50b1ef832eee36c18799015db0f0a06716a179",
+      "research/phase2/test_linear.py": "259bc1ee68af872cb9078fee977bebd51a51c2c85a8d8e8eae57c274346b61f3",
+      "research/phase2/test_model.py": "89dc92e6559064ae926e9a1ccf8c3ad281d19aa5d039aea27a8a00ce2b337c87",
+      "research/phase2/test_oracle.py": "66922035ffda0354e3a58e158d045bcc658182b9da5fd0890461f3a227bc498e",
+      "research/phase2/validate_boomerang.py": "b14135b82c2a96b336efcd673c0acb32c3dc802aba1f76772b4ab7dc30c680d7",
+      "research/phase2/validate_differential.py": "8489d1476a35e4b13eb7ddd0aefd219e3ff757f272f09bdd2875fc6382bcc46e",
+      "research/phase2/validate_linear.py": "000264c9885ceb4512c7ad68716e0ed142eb2f521e593843431fe95e9cb2196e",
+      "research/phase2/witness.py": "6ed59cf29a98c6aff85fb67edff7ba4d2f57ac8ebaacaa5aeeb5b6db14309c1a",
+      "research/recovery.py": "ce5bf316ba98162df16557a154a802a9a225ca2097cc1201ccb2137943642213",
+      "research/results/components-full.json": "b7f99c82be0c666856637d5885c9ac8b6b5c0f649fae14f47448495af2927937",
+      "research/results/constraints-full.json": "bab5111eb5781f671c2dc04b3e95af87f40e40aada982e69940b91ebf6892072",
+      "research/results/discovery-full.json": "ba1f88a46a3c4a0c3eec84ccfceab7b999e071ef2e6c3a38c7111f8db7261f8f",
+      "research/results/full-baseline.json": "a4bb9d2bd20f7f281bded7dc586f5d7e780de13c7ea6c6d35ba592170a14eb61",
+      "research/results/harness-smoke.json": "665c15165d1610dec3a50035ab4b782621e8864853e732cd0e40c82e887e0338",
+      "research/results/holdout-full.json": "1b306319a1fe3d75fb213ec919ba0f1c6215eb7ef16f5cb4d53609013be493bc",
+      "research/results/recovery-full.json": "6a2567482e02e9260f1f3f6c85f22733cf8295f868b5bfc4f1c5dc3c687d858f",
+      "research/results/timeout-checkpoint.json": "c39a5f4bc0398b02175c26b382aec181197a663c9188ad4471118e851eee068b",
+      "research/run.py": "5fad082107e614fc76cfb5c1456366c3c54016435eae1e5683b54bd6a671fa0a",
+      "research/screening.py": "39dd648721cddfe4e3df53a49a8ed365856e0e2addc468faa67fd1f326e38c55",
+      "research/statistics_ci.py": "a4725ff3d01b75161f75305b37edd504c252e5c927530dad81fdd24d0b74991f",
+      "research/test_harness.py": "0a6d4cea8536eae2bfff90fe8735e59c1bc9bf9f53ef961005ef948822064a91",
+      "research/test_screening.py": "eb2ad114bfa5ab66c1741a69df1d5d437574411b02e2ac5cee17417c5e7207bf",
+      "research/test_statistics.py": "cd46e284ea4508d3ecc7f4ba7688779bbc38f16040bf1d78e84f453296737ff6",
+      "src/interlock.c": "615acf0cb2eae93588f2283d51854ed4e0f71b24f26fb39012cbadb741feaeab",
+      "src/interlock_key.c": "79584dbefe0f76f0a7ee05d8b7ab2881826869f6f1a66d1ea9adc8f9e33c1b93",
+      "src/internal.h": "f464d43317dc4f10e0206ca2f32ebd06e740bff35ce02d32729f08bfdf717ae6",
+      "src/support.c": "1647c853d09cd7ca0211fae4431fa3bef75354afe5c91e4ccc2be857bec88c37",
+      "tests/audit_inventory.py": "fe88fb099e6b31bf636d1834ab8c807f0003caf6de567f7d7caa353dd2751669",
+      "tests/check_acceptance.py": "9b819d0238bb9d0dc292ad16265cc222a8ff2c95bf49987db4a04eb48cb51cfe",
+      "tests/check_consumer.py": "fc388275c9fedfff885574b2e07b4fb86513a0aeb6e19f2ec75b41cfd01f7f0f",
+      "tests/check_differential.py": "30ff0e1bbef6d52bc08cedac39364f719188abca760714415a913d08950ae8bc",
+      "tests/consumer/CMakeLists.txt": "98570a003ea431ebc1eb55705a8cf7383de438692c3175479ec5e07bda5b4f0e",
+      "tests/consumer/consumer.c": "0ee17ee80f43ea554962bc04097a2a87f28b2c1c739b9c560f45ef09e4cf8c70",
+      "tests/kat_vectors.h": "b7775f4b1b43fedc77daae25cdec39050223eac7dbecedb9c96d990dbdd04c3e",
+      "tests/reference.py": "ac103223b11682a5b9be0c5b5063dfdcbcb06ecfa6cdcb331e264c8fc8310a26",
+      "tests/reference_parts.h": "71c424ee88d63f74f11b51139dc6aa53be77d47813c3685ad52f57495c6cb101",
+      "tests/test_common.h": "33793c0b56d8c4b248ba8c4bace1ff8bbb68aa0c9c3b8224154b95e0e807efdf",
+      "tests/test_concurrency.c": "4913d770251f7777c40082a11d4b0ca628b1e97fcc5d64ed1063a2f3039ed1a4",
+      "tests/test_context.c": "2af308e880122e533178d7aa7ad0cb29326a9ab457edbe360c109e365ef43a83",
+      "tests/test_contracts.c": "758d6ea5ce53f6865b3ccd03b864c86dee7420df399c0dace06c608d3d4e7649",
+      "tests/test_decrypt.c": "05d85df8868eacbcda75e6b3a318fd98b1d2fd10dc42e009667bd2cd701e4d77",
+      "tests/test_encrypt.c": "29f9805e53006f7b4053daf22c7d06f1841868120b8fabfd683b12e2cfb42807",
+      "tests/test_forward.c": "66e18f585f31dae6f37bd603ad759c844b02a0cdee90228aa3008073c6ea4017",
+      "tests/test_fuzz.c": "094e22717d062e9085527097fa1d4e405950d5120cd7d7d068e05915f34ab178",
+      "tests/test_mixing.c": "1ae657352acd7807b9a0285b0865d34378697df54ee7aff5b8913ef68ba373bd",
+      "tests/test_platform.c": "d2a1c9cd723c606d311480c3100cf205b5d6086a24f77bcd5cf795813977994b",
+      "tests/test_reverse.c": "ad8a87c2c6e9ac4c15072b9a27e3054ba4b6ef4d81bcca1be9c003b5066e714c",
+      "tests/test_schedule.c": "2e57fd72973199cd2a2da8a835bf6b11c69582bcee0289d086ff90b8b3a24ff8",
+      "tests/test_shake.c": "8c3322a02d9223856e9d1b332f30785415457c10a1af296765edd4e9832156aa",
+      "tests/test_substitution.c": "1221b2801e8eccb814befce503ae4d3b60bd693b55721482312ae8dd7d367c9c",
+      "tests/test_support.c": "fac19827617556c031fb1a7ddc0fa7df222a5f56d81f2b422660f9d57932f130",
+      "tests/vector_runner.c": "8c885233f952f12fc279f8b5d70b0199f2dbc8164028d426cd6dd356cc12831a",
+      "tests/vectors.json": "8fd0502ab7e87d43e24178196a9974cf0e40e2dc181abbcf7acfb834c47bdd6e"
+    }
+  },
+  "registration_sha256": "1f7e323738273007d2b64d3b4c897732762ad233c940a6b460101ee5b2b277ee",
+  "source_commit": "aae79aca32ce1a3386cf862a5d9f0ee0e2b0333a",
+  "stages": {
+    "boomerang": {
+      "file": "boomerang_discovery.json",
+      "file_sha256": "3890d69b53a48b9cf16c79cd70bc49c30fec865ec0745c81cf2235294f037621",
+      "observations_sha256": "6f97e73e3678c9a806be257a48700e449359556377c58c2515ad52215926e16a",
+      "status": "complete"
+    },
+    "boomerang_validation": {
+      "file": "boomerang_validation.json",
+      "file_sha256": "e5ca24bf97c5c3eda34d91810045d9d69e926b5ae852a050857641359f2c5bcf",
+      "observations_sha256": "7d74e651e1e361b540fbce6f5f68d6a6b7b0a2d62c83857467ca43f0f5842f31",
+      "status": "complete"
+    },
+    "costs": {
+      "file": "costs.json",
+      "file_sha256": "d09a7822433bfe87cb6bec72b06dc22c605192e1c8429bcc8c2902684863c8fd",
+      "observations_sha256": "3deb0198fff8c7229f4d9847e4198612c7bd8f63d2ef02277bc6d0cdb41c1a92",
+      "status": "complete"
+    },
+    "dependencies": {
+      "file": "dependencies.json",
+      "file_sha256": "fd3b2c0b21ae8f719ad002207a59a31c27c0de09c5f943b1632bb83822e80204",
+      "observations_sha256": "c7431153695c64fe7ddef7d945c84588fb54da40fa577f107da1bf82e66c1507",
+      "status": "complete"
+    },
+    "differential": {
+      "file": "differential_discovery.json",
+      "file_sha256": "756366f585330a554db05f78a2baf19e0540e9682315da9382b3d2cc5b688914",
+      "observations_sha256": "24312e053901e15e1a07a3f02fad5aca8f01482d50e8d6adf57ccf278f817bf7",
+      "status": "complete"
+    },
+    "differential_validation": {
+      "file": "differential_validation.json",
+      "file_sha256": "b203c8a122d62fd3dbbc8bc4444ea0703b8b14937e9aaaf8ffea95e744c927d6",
+      "observations_sha256": "946c658a569dd71592b4d3a5de008b4233647337c0a98b1e4ec82524ac7c4811",
+      "status": "complete"
+    },
+    "foundation": {
+      "file": "foundation.json",
+      "file_sha256": "9ba5921db2a917fa6aed710d27a5a5a329b44e97af694ba588b0f89eb270e30b",
+      "observations_sha256": "38df350a2643e4d356fa7c9c14998b55b10f2ca32b911fdde23216ff777100c5",
+      "status": "complete"
+    },
+    "full_round": {
+      "file": "full_round_gate.json",
+      "file_sha256": "d87050f810f58b95b70cdbac68428df6f17cccfc99792abeb0191a0ffd1ad9af",
+      "observations_sha256": "237fa10ee84f49d27406c8f06c803453292b340233c2660e7724f7d6088481d4",
+      "status": "not_run_gate_unmet"
+    },
+    "impossible": {
+      "file": "impossible.json",
+      "file_sha256": "0dc28630ed5efe030fb7b0f6f7e271a83ecfc4fa9c774e995b14f3bf27e2f70d",
+      "observations_sha256": "26ebc925e345848d397e49c410e5386bc67d6a8999dedaef3653905440e271ca",
+      "status": "complete"
+    },
+    "independent_full_round": {
+      "file": "independent_full_round.json",
+      "file_sha256": "298ea52992039233a53dd5607db4692a3a7481728d171ce7262f0860cf60585b",
+      "observations_sha256": "59ba6b3c37aca12fffb773e36f0899fc8b75dc1fc87410e6a246a83d7cf0f357",
+      "status": "not_run_gate_unmet"
+    },
+    "integral": {
+      "file": "integral.json",
+      "file_sha256": "f2950312bdf3146828efede2ee45b658980face38665b88d83be5b1231ed71d8",
+      "observations_sha256": "c7e06239b878c82ee96251fe69f786e3698d1143afa3afeaec80b1165f3bee55",
+      "status": "complete"
+    },
+    "linear": {
+      "file": "linear_discovery.json",
+      "file_sha256": "7a2ed87b081c20be601b9fc6c3d5d1d8f193ab3926be81ec334417ea9a410057",
+      "observations_sha256": "d3c4270c25c157a77dd4240599ec3b86aac09dda6a978c1219e49b612fcaca94",
+      "status": "complete"
+    },
+    "linear_validation": {
+      "file": "linear_validation.json",
+      "file_sha256": "e100f3919a7df4bf0573e91692b15905d7a851cd811bd9fca2bfd3b42f7c3556",
+      "observations_sha256": "bc2b8844b235af551a819f32d96b6ff9c3fae4d7710b43719289a04941f6b577",
+      "status": "complete"
+    },
+    "master_schedules": {
+      "file": "master_schedules.json",
+      "file_sha256": "e9ad7c1f2292826870ecfc048b8c201bd91f6b871736e27b9c5f639f9fca676b",
+      "observations_sha256": "ae84c3c26b2b482151d777616137521c58dea4e4973bac30a01c52508b5d8474",
+      "status": "complete"
+    },
+    "model": {
+      "file": "model_validation.json",
+      "file_sha256": "c6af941954b01d6399f4b7157d9b377b04e759160c234fe764f86e4e39482437",
+      "observations_sha256": "74f57cc5b6250e345da5af5e5f8d9de33889a5e450788dd9de72f5deef00afb3",
+      "status": "complete"
+    },
+    "negative": {
+      "file": "negative.json",
+      "file_sha256": "91a0409887ab831c9d4409c530e372318c85c2a4e0184b7ef2e74353e96c8f78",
+      "observations_sha256": "f85c2e8d2085aa7d1dac9f82c80f0ba8a8fabfb00854caeb24c8761b475780fb",
+      "status": "complete"
+    },
+    "subkey": {
+      "file": "subkey.json",
+      "file_sha256": "801477ee6336d20e1c65e23dd6c9f31dd075deba2b64805b73cfcfe22d3ca71a",
+      "observations_sha256": "a2f799413fb38a797407be932c40a3127d83a056631908ace9807bfcf3f1b9d2",
+      "status": "complete"
+    },
+    "witnesses": {
+      "file": "witness_controls.json",
+      "file_sha256": "4bf4b597337b13f29dea39cf8127c9d34501fcbb65449f045e479f6099e26667",
+      "observations_sha256": "6a06e98d9d5ecb9db8076535bb1c8a066f4956b1809ac3fbd6f17b41ccb8a679",
+      "status": "complete"
+    }
+  },
+  "status": "complete",
+  "supervisor": {
+    "max_worker_children": 1,
+    "memory_enforcement": "RSS process-tree monitor plus conservative POSIX per-process virtual address limits; transient RSS sampling is not a kernel cgroup proof",
+    "memory_limit_bytes": 8589934592,
+    "peak_aggregate_rss_bytes": 452808704,
+    "rss_sample_period_seconds": 0.05,
+    "termination_reason": null,
+    "wall_seconds": 70.931765,
+    "worker_address_space_limit_gib": 3,
+    "worker_returncode": 0
+  }
+}

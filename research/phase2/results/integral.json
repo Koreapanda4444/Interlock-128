@@ -529,7 +529,7 @@
       }
     ],
     "inference": "exact exhaustions of named structures only; no simultaneous statistical claim",
-    "raw_file": "/workspace/scratch/9d53c7de70ec/Interlock/build-phase2/p13/integral-structures.jsonl",
+    "raw_file": "/workspace/scratch/9d53c7de70ec/Interlock/build-phase2/final-full-before25/integral-structures.jsonl",
     "raw_sha256": "cfd6083ea546504cadd4311e756fca8e8bedd8eb29ae464cb5d02d1e65bcacbc",
     "registration_sha256": "a1bdc770d186efed62e8047fd5c3e4a91ccdea66286de51960f5934f44f88587",
     "structures_exhausted": 1024

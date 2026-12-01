@@ -1,5 +1,4 @@
 {
-  "analysis_source_sha256": "4365412b7072d3f59e8605fed167a00b04fc4fedaedbcb3f44ff33af679efb15",
   "data": {
     "boomerang_zero_success_observations": [
       {
@@ -37,7 +36,7 @@
     "full_round": {
       "execution_status": "not_run_gate_unmet",
       "hypotheses_executed": 0,
-      "independent_status": "not_in_source_run",
+      "independent_status": "not_run_gate_unmet",
       "meaning": "connection candidate unavailable; unperformed28R tests are not negative findings"
     },
     "integral": {
@@ -166,6 +165,5 @@
       "full-round subkey/master recovery"
     ]
   },
-  "input_sha256": "b6940f6f97d1f1d640bf1d130e4676f4b23dd7da1cc98f4fc9e4a9acd191bb35",
   "status": "complete"
 }

@@ -10,7 +10,9 @@
 
 배포 라이선스는 소유자가 아직 선택하지 않았습니다. 공개 배포 전 확인해야 합니다. OpenSSL 등 의존성의 라이선스는 별도로 적용됩니다.
 
-계획 **1~32번을 완료**했습니다. clean-checkout 재현과 검증 기록은 [최종 인수](docs/acceptance_ko.md)에 있습니다. 전체28라운드 공개 API, 독립 Python 대조, 메모리·실패·동시성 검사, 제한된 암호분석, 네이티브 비용 측정과 AES 참고 비교를 제공합니다. 실제 스칼라 최적화 후보는 검증했지만 효과가 일관되지 않아 기존 코어를 유지했습니다.
+1차 계획 **1~32번과 후속 수정 1개를 완료**했습니다. clean-checkout 재현과 검증 기록은 [1차 인수](docs/acceptance_ko.md)에 있습니다. 전체28라운드 공개 API, 독립 Python 대조, 메모리·실패·동시성 검사, 제한된 암호분석, 네이티브 비용 측정과 AES 참고 비교를 제공합니다. 실제 스칼라 최적화 후보는 검증했지만 효과가 일관되지 않아 기존 코어를 유지했습니다.
+
+2차에서는 기존 구현을 보존하고 4·5·6·8라운드 차분·적분·선형 탐색, 정확 비트벡터 모델, 축소 라운드 공격을 분석했습니다. **2라운드 확장 서브키 한 워드(32비트)를 키당 512회 선택평문 질의로 32개 시험 키에서 복구**했고, 2라운드 boomerang을 새 키와 표본에서 재현했습니다. 28라운드 연결 후보는 확보하지 못했습니다. 이 결과는 마스터키 복구나 전라운드 안전성 증명이 아닙니다. [2차 분석 보고서·재현 명령](docs/phase2/report_ko.md), [진행표](docs/phase2/progress_ko.md), [결과 추적 자료](research/phase2/results/full-summary.json)를 참고합니다.
 
 - [빌드·전체 재현](docs/build_ko.md), [API 계약](docs/api_ko.md), [독립 검증](docs/validation_ko.md), [sanitizer 범위](docs/sanitizers_ko.md)
 - [연구 실행](docs/research_ko.md), [공격 결과와 한계](docs/security_ko.md), [소스·기계어 검토](docs/implementation_audit_ko.md)
@@ -43,4 +45,4 @@ int main(void) {
 }
 ```
 
-2차 연구는 [연구 규약](docs/phase2/protocol_ko.md)과 [별도 진행표](docs/phase2/progress_ko.md)에서 추적합니다. 1차32개 계획과2차26개 계획은 구분합니다.
+2차 연구 규약과 조건부 실험 기준은 [연구 규약](docs/phase2/protocol_ko.md)에 있습니다. `CRYPTO_BUILD_PHASE2=ON`으로 연구 실행 파일과 검사를 추가하며, 별도의 고정 Python 의존성이 필요합니다. 제품 전용 빌드와 공개 API에는 축소 라운드·자유 서브키 경로가 포함되지 않습니다.
