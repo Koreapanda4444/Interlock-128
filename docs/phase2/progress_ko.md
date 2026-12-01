@@ -21,8 +21,8 @@
 | 15 | `feat: screen registered linear masks` | 완료 | `6644591b3fd6e89834d3f041accb46c79894f945` / 384마스크쌍×4라운드×8키=12288가설·키별부호rho 및 불편rho²/귀무1/n 보존·전체Holm·후보4개고정; 독립scalar384대조·±1상관/유한표본bias 대조
 | 16 | `test: validate key-dependent linear correlations` | 완료 | `e96c63a09b483800c29640fa995257f0534476f2` / 선형후보4개 A4/B64 새자료검증·키별부호rho/제곱bias/구간·power/Holm 보존·부호일치 요구/풀링 없음; 관심효과 재현없고 추가복제 미진입
 | 17 | `feat: construct bounded boomerang experiments` | 완료 | `5c897d46b11baf10049abae1119a137f72a506c0` / CCA 정역 quartet·퇴화/중복 query 제외/비용분리·0R대조·1/2/3R 독립E/D검사·Sbox BCT전수; 0/1/2/3/4/5/6/8R 각8키×1024시도·희귀성공률 임계값 사전등록
-| 18 | `test: verify boomerang and subkey-recovery candidates` | 완료 | 2R CCA A1/B16/복제8 재현·2R k3 후보필터/다중차분32키32비트복구·정보경계 검증; CI 중간실행 누적 제한은 별도fix
-| 19 | `docs: compare attack families and search gaps` | 대기 | — |
+| 18 | `test: verify boomerang and subkey-recovery candidates` | 완료 | `f980ef6cf2f1ffe26e56aae28bc7ddb37d748f6d` / 2R CCA A1/B16/복제8 재현·2R k3 후보필터/다중차분32키32비트복구·정보경계 검증; CI 중간실행 누적 제한은 별도fix
+| 19 | `docs: compare attack families and search gaps` | 완료 | 차분/적분/선형/CCA boomerang/1R·2R확장서브키의 가정·질의·결과 비교; 새2R결과/전체trail-hull·관련키·4R+복구 공백과28R미연결 구분
 | 20 | `feat: validate candidates with master-key schedules` | 대기 | — |
 | 21 | `feat: evaluate registered full-round hypotheses` | 대기 | — |
 | 22 | `test: independently validate full-round findings` | 대기 | — |
@@ -32,3 +32,5 @@
 | 26 | `test: verify phase-two clean-checkout acceptance` | 대기 | — |
 
 추가 수정: 중간 커밋마다 쌓이는 CI가 최종 인수를 지연하지 않도록 두 workflow를 workflow/ref별 최신 실행으로 제한했다. 대체된 실행의 cancelled는 코드 실패나 성공으로 세지 않는다. 이 수정은 제품/연구 수식을 바꾸지 않는다.
+
+CI 자원 제한 수정 SHA: `0ec920b204874dad91c338627a39ba970adfdd78`. 계획26개 외 추가fix1개이며 대체된 중간 CI와 최종 CI를 구분한다.
