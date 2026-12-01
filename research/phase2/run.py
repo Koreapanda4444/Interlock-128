@@ -45,6 +45,12 @@ def supervise(args):
               'memory_enforcement':'RSS process-tree monitor plus conservative POSIX per-process virtual address limits; transient RSS sampling is not a kernel cgroup proof',
               'termination_reason':reason,'worker_returncode':code}
     atomic(work/'supervisor.json',evidence)
+    if code and not reason:
+        path=work/'report.json'
+        report=json.loads(path.read_text()) if path.exists() else {}
+        if report.get('status') in (None,'running'):
+            report.update(status='failed',reason='worker exited before a final checkpoint',worker_returncode=code)
+            atomic(path,report)
     if reason:
         p=work/'report.json';report=json.loads(p.read_text()) if p.exists() else {}
         report.update(status='incomplete',reason=reason);atomic(p,report)

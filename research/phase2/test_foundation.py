@@ -15,6 +15,9 @@ def check(driver):
     assert abs(float(pvalues(0,1,.5))-1)<1e-12
     import numpy as np
     assert float(pvalues(np.uint64(0),1024,1e-6))==1.0
+    from stats_tools import permutation_tv
+    assert permutation_tv(32)==permutation_tv(2**28)
+    assert permutation_tv(32)>4*32*32/(2**128-64)
     assert power(16384,.5,.02,64)['adequate']
     assert not power(64,.5,.02,64)['adequate']
     assert correlation(4,8)['squared_unbiased']<0

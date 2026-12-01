@@ -26,6 +26,7 @@
   "limits": {
     "actual_parallel": 1,
     "aggregate_bytes": 8589934592,
+    "block_queries": 268435456,
     "full_seconds": 14400,
     "max_parallel": 8,
     "smoke_seconds": 120,
@@ -64,8 +65,8 @@
     31
   ],
   "resume": "not implemented; checkpoints are atomic evidence only; a fresh output directory is required; no cross-run aggregation",
-  "revision": 2,
-  "revision_note": "namespace clarification before any differential/linear/integral/boomerang sample was inspected; key/model streams unchanged",
+  "revision": 3,
+  "revision_note": "Conservative null inflation now covers all registered prior discovery and holdout queries under2^28 block-query bound; strengthens significance criteria only, before final replay; stream generation and observed counts unchanged.",
   "rounds": [
     4,
     5,

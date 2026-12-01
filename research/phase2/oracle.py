@@ -15,6 +15,8 @@ class BatchOracle:
             raise ValueError("invalid schedule, prefix or batch length")
         if len(blocks) > 64*1024*1024:
             raise ValueError("batch exceeds registered adapter memory limit")
+        if self.metrics["blocks"]+len(blocks)//16 > 2**28:
+            raise ValueError("registered block-query ceiling exceeded")
         timeout = min(120,self.deadline.remaining()) if self.deadline else 120
         start = time.monotonic()
         result = subprocess.run([str(self.driver),"free" if free else "master",

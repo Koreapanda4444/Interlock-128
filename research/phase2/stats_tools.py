@@ -4,8 +4,14 @@ from scipy.stats import binom
 from statistics import NormalDist
 
 
+REGISTERED_QUERY_BOUND=2**28
+
+
 def permutation_tv(n):
-    return 4*n*n/(2**128-2*n)
+    # Covers both the current sample and adaptive selection from all earlier
+    # registered experiment queries, rather than within-cohort collisions only.
+    q=max(n,REGISTERED_QUERY_BOUND)
+    return 4*q*q/(2**128-2*q)
 
 
 def pvalues(counts,n,p0):
@@ -25,7 +31,8 @@ def holm(values):
 
 
 def power(n,p0,effect,family,alpha=0.05):
-    tail=alpha/(2*family)
+    tail=max(0.0,(alpha/family-permutation_tv(n))/2)
+    if tail<=0:raise ValueError("query-history null bound exceeds testing alpha")
     lower=int(binom.ppf(tail,n,p0))
     while lower>=0 and binom.cdf(lower,n,p0)>tail:lower-=1
     upper=int(binom.isf(tail,n,p0))+1

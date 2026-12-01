@@ -26,7 +26,7 @@
 | 20 | `feat: validate candidates with master-key schedules` | 완료 | `510306e9a886c710d80789cd2e46a30e72b19f03` / 32마스터키112워드 C/Python/BV확장 대조 및8prefix actual/free 동치·SAT8개 실제SHAKE 키0실현·56개2R서브키target 재확인; 자유키 일반실현성/독립SHAKE provider 주장 없음
 | 21 | `feat: evaluate registered full-round hypotheses` | 완료 | `1f2c17b2bfda5cb5266ef747c6e7cedf98c0316c` / 8R의독립A/B관심효과+적용가능구조근거 gate 평가·pinned/저라운드/미확증거부 대조; 후보없음으로28R가설0·not_run_gate_unmet, 전라운드음성/안전성 주장 안함
 | 22 | `test: independently validate full-round findings` | 완료 | `beeb4693e7ebde2067fc36c4e98bfdcc06f1e095` / 조건부 새키/새자료28R 전블록 독립Python/별도scalar사건·power/Holm 검증경로 구현; 166+55독립predicate 대조·실제후보없음 분기0검사로 기록, 성공/음성 미계수
-| 23 | `feat: estimate attack time data and memory costs` | 완료 | 2R서브키128/512암호화질의·실제Sbox평가/오프라인시간/후보상자·payload/전처리 구분·CCA2E+2D/실측성공률기반제한적비용·전체연구계수; 28R비용은미산출
+| 23 | `feat: estimate attack time data and memory costs` | 완료 | 실제 공격질의/후보상자/오프라인/전처리/메모리 분리 완료; 추가fix는 이전선정질의 포함 귀무상계와 실패JSON 보강·최종재실행 예정
 | 24 | `docs: record negative and unresolved findings` | 대기 | — |
 | 25 | `docs: write phase-two cryptanalysis report` | 대기 | — |
 | 26 | `test: verify phase-two clean-checkout acceptance` | 대기 | — |
@@ -34,3 +34,5 @@
 추가 수정: 중간 커밋마다 쌓이는 CI가 최종 인수를 지연하지 않도록 두 workflow를 workflow/ref별 최신 실행으로 제한했다. 대체된 실행의 cancelled는 코드 실패나 성공으로 세지 않는다. 이 수정은 제품/연구 수식을 바꾸지 않는다.
 
 CI 자원 제한 수정 SHA: `0ec920b204874dad91c338627a39ba970adfdd78`. 계획26개 외 추가fix1개이며 대체된 중간 CI와 최종 CI를 구분한다.
+
+추가 수정: 후보선정의 이전 질의까지 보수적 TV 상계에 포함했다. 전체 등록 질의상한2^28을 oracle에서 제한하고 검정력에도 같은 보정을 적용했다. 임계값을 완화하지 않으며 최종 full에서 원래 계수·독립검증 결과를 재현 확인한다. 초기화 전 worker 실패의 JSON 상태도 failed로 보존한다.
