@@ -42,3 +42,5 @@ from integral import integral
 STAGES['integral']=(integral,True)
 from linear import linear
 STAGES['linear']=(linear,True)
+from validate_linear import validate as validate_linear
+STAGES['linear_validation']=(validate_linear,True)

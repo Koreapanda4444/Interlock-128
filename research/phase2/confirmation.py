@@ -23,7 +23,9 @@ def confirm(ctx,candidates,observe,stage_name,linear=False):
         row={'candidate':index,'rounds':candidate['rounds'],'key_index':key,'sample_label':label,'n':n,
              'count':count,'p0':p0,'observed_probability':count/n,'effect':count/n-p0,
              'raw_p':float(pvalues(count,n,p0)),'wilson95':wilson(count,n),'interest_effect_met':abs(count/n-p0)>=.02,**observation}
-        if linear:row['correlation']=correlation(count,n)
+        if linear:
+            row['correlation']=correlation(count,n)
+            row['rho_wilson95']=[2*x-1 for x in row['wilson95']]
         ctx.accept(f'{stage_name}:{index}:{label}:{key}')
         return row
     for i,candidate in enumerate(candidates):

@@ -18,8 +18,8 @@
 | 12 | `test: reproduce differential candidates independently` | 완료 | `9e6a1d642dd282b59808929e17eef68deb6f228b` / 후보4개고정 A4×16384·B64×16384 분리·사전 power/Holm·평문겹침0·새key/표본검증·원시hash검사; 관심효과 재현없음, 복제gate미진입; 약키/반대상관 부호 단위대조
 | 13 | `feat: probe small integral structures` | 완료 | `12fbee853320b7666554248a3751547a192ef64e` / 4/5/6/8R×8개16/256입력구조×8키×4기저=1024구조139264블록 전수·XOR/합·0R대조; 표본키/기저 범위와 조건부 새기저/새키 검증 분리
 | 14 | `docs: classify differential and integral evidence` | 완료 | `27c931ba6d6e59fc14a925f5def8d750ec3355d6` / 정확상계/모델조건부/구체반례/통계탐색/A4·B64검증/1024구조전수/미진입을 분리한 한국어 보고; 작은효과/모든키/전체공격에 대한 부정 금지
-| 15 | `feat: screen registered linear masks` | 완료 | 384마스크쌍×4라운드×8키=12288가설·키별부호rho 및 불편rho²/귀무1/n 보존·전체Holm·후보4개고정; 독립scalar384대조·±1상관/유한표본bias 대조
-| 16 | `test: validate key-dependent linear correlations` | 대기 | — |
+| 15 | `feat: screen registered linear masks` | 완료 | `6644591b3fd6e89834d3f041accb46c79894f945` / 384마스크쌍×4라운드×8키=12288가설·키별부호rho 및 불편rho²/귀무1/n 보존·전체Holm·후보4개고정; 독립scalar384대조·±1상관/유한표본bias 대조
+| 16 | `test: validate key-dependent linear correlations` | 완료 | 선형후보4개 A4/B64 새자료검증·키별부호rho/제곱bias/구간·power/Holm 보존·부호일치 요구/풀링 없음; 관심효과 재현없고 추가복제 미진입
 | 17 | `feat: construct bounded boomerang experiments` | 대기 | — |
 | 18 | `test: verify boomerang and subkey-recovery candidates` | 대기 | — |
 | 19 | `docs: compare attack families and search gaps` | 대기 | — |
