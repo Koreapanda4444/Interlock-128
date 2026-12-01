@@ -1,0 +1,102 @@
+{
+  "forced_budget_exhaustion_status": "incomplete",
+  "foundation": {
+    "data": {
+      "checkpoint_not_resume": "no resume; duplicate completed-case IDs rejected; use a fresh work directory",
+      "domain_framing_verified": true,
+      "key_partition_unique": 32,
+      "power_plans_before_confirmatory_data": {
+        "32": {
+          "adequate": true,
+          "alpha": 0.05,
+          "alternative_probabilities": [
+            0.48,
+            0.52
+          ],
+          "family": 32,
+          "method": "exact binomial rejection region, Bonferroni planning for Holm",
+          "minimum_power": 0.9748402095476738,
+          "minimum_probability_shift": 0.02,
+          "n": 16384,
+          "p0": 0.5,
+          "power_by_direction": [
+            0.9748402095476738,
+            0.9748402095476738
+          ],
+          "rejection_counts": {
+            "at_least": 8395,
+            "at_most": 7989
+          },
+          "target": 0.8
+        },
+        "4": {
+          "adequate": true,
+          "alpha": 0.05,
+          "alternative_probabilities": [
+            0.48,
+            0.52
+          ],
+          "family": 4,
+          "method": "exact binomial rejection region, Bonferroni planning for Holm",
+          "minimum_power": 0.9955222655595112,
+          "minimum_probability_shift": 0.02,
+          "n": 16384,
+          "p0": 0.5,
+          "power_by_direction": [
+            0.9955222655595112,
+            0.9955222655595112
+          ],
+          "rejection_counts": {
+            "at_least": 8353,
+            "at_most": 8031
+          },
+          "target": 0.8
+        },
+        "64": {
+          "adequate": true,
+          "alpha": 0.05,
+          "alternative_probabilities": [
+            0.48,
+            0.52
+          ],
+          "family": 64,
+          "method": "exact binomial rejection region, Bonferroni planning for Holm",
+          "minimum_power": 0.9602863329501451,
+          "minimum_probability_shift": 0.02,
+          "n": 16384,
+          "p0": 0.5,
+          "power_by_direction": [
+            0.9602863329501451,
+            0.9602863329501451
+          ],
+          "rejection_counts": {
+            "at_least": 8408,
+            "at_most": 7976
+          },
+          "target": 0.8
+        }
+      },
+      "sample_domains_disjoint_in_check": true,
+      "stream_fingerprints": {
+        "discovery": "5c30e220a02a1664ef75ddee150f5b0cd5093dd60c6aad36bd1e73335971e11b",
+        "new-key": "fbcc8c26577cb98c4827d8adc2a8c34053cf377e01cb0741295d1526a217fce4",
+        "replication": "f125662f61ddc7df4ab8681db1e721ccda16a393150bf3d15295b3bf33045cea",
+        "same-key": "14cf782a898eb89e393c58783575462c77aecaf769b4fb964dfd4cfb554e3d2e"
+      }
+    },
+    "status": "complete"
+  },
+  "registration_sha256": "013390b4ecd513a49cea4d5b05d5c2ceb26970de71f29a97ba750ff0030ba8d4",
+  "status": "complete",
+  "supervisor": {
+    "max_worker_children": 1,
+    "memory_enforcement": "RSS process-tree monitor plus conservative POSIX per-process virtual address limits; transient RSS sampling is not a kernel cgroup proof",
+    "memory_limit_bytes": 8589934592,
+    "peak_aggregate_rss_bytes": 96030720,
+    "rss_sample_period_seconds": 0.05,
+    "termination_reason": null,
+    "wall_seconds": 1.213356,
+    "worker_address_space_limit_gib": 3,
+    "worker_returncode": 0
+  }
+}
