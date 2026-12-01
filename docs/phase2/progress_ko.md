@@ -12,8 +12,8 @@
 | 06 | `feat: encode exact round bitvector constraints` | 완료 | `1ba0cec378401ccd65435f2977bd65eb60db2774` / Z3 32-bit 원래값쌍 정확FS/FM·두 modular add/AND·정역라운드·고정SHAKE/자유키 모델; 독립 Python/C와179개 Sbox·carry·0..28 경계/KAT 대조 통과
 | 07 | `test: cross-validate constraint witnesses` | 완료 | `b7e34fee98b9ec8e4c9b65a65c598d9011868240` / 실제 SAT witness C/독립 Python 재실행·잘못된 출력 UNSAT 대조·10개 변조 출력 거부·옛 c를 쓴 순차갱신 오류 검출·자유키 실현성 분리
 | 08 | `feat: probe bounded impossible differentials` | 완료 | `8954ea4de659c712c1e1604ff61761c2de9c88df` / 정확 반례존재12질의: 2R/3R 자유/고정키 UNSAT4개·4/5/6/8R 실제구체 반례 SAT8개 C/Python재실행; SMT원문압축/hash·가정·solver버전·증명checker미실행 보존
-| 09 | `docs: report exact-model assumptions and limits` | 완료 | 자유/고정 master 양화범위·2/3R 조건부 UNSAT·4~8R pinned SAT의 존재반례 해석·실제4R PC/key 예시·proof checker 미실행 및 공백 명시; SMT 압축/hash 복원 확인
-| 10 | `feat: register multibit differential families` | 대기 | — |
+| 09 | `docs: report exact-model assumptions and limits` | 완료 | `2b143504d214e28201e2895a87cea1cb26e6d9b4` / 자유/고정 master 양화범위·2/3R 조건부 UNSAT·4~8R pinned SAT의 존재반례 해석·실제4R PC/key 예시·proof checker 미실행 및 공백 명시; SMT 압축/hash 복원 확인
+| 10 | `feat: register multibit differential families` | 완료 | 중복없는134차분·166사건·711808가설·동률/선정/A/B규칙을 표본 전 JSON 고정; 직렬화·정확 귀무확률·가설/도메인namespace 검사
 | 11 | `feat: search bounded differential candidates` | 대기 | — |
 | 12 | `test: reproduce differential candidates independently` | 대기 | — |
 | 13 | `feat: probe small integral structures` | 대기 | — |
