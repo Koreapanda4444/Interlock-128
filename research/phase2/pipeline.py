@@ -22,3 +22,5 @@ def foundation(ctx):
 
 
 STAGES={'foundation':(foundation,True)}
+from dependencies import dependencies
+STAGES['dependencies']=(dependencies,True)
