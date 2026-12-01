@@ -20,8 +20,8 @@
 | 14 | `docs: classify differential and integral evidence` | 완료 | `27c931ba6d6e59fc14a925f5def8d750ec3355d6` / 정확상계/모델조건부/구체반례/통계탐색/A4·B64검증/1024구조전수/미진입을 분리한 한국어 보고; 작은효과/모든키/전체공격에 대한 부정 금지
 | 15 | `feat: screen registered linear masks` | 완료 | `6644591b3fd6e89834d3f041accb46c79894f945` / 384마스크쌍×4라운드×8키=12288가설·키별부호rho 및 불편rho²/귀무1/n 보존·전체Holm·후보4개고정; 독립scalar384대조·±1상관/유한표본bias 대조
 | 16 | `test: validate key-dependent linear correlations` | 완료 | `e96c63a09b483800c29640fa995257f0534476f2` / 선형후보4개 A4/B64 새자료검증·키별부호rho/제곱bias/구간·power/Holm 보존·부호일치 요구/풀링 없음; 관심효과 재현없고 추가복제 미진입
-| 17 | `feat: construct bounded boomerang experiments` | 완료 | CCA 정역 quartet·퇴화/중복 query 제외/비용분리·0R대조·1/2/3R 독립E/D검사·Sbox BCT전수; 0/1/2/3/4/5/6/8R 각8키×1024시도·희귀성공률 임계값 사전등록
-| 18 | `test: verify boomerang and subkey-recovery candidates` | 대기 | — |
+| 17 | `feat: construct bounded boomerang experiments` | 완료 | `5c897d46b11baf10049abae1119a137f72a506c0` / CCA 정역 quartet·퇴화/중복 query 제외/비용분리·0R대조·1/2/3R 독립E/D검사·Sbox BCT전수; 0/1/2/3/4/5/6/8R 각8키×1024시도·희귀성공률 임계값 사전등록
+| 18 | `test: verify boomerang and subkey-recovery candidates` | 완료 | 2R CCA후보 A1/B16/복제8×16384유효quartet 재현; 공격자PC만받는2R k3필터·fixed64쌍15비트 후보축소 및8차분256쌍으로32/32시험키32비트유일복구·정보경계/오류검사
 | 19 | `docs: compare attack families and search gaps` | 대기 | — |
 | 20 | `feat: validate candidates with master-key schedules` | 대기 | — |
 | 21 | `feat: evaluate registered full-round hypotheses` | 대기 | — |

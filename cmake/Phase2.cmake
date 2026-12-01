@@ -42,3 +42,7 @@ if(BUILD_TESTING)
   add_test(NAME phase2_linear_controls COMMAND ${Python3_EXECUTABLE}
       ${CMAKE_CURRENT_SOURCE_DIR}/research/phase2/test_linear.py)
 endif()
+if(BUILD_TESTING)
+  add_test(NAME phase2_attacker_boundary COMMAND ${Python3_EXECUTABLE}
+      ${CMAKE_CURRENT_SOURCE_DIR}/research/phase2/test_attacks.py --driver $<TARGET_FILE:phase2_oracle>)
+endif()

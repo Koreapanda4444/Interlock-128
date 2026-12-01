@@ -46,3 +46,7 @@ from validate_linear import validate as validate_linear
 STAGES['linear_validation']=(validate_linear,True)
 from boomerang import boomerang
 STAGES['boomerang']=(boomerang,True)
+from validate_boomerang import validate_boomerang
+STAGES['boomerang_validation']=(validate_boomerang,False)
+from subkey import subkey
+STAGES['subkey']=(subkey,True)

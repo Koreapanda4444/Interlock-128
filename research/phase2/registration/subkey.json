@@ -1,0 +1,94 @@
+{
+  "attacker_interface": "plaintext/ciphertext tuples only; no key, schedule or truth callback",
+  "experiments": [
+    {
+      "id": "P2-SUBKEY-v1",
+      "keys": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "pairs_per_difference": 64,
+      "word0_difference_bits": [
+        0
+      ]
+    },
+    {
+      "id": "P2-SUBKEY-v2",
+      "keys": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "pairs_per_difference": 32,
+      "word0_difference_bits": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28
+      ]
+    }
+  ],
+  "forbidden_inference": "not master key recovery or a4R/28R attack",
+  "registration_timing": "before any2R subkey-recovery measurements; v2 derived from the same proven unchanged-word3 relation, with multiple nonzero word0-only differences to excite all last-FS nibbles",
+  "reported_targets": [
+    "candidate nibble sets",
+    "singleton nibbles",
+    "candidate-box reduction",
+    "second-round k3 word when unique"
+  ]
+}
