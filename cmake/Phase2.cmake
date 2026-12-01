@@ -53,4 +53,6 @@ endif()
 if(BUILD_TESTING)
   add_test(NAME phase2_independent_predicates COMMAND ${Python3_EXECUTABLE}
       ${CMAKE_CURRENT_SOURCE_DIR}/research/phase2/test_independent.py)
+  add_test(NAME phase2_evidence_integrity COMMAND ${Python3_EXECUTABLE}
+      ${CMAKE_CURRENT_SOURCE_DIR}/research/phase2/test_reporting.py)
 endif()

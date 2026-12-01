@@ -9,6 +9,18 @@ import sys
 import time
 
 
+def completion_scope(stages, definitions):
+    """A selected-stage run must not claim execution of all mandatory research."""
+    required = {name for name, (_, mandatory) in definitions.items() if mandatory}
+    finished = {'complete', 'attempted_with_unresolved'}
+    return {
+        'mandatory_attempts_executed': required.issubset(stages) and all(
+            stages[name]['status'] in finished for name in required),
+        'all_registered_stages_evaluated': set(stages) == set(definitions),
+        'executed_stage_ids': sorted(stages),
+    }
+
+
 def supervise(args):
     import psutil
     from common import atomic
@@ -82,7 +94,7 @@ def worker(args):
             if status=='not_run_gate_unmet' and required:raise AssertionError('mandatory stage cannot silently skip')
             ctx.save(current,data,status)
         ctx.deadline.remaining();ctx.report['status']='complete'
-        ctx.report['mandatory_attempts_executed']=True
+        ctx.report.update(completion_scope(ctx.results, STAGES))
         ctx.report['conditional_not_run']=[k for k,v in ctx.results.items() if v['status']=='not_run_gate_unmet']
     except (BudgetExceeded,subprocess.TimeoutExpired) as exc:
         ctx.report.update(status='incomplete',reason=str(exc),current_stage=current)

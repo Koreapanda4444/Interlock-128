@@ -12,7 +12,7 @@
 | --- | --- |
 | 연구 명세·등록 | 완료. [규약](protocol_ko.md)과 [실험 등록](../../research/phase2/registration/protocol.json)에 질문·사건·선정·표본·예산·진입 조건 고정 |
 | 구현 | 배치 오라클·정확 모델·공격별 탐색/검증·예산 감독·결과 추적 구현. 최종 새 체크아웃 인수는 [인수 기록](acceptance_ko.md)에서 별도 판정 |
-| 필수 연구 실행 | full의 필수 16단계 완료. 조건부 전라운드 2단계는 gate 미충족으로 미실행 |
+| 필수 연구 실행 | 필수 15단계와 진입 조건을 충족한 boomerang 검증 1단계 완료. 조건부 전라운드 2단계는 gate 미충족으로 미실행 |
 | 주장 검증 | 아래의 구체 반례·유한 표본 복구·CCA 재현 범위에 한정. UNSAT 외부 증명 검사는 미실행 |
 | 전라운드 공격·안전성 | 연결 후보 미확보. 전라운드 공격 성공·실패 또는 안전성 입증으로 판정하지 않음 |
 
@@ -111,8 +111,8 @@ pipeline 소유 배치 어댑터는 14,218,961블록·6,332요청을 처리했�
 OpenSSL 3 개발 파일과 CMake 3.20 이상을 설치한 뒤 다음을 실행한다. Python 의존성은 3.12 환경을 기준으로 고정했다.
 
 ```sh
-python3.12 -m venv .venv-phase2
-. .venv-phase2/bin/activate
+python3.12 -m venv build-phase2-env
+. build-phase2-env/bin/activate
 python -m pip install -r research/phase2/requirements.txt
 cmake -S . -B build-phase2 -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=ON -DCRYPTO_BUILD_BENCHMARKS=ON -DCRYPTO_BUILD_PHASE2=ON -DPython3_EXECUTABLE="$(command -v python)"
 cmake --build build-phase2 --config Release -j 2

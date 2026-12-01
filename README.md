@@ -45,4 +45,4 @@ int main(void) {
 }
 ```
 
-2차 연구 규약과 조건부 실험 기준은 [연구 규약](docs/phase2/protocol_ko.md)에 있습니다. `CRYPTO_BUILD_PHASE2=ON`으로 연구 실행 파일과 검사를 추가하며, 별도의 고정 Python 의존성이 필요합니다. 제품 전용 빌드와 공개 API에는 축소 라운드·자유 서브키 경로가 포함되지 않습니다.
+2차 연구 규약과 조건부 실험 기준은 [연구 규약](docs/phase2/protocol_ko.md), 새 체크아웃 검증과 실제 범위는 [2차 인수 기록](docs/phase2/acceptance_ko.md)에 있습니다. `CRYPTO_BUILD_PHASE2=ON`으로 연구 실행 파일과 검사를 추가하며, 별도의 고정 Python 의존성이 필요합니다. 제품 전용 빌드와 공개 API에는 축소 라운드·자유 서브키 경로가 포함되지 않습니다.

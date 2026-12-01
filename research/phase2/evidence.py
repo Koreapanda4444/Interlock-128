@@ -102,6 +102,30 @@ def package(work, destination, source_commit):
     return summary
 
 
+def verify_records(destination):
+    """Check recorded observations against both original bytes and stage hashes."""
+    destination = Path(destination)
+    summary = json.loads((destination / 'full-summary.json').read_text())
+    if set(summary['stages']) != set(RESULT_FILES):
+        raise AssertionError('recorded full-run stage inventory changed')
+    stages = {}
+    for name, filename in RESULT_FILES.items():
+        entry = summary['stages'][name]
+        if entry['file'] != filename:
+            raise AssertionError('unexpected stage result path')
+        raw = (destination / filename).read_bytes()
+        if hashlib.sha256(raw).hexdigest() != entry['file_sha256']:
+            raise AssertionError('recorded stage bytes changed: ' + name)
+        value = json.loads(raw)
+        if (value['status'] != entry['status'] or
+            canonical_hash(observations(value)) != entry['observations_sha256']):
+            raise AssertionError('recorded observations changed: ' + name)
+        stages[name] = value
+    if findings({'stages': stages}) != summary['findings']:
+        raise AssertionError('summary claims disagree with underlying results')
+    return summary
+
+
 if __name__ == '__main__':
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--work', type=Path, required=True)

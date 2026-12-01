@@ -28,8 +28,8 @@
 | 22 | `test: independently validate full-round findings` | 완료 | `beeb4693e7ebde2067fc36c4e98bfdcc06f1e095` / 조건부 새키/새자료28R 전블록 독립Python/별도scalar사건·power/Holm 검증경로 구현; 166+55독립predicate 대조·실제후보없음 분기0검사로 기록, 성공/음성 미계수
 | 23 | `feat: estimate attack time data and memory costs` | 완료 | `094d199b100eb56fec90b4e5dc76c093e782959e` / 실제 공격질의/후보상자/오프라인/전처리/메모리 분리 완료; 추가fix는 이전선정질의 포함 귀무상계와 실패JSON 보강·최종 full 재실행 완료: 원시계수·복구·독립검증 동일
 | 24 | `docs: record negative and unresolved findings` | 완료 | `aae79aca32ce1a3386cf862a5d9f0ee0e2b0333a` / 검출/관심효과 미재현·탐색 검정력 한계·적분 표본관측·boomerang3R+성공0·unknown/timeout/조건부미진입·28R미검사를 기계판정/한국어로 분리
-| 25 | `docs: write phase-two cryptanalysis report` | 완료 | 18단계 full과 보수적 상계 재실행·원시계수/복구/CCA 관측 동일 확인; 통합 한국어 보고서·실행명령·재귀hash/단계추적·축소공격과28R미검사 구분
-| 26 | `test: verify phase-two clean-checkout acceptance` | 대기 | — |
+| 25 | `docs: write phase-two cryptanalysis report` | 완료 | `a40901d5ba36c9baf693c840ae365cc931e782e0` / 18단계 full과 보수적 상계 재실행·원시계수/복구/CCA 관측 동일 확인; 통합 한국어 보고서·실행명령·재귀hash/단계추적·축소공격과28R미검사 구분
+| 26 | `test: verify phase-two clean-checkout acceptance` | 완료 | 새 checkout25 Release34/34·ASan/UBSan33/33·1차6단계/2차18단계 full 관측 전부재현·제품설치/연구단독 통과; 최종 Release35/35·증거변조거부/부분실행상태 보강, 발행SHA 재검증
 
 추가 수정: 중간 커밋마다 쌓이는 CI가 최종 인수를 지연하지 않도록 두 workflow를 workflow/ref별 최신 실행으로 제한했다. 대체된 실행의 cancelled는 코드 실패나 성공으로 세지 않는다. 이 수정은 제품/연구 수식을 바꾸지 않는다.
 
