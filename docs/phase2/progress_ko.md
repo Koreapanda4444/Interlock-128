@@ -4,8 +4,8 @@
 
 | 번호 | 제목 | 상태 | 검증 / SHA |
 | ---: | --- | --- | --- |
-| 01 | `docs: define phase-two research protocol` | 완료 | 질문·고정코어·필수/조건부 gate·표본/가설군·통계·4h/8GiB/64solver 상한 및26단위 고정
-| 02 | `test: freeze first-phase baselines` | 대기 | — |
+| 01 | `docs: define phase-two research protocol` | 완료 | `cfb76d79d4d4cf53369700b60a63bb7b9a93bfe5` / 질문·고정코어·필수/조건부 gate·표본/가설군·통계·4h/8GiB/64solver 상한 및26단위 고정
+| 02 | `test: freeze first-phase baselines` | 완료 | 1차53파일 hash 동결·변조거부; Release23/23·1차full6단계21.58초 재실행·모든 수치/후보/cohort 동일
 | 03 | `feat: add batched research oracles` | 대기 | — |
 | 04 | `feat: register experiments and resource budgets` | 대기 | — |
 | 05 | `feat: map round dependencies` | 대기 | — |

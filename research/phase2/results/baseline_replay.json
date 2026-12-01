@@ -1,0 +1,31 @@
+{
+  "all_first_phase_numerical_results_match": true,
+  "baseline_check": {
+    "baseline_commit": "0df38076c5eb682e1dac1685cdfb8e4a176986d1",
+    "first_phase_recorded_stages": 6,
+    "protected_files": 53,
+    "results_are_historical_not_new_runs": true,
+    "status": "passed"
+  },
+  "environment": {
+    "architecture": "x86_64",
+    "build_flags": {
+      "CMAKE_C_FLAGS": "",
+      "CMAKE_C_FLAGS_DEBUG": "-g",
+      "CMAKE_C_FLAGS_RELEASE": "-O3 -DNDEBUG",
+      "CMAKE_GENERATOR": "Unix Makefiles",
+      "CRYPTO_ENABLE_SANITIZERS": "OFF"
+    },
+    "compiler_id": "GNU",
+    "compiler_version": "14.2.0",
+    "configuration": "Release",
+    "openssl": "3.5.9",
+    "os": "Linux",
+    "python": "3.12.14"
+  },
+  "full_elapsed_seconds": 21.576177,
+  "full_report_sha256": "87b8e3b3e06c85fa6d0c19d057d76320c6ed3a6d9a06539f599d1fa00f58a75d",
+  "release_ctest": "23/23",
+  "status": "complete",
+  "tampered_manifest_rejected": true
+}
