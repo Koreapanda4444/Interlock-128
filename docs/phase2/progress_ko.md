@@ -10,8 +10,8 @@
 | 04 | `feat: register experiments and resource budgets` | 완료 | `f74652e3d001e5ec2de346d2f6e7b74a38b33e73` / seed/domain/키구획·표본분리·정확binomial검정력/Holm·재귀hash·원자checkpoint/중복거부·시간/RSS감시 구현; foundation/0예산incomplete 검사·연구CI 추가
 | 05 | `feat: map round dependencies` | 완료 | `99e0f6729fc430812e533d109f49ca0aa474ebda` / 순차갱신·두 덧셈 carry·동일키 AND·회전/재배열의 건전한 지원상계와 비트 의존성; 2R/3R 기준재현·270개 C 포함성검사; 확률/필수의존 주장 제외
 | 06 | `feat: encode exact round bitvector constraints` | 완료 | `1ba0cec378401ccd65435f2977bd65eb60db2774` / Z3 32-bit 원래값쌍 정확FS/FM·두 modular add/AND·정역라운드·고정SHAKE/자유키 모델; 독립 Python/C와179개 Sbox·carry·0..28 경계/KAT 대조 통과
-| 07 | `test: cross-validate constraint witnesses` | 완료 | 実SAT witness C/独立Python再実行・誤出力UNSAT対照・10改変出力拒否・旧c使用の逐次更新誤り検出・freeキー実現性を仮定せず
-| 08 | `feat: probe bounded impossible differentials` | 대기 | — |
+| 07 | `test: cross-validate constraint witnesses` | 완료 | `b7e34fee98b9ec8e4c9b65a65c598d9011868240` / 실제 SAT witness C/독립 Python 재실행·잘못된 출력 UNSAT 대조·10개 변조 출력 거부·옛 c를 쓴 순차갱신 오류 검출·자유키 실현성 분리
+| 08 | `feat: probe bounded impossible differentials` | 완료 | 정확 반례존재12질의: 2R/3R 자유/고정키 UNSAT4개·4/5/6/8R 실제구체 반례 SAT8개 C/Python재실행; SMT원문압축/hash·가정·solver버전·증명checker미실행 보존
 | 09 | `docs: report exact-model assumptions and limits` | 대기 | — |
 | 10 | `feat: register multibit differential families` | 대기 | — |
 | 11 | `feat: search bounded differential candidates` | 대기 | — |

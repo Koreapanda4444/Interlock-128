@@ -32,3 +32,5 @@ def model_validation(ctx):
 STAGES['model']=(model_validation,True)
 from witness import cross_validate
 STAGES['witnesses']=(cross_validate,True)
+from impossible import impossible
+STAGES['impossible']=(impossible,True)
