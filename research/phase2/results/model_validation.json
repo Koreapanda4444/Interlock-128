@@ -1,0 +1,10 @@
+{
+  "data": {
+    "exact_operator_cases": 179,
+    "model": "exact original values in 32-bit modular bitvectors; symbolic nibble If table, independent of C ANF",
+    "scope": "finite cross-checks, not a meta-proof of every model implementation path",
+    "status": "passed",
+    "z3_version": "5.4.1"
+  },
+  "status": "complete"
+}

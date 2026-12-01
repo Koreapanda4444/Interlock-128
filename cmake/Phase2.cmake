@@ -23,3 +23,8 @@ if(BUILD_TESTING)
       ${CMAKE_CURRENT_SOURCE_DIR}/research/phase2/test_foundation.py --driver $<TARGET_FILE:phase2_oracle>)
   set_tests_properties(phase2_foundation PROPERTIES TIMEOUT 60)
 endif()
+if(BUILD_TESTING)
+  add_test(NAME phase2_bitvectors COMMAND ${Python3_EXECUTABLE}
+      ${CMAKE_CURRENT_SOURCE_DIR}/research/phase2/test_model.py --driver $<TARGET_FILE:phase2_oracle>)
+  set_tests_properties(phase2_bitvectors PROPERTIES TIMEOUT 120)
+endif()

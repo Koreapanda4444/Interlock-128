@@ -8,8 +8,8 @@
 | 02 | `test: freeze first-phase baselines` | 완료 | `7697543c16758a1e2583903bde09c6625fb5a39d` / 1차53파일 hash 동결·변조거부; Release23/23·1차full6단계21.58초 재실행·모든 수치/후보/cohort 동일
 | 03 | `feat: add batched research oracles` | 완료 | `628b8cd2a5f4019820e3110eb1609ac50e669d7a` / 연구전용 master/free 정역 batch·요청당 일정1회확장·0..28 Python/legacy 대조696블록·잘못된입력거부; 4/5/6/8/28R 실제 I/O포함 처리량3표본
 | 04 | `feat: register experiments and resource budgets` | 완료 | `f74652e3d001e5ec2de346d2f6e7b74a38b33e73` / seed/domain/키구획·표본분리·정확binomial검정력/Holm·재귀hash·원자checkpoint/중복거부·시간/RSS감시 구현; foundation/0예산incomplete 검사·연구CI 추가
-| 05 | `feat: map round dependencies` | 완료 | 순차갱신·두 덧셈 carry·동일키 AND·회전/재배열의 건전한 지원상계와 비트 의존성; 2R/3R 기준재현·270개 C 포함성검사; 확률/필수의존 주장 제외
-| 06 | `feat: encode exact round bitvector constraints` | 대기 | — |
+| 05 | `feat: map round dependencies` | 완료 | `99e0f6729fc430812e533d109f49ca0aa474ebda` / 순차갱신·두 덧셈 carry·동일키 AND·회전/재배열의 건전한 지원상계와 비트 의존성; 2R/3R 기준재현·270개 C 포함성검사; 확률/필수의존 주장 제외
+| 06 | `feat: encode exact round bitvector constraints` | 완료 | Z3 32-bit 원래값쌍 정확FS/FM·두 modular add/AND·정역라운드·고정SHAKE/자유키 모델; 독립 Python/C와179개 Sbox·carry·0..28 경계/KAT 대조 통과
 | 07 | `test: cross-validate constraint witnesses` | 대기 | — |
 | 08 | `feat: probe bounded impossible differentials` | 대기 | — |
 | 09 | `docs: report exact-model assumptions and limits` | 대기 | — |

@@ -24,3 +24,9 @@ def foundation(ctx):
 STAGES={'foundation':(foundation,True)}
 from dependencies import dependencies
 STAGES['dependencies']=(dependencies,True)
+
+def model_validation(ctx):
+    from test_model import check
+    ctx.deadline.remaining();result=check(ctx.args.driver);ctx.deadline.remaining();ctx.accept('exact-model-values')
+    return result
+STAGES['model']=(model_validation,True)
