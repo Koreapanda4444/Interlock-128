@@ -58,3 +58,5 @@ from independent_full import independent_full
 STAGES['independent_full_round']=(independent_full,False)
 from costs import costs
 STAGES['costs']=(costs,True)
+from negative import negative
+STAGES['negative']=(negative,True)

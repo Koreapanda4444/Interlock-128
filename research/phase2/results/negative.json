@@ -1,0 +1,171 @@
+{
+  "analysis_source_sha256": "4365412b7072d3f59e8605fed167a00b04fc4fedaedbcb3f44ff33af679efb15",
+  "data": {
+    "boomerang_zero_success_observations": [
+      {
+        "attempts": 8192,
+        "rounds": 3,
+        "scope": "one registered alpha/beta, eight sample keys; not all boomerangs",
+        "successes": 0
+      },
+      {
+        "attempts": 8192,
+        "rounds": 4,
+        "scope": "one registered alpha/beta, eight sample keys; not all boomerangs",
+        "successes": 0
+      },
+      {
+        "attempts": 8192,
+        "rounds": 5,
+        "scope": "one registered alpha/beta, eight sample keys; not all boomerangs",
+        "successes": 0
+      },
+      {
+        "attempts": 8192,
+        "rounds": 6,
+        "scope": "one registered alpha/beta, eight sample keys; not all boomerangs",
+        "successes": 0
+      },
+      {
+        "attempts": 8192,
+        "rounds": 8,
+        "scope": "one registered alpha/beta, eight sample keys; not all boomerangs",
+        "successes": 0
+      }
+    ],
+    "discovery_power_scope": "discovery is exploratory; only selected A/B hypotheses have planned effect-power guarantees",
+    "full_round": {
+      "execution_status": "not_run_gate_unmet",
+      "hypotheses_executed": 0,
+      "independent_status": "not_in_source_run",
+      "meaning": "connection candidate unavailable; unperformed28R tests are not negative findings"
+    },
+    "integral": {
+      "conditional_groups_entered": 0,
+      "structures_exhausted": 1024,
+      "universal_key_basepoint_or_higher_order_claim": false
+    },
+    "research_execution_scope": "mandatory registered cases complete if enclosing run complete; conditional cases are reported separately",
+    "security_approval_or_28R_safety_proof": false,
+    "solver": {
+      "attempted_queries": 12,
+      "external_UNSAT_proof_checker_run": false,
+      "sat": 8,
+      "unknown_is_not_unsat": true,
+      "unknown_or_timeout": [],
+      "unsat": 4
+    },
+    "statistical_confirmations": [
+      {
+        "additional_replication_not_entered": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "classifications": [
+          {
+            "A_reproduced_at_interest": false,
+            "B_keys_at_interest": [],
+            "candidate": 0,
+            "classification": "not reproduced at registered effect",
+            "full_round_statistical_gate_met": false,
+            "replication_entered": false,
+            "rounds": 4
+          },
+          {
+            "A_reproduced_at_interest": false,
+            "B_keys_at_interest": [],
+            "candidate": 1,
+            "classification": "not reproduced at registered effect",
+            "full_round_statistical_gate_met": false,
+            "replication_entered": false,
+            "rounds": 5
+          },
+          {
+            "A_reproduced_at_interest": false,
+            "B_keys_at_interest": [],
+            "candidate": 2,
+            "classification": "not reproduced at registered effect",
+            "full_round_statistical_gate_met": false,
+            "replication_entered": false,
+            "rounds": 6
+          },
+          {
+            "A_reproduced_at_interest": false,
+            "B_keys_at_interest": [],
+            "candidate": 3,
+            "classification": "not reproduced at registered effect",
+            "full_round_statistical_gate_met": false,
+            "replication_entered": false,
+            "rounds": 8
+          }
+        ],
+        "confirmatory_at_registered_effect": true,
+        "family": "differential_validation",
+        "meaning": "failure to reproduce the selected hypotheses at specified effect; not absence of smaller effects, weak keys or all other masks"
+      },
+      {
+        "additional_replication_not_entered": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "classifications": [
+          {
+            "A_reproduced_at_interest": false,
+            "B_keys_at_interest": [],
+            "candidate": 0,
+            "classification": "not reproduced at registered effect",
+            "full_round_statistical_gate_met": false,
+            "replication_entered": false,
+            "rounds": 4
+          },
+          {
+            "A_reproduced_at_interest": false,
+            "B_keys_at_interest": [],
+            "candidate": 1,
+            "classification": "not reproduced at registered effect",
+            "full_round_statistical_gate_met": false,
+            "replication_entered": false,
+            "rounds": 5
+          },
+          {
+            "A_reproduced_at_interest": false,
+            "B_keys_at_interest": [],
+            "candidate": 2,
+            "classification": "not reproduced at registered effect",
+            "full_round_statistical_gate_met": false,
+            "replication_entered": false,
+            "rounds": 6
+          },
+          {
+            "A_reproduced_at_interest": false,
+            "B_keys_at_interest": [],
+            "candidate": 3,
+            "classification": "not reproduced at registered effect",
+            "full_round_statistical_gate_met": false,
+            "replication_entered": false,
+            "rounds": 8
+          }
+        ],
+        "confirmatory_at_registered_effect": true,
+        "family": "linear_validation",
+        "meaning": "failure to reproduce the selected hypotheses at specified effect; not absence of smaller effects, weak keys or all other masks"
+      }
+    ],
+    "unsearched": [
+      "all trails/hulls and rigorous probability bounds",
+      "other boomerang splits/switches",
+      "MITM",
+      "related-master-key attacks",
+      "algebraic attacks",
+      "higher-order/larger integral structures",
+      "all multiword input differences and all output/linear masks",
+      "full-round subkey/master recovery"
+    ]
+  },
+  "input_sha256": "b6940f6f97d1f1d640bf1d130e4676f4b23dd7da1cc98f4fc9e4a9acd191bb35",
+  "status": "complete"
+}
