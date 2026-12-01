@@ -42,3 +42,5 @@ int main(void) {
     return status != INTERLOCK_OK || memcmp(plaintext, recovered, sizeof(plaintext)) != 0;
 }
 ```
+
+2차 연구는 [연구 규약](docs/phase2/protocol_ko.md)과 [별도 진행표](docs/phase2/progress_ko.md)에서 추적합니다. 1차32개 계획과2차26개 계획은 구분합니다.

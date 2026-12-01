@@ -1,0 +1,32 @@
+# 2차 연구 진행표
+
+기준: `0df38076c5eb682e1dac1685cdfb8e4a176986d1`. 1차 이력33개 보존. 2차01~26 전체 구현·연구·검증·커밋·푸시 승인. 푸시 사이 인위적 대기 없음. 제품 수식/코어/KAT 보존. 최종 자기 SHA는 인계 응답에 기록한다.
+
+| 번호 | 제목 | 상태 | 검증 / SHA |
+| ---: | --- | --- | --- |
+| 01 | `docs: define phase-two research protocol` | 완료 | 질문·고정코어·필수/조건부 gate·표본/가설군·통계·4h/8GiB/64solver 상한 및26단위 고정
+| 02 | `test: freeze first-phase baselines` | 대기 | — |
+| 03 | `feat: add batched research oracles` | 대기 | — |
+| 04 | `feat: register experiments and resource budgets` | 대기 | — |
+| 05 | `feat: map round dependencies` | 대기 | — |
+| 06 | `feat: encode exact round bitvector constraints` | 대기 | — |
+| 07 | `test: cross-validate constraint witnesses` | 대기 | — |
+| 08 | `feat: probe bounded impossible differentials` | 대기 | — |
+| 09 | `docs: report exact-model assumptions and limits` | 대기 | — |
+| 10 | `feat: register multibit differential families` | 대기 | — |
+| 11 | `feat: search bounded differential candidates` | 대기 | — |
+| 12 | `test: reproduce differential candidates independently` | 대기 | — |
+| 13 | `feat: probe small integral structures` | 대기 | — |
+| 14 | `docs: classify differential and integral evidence` | 대기 | — |
+| 15 | `feat: screen registered linear masks` | 대기 | — |
+| 16 | `test: validate key-dependent linear correlations` | 대기 | — |
+| 17 | `feat: construct bounded boomerang experiments` | 대기 | — |
+| 18 | `test: verify boomerang and subkey-recovery candidates` | 대기 | — |
+| 19 | `docs: compare attack families and search gaps` | 대기 | — |
+| 20 | `feat: validate candidates with master-key schedules` | 대기 | — |
+| 21 | `feat: evaluate registered full-round hypotheses` | 대기 | — |
+| 22 | `test: independently validate full-round findings` | 대기 | — |
+| 23 | `feat: estimate attack time data and memory costs` | 대기 | — |
+| 24 | `docs: record negative and unresolved findings` | 대기 | — |
+| 25 | `docs: write phase-two cryptanalysis report` | 대기 | — |
+| 26 | `test: verify phase-two clean-checkout acceptance` | 대기 | — |
