@@ -9,7 +9,8 @@ def permutation_tv(n):
 
 
 def pvalues(counts,n,p0):
-    counts=np.asarray(counts)
+    counts=np.asarray(counts,dtype=np.int64)
+    if n<=0 or np.any(counts<0) or np.any(counts>n):raise ValueError("invalid binomial counts")
     return np.minimum(1.0,2*np.minimum(binom.cdf(counts,n,p0),binom.sf(counts-1,n,p0))+permutation_tv(n))
 
 

@@ -34,3 +34,5 @@ from witness import cross_validate
 STAGES['witnesses']=(cross_validate,True)
 from impossible import impossible
 STAGES['impossible']=(impossible,True)
+from differential import discovery
+STAGES['differential']=(discovery,True)

@@ -13,6 +13,8 @@ def check(driver):
     root=Path(__file__).resolve().parents[2]
     assert holm([.01,.03,.04])==[.03,.06,.06]
     assert abs(float(pvalues(0,1,.5))-1)<1e-12
+    import numpy as np
+    assert float(pvalues(np.uint64(0),1024,1e-6))==1.0
     assert power(16384,.5,.02,64)['adequate']
     assert not power(64,.5,.02,64)['adequate']
     assert correlation(4,8)['squared_unbiased']<0

@@ -30,3 +30,7 @@ if(BUILD_TESTING)
   add_test(NAME phase2_families COMMAND ${Python3_EXECUTABLE}
       ${CMAKE_CURRENT_SOURCE_DIR}/research/phase2/test_families.py)
 endif()
+
+if(BUILD_TESTING)
+  add_test(NAME phase2_differential_events COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/research/phase2/test_differential.py)
+endif()

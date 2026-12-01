@@ -1,0 +1,142 @@
+{
+  "data": {
+    "all_keys_and_events_included": true,
+    "completed_rows": 4288,
+    "discovery_is_exploratory": true,
+    "familywise_holm_rejections": 0,
+    "frozen_before_validation": true,
+    "generator_binding": "163b44998cbba663cd42180cb5a31d86ede9645c592284542779f52ff1b45641",
+    "hypotheses": 711808,
+    "minimum_effect_planned_for_confirmation": 0.02,
+    "pairs": 4390912,
+    "planned_rows": 4288,
+    "profile": "full",
+    "raw_count_file": "/workspace/scratch/9d53c7de70ec/Interlock/build-phase2/p11-final/differential-counts.jsonl",
+    "raw_count_sha256": "a79e929edbabddb1a84b70c2d18c319583c48333bd464538ffe9d25d341b07c1",
+    "registration_sha256": "c056348ebe4cfc172493dfa8602b2d75f4e9ea97786c32b5c4683371b1490b5a",
+    "selected_candidates": [
+      {
+        "count": 438,
+        "difference": {
+          "hex": "00000000000000000000000000000800",
+          "id": 115,
+          "name": "bit-115",
+          "words": [
+            0,
+            0,
+            0,
+            524288
+          ]
+        },
+        "discovery_holm_p": 1.0,
+        "discovery_key": 4,
+        "event": {
+          "id": 48,
+          "kind": "bit_one",
+          "mask_hex": "00000000000000000001000000000000",
+          "name": "output-bit-048-one",
+          "null_denominator": "340282366920938463463374607431768211455",
+          "null_numerator": "170141183460469231731687303715884105728",
+          "p0": 0.5,
+          "values": null
+        },
+        "input_sha256": "9212e0c89cf5004a3bace81fc51eeb10dd1c8e6abe4718526a3d93ec656e8a9b",
+        "n": 1024,
+        "raw_p": 4.198184920102427e-06,
+        "rounds": 4
+      },
+      {
+        "count": 588,
+        "difference": {
+          "hex": "00000010000000000000000000000000",
+          "id": 28,
+          "name": "bit-028",
+          "words": [
+            268435456,
+            0,
+            0,
+            0
+          ]
+        },
+        "discovery_holm_p": 1.0,
+        "discovery_key": 6,
+        "event": {
+          "id": 97,
+          "kind": "bit_one",
+          "mask_hex": "00000002000000000000000000000000",
+          "name": "output-bit-097-one",
+          "null_denominator": "340282366920938463463374607431768211455",
+          "null_numerator": "170141183460469231731687303715884105728",
+          "p0": 0.5,
+          "values": null
+        },
+        "input_sha256": "5e5418b53d226a59737093b8db2dec18b93bea4620b9357357ba39418836b270",
+        "n": 1024,
+        "raw_p": 2.2788200245018114e-06,
+        "rounds": 5
+      },
+      {
+        "count": 586,
+        "difference": {
+          "hex": "00000000100000000000000000000000",
+          "id": 36,
+          "name": "bit-036",
+          "words": [
+            0,
+            16,
+            0,
+            0
+          ]
+        },
+        "discovery_holm_p": 1.0,
+        "discovery_key": 5,
+        "event": {
+          "id": 39,
+          "kind": "bit_one",
+          "mask_hex": "00000000000000000000008000000000",
+          "name": "output-bit-039-one",
+          "null_denominator": "340282366920938463463374607431768211455",
+          "null_numerator": "170141183460469231731687303715884105728",
+          "p0": 0.5,
+          "values": null
+        },
+        "input_sha256": "bf9b6d4561bfac07166ca9ea043b401caaeb162f5a8600c779c3bc1b988e51b9",
+        "n": 1024,
+        "raw_p": 4.198184920102427e-06,
+        "rounds": 6
+      },
+      {
+        "count": 444,
+        "difference": {
+          "hex": "00000000000000000000000010000000",
+          "id": 100,
+          "name": "bit-100",
+          "words": [
+            0,
+            0,
+            0,
+            16
+          ]
+        },
+        "discovery_holm_p": 1.0,
+        "discovery_key": 1,
+        "event": {
+          "id": 89,
+          "kind": "bit_one",
+          "mask_hex": "00000000020000000000000000000000",
+          "name": "output-bit-089-one",
+          "null_denominator": "340282366920938463463374607431768211455",
+          "null_numerator": "170141183460469231731687303715884105728",
+          "p0": 0.5,
+          "values": null
+        },
+        "input_sha256": "b371d5cd11bd634efda6773da3373b0a8887b24f98853508b6608aa06e8f2fe2",
+        "n": 1024,
+        "raw_p": 2.3941487323887336e-05,
+        "rounds": 8
+      }
+    ],
+    "selected_sha256": "28afacc8eaf30553eaececbbcc0c11946e27ad3f4687203068954e0aa1a9a7f7"
+  },
+  "status": "complete"
+}
