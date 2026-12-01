@@ -40,3 +40,5 @@ from validate_differential import validate as validate_differential
 STAGES['differential_validation']=(validate_differential,True)
 from integral import integral
 STAGES['integral']=(integral,True)
+from linear import linear
+STAGES['linear']=(linear,True)

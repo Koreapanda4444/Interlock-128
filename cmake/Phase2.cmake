@@ -38,3 +38,7 @@ if(BUILD_TESTING)
   add_test(NAME phase2_confirmation_controls COMMAND ${Python3_EXECUTABLE}
       ${CMAKE_CURRENT_SOURCE_DIR}/research/phase2/test_confirmation.py)
 endif()
+if(BUILD_TESTING)
+  add_test(NAME phase2_linear_controls COMMAND ${Python3_EXECUTABLE}
+      ${CMAKE_CURRENT_SOURCE_DIR}/research/phase2/test_linear.py)
+endif()

@@ -1,0 +1,455 @@
+{
+  "data": {
+    "correlation_bias_model": "unbiased rho^2 estimator under iid Bernoulli reference; finite-permutation p inflation applied",
+    "familywise_holm_rejections": 0,
+    "frozen_before_validation": true,
+    "generator_binding": "7b52d6cd3620a7db7770db772d2a1ed3c14eeb89615738a23b064b77ee94b857",
+    "hypotheses": 12288,
+    "keys_not_pooled": true,
+    "plaintext_blocks": 32768,
+    "profile": "full",
+    "raw_file": "/workspace/scratch/9d53c7de70ec/Interlock/build-phase2/p15/linear-counts.jsonl",
+    "raw_sha256": "0e1a0af9ccdbb70cb09a0cd162a84c63c592cb65dc586fae123d969961730611",
+    "registration_sha256": "0b5314cf0b9d8d5272dc186aeafdcdeee281ffe3a221bdf4fe3fc49cb389a663",
+    "rows": 32,
+    "selected_candidates": [
+      {
+        "correlation": {
+          "absolute_is_biased_no_unbiased_absolute_claim": true,
+          "null_expected_raw_square": 0.0009765625,
+          "signed": -0.111328125,
+          "squared_unbiased": 0.011428549608993158
+        },
+        "count": 455,
+        "discovery_holm_p": 1.0,
+        "discovery_key": 0,
+        "event": {
+          "kind": "linear_agreement",
+          "p0": 0.5
+        },
+        "input_sha256": "c9efb25ec3d87f9833ef71453b60c739d3c5c2c381af4bf2a3bd79b7c42b6f96",
+        "mask": {
+          "id": 197,
+          "input_bit": 65,
+          "output_bit": 91,
+          "output_rotation": 26
+        },
+        "n": 1024,
+        "raw_p": 0.0004084537494089378,
+        "rounds": 4
+      },
+      {
+        "correlation": {
+          "absolute_is_biased_no_unbiased_absolute_claim": true,
+          "null_expected_raw_square": 0.0009765625,
+          "signed": 0.109375,
+          "squared_unbiased": 0.010997067448680353
+        },
+        "count": 568,
+        "discovery_holm_p": 1.0,
+        "discovery_key": 2,
+        "event": {
+          "kind": "linear_agreement",
+          "p0": 0.5
+        },
+        "input_sha256": "2d469907e5997806e9ea4cf007ae119100c359d1284313aadc42b71c70bcfaa8",
+        "mask": {
+          "id": 332,
+          "input_bit": 110,
+          "output_bit": 8,
+          "output_rotation": 26
+        },
+        "n": 1024,
+        "raw_p": 0.0005168321681825804,
+        "rounds": 5
+      },
+      {
+        "correlation": {
+          "absolute_is_biased_no_unbiased_absolute_claim": true,
+          "null_expected_raw_square": 0.0009765625,
+          "signed": -0.138671875,
+          "squared_unbiased": 0.01827116935483871
+        },
+        "count": 441,
+        "discovery_holm_p": 0.1253322053788167,
+        "discovery_key": 7,
+        "event": {
+          "kind": "linear_agreement",
+          "p0": 0.5
+        },
+        "input_sha256": "b024a2635567f21eb6df3d1cc3cd9110912f26fe689bc00f294499dbafd636ee",
+        "mask": {
+          "id": 242,
+          "input_bit": 80,
+          "output_bit": 106,
+          "output_rotation": 26
+        },
+        "n": 1024,
+        "raw_p": 1.0199560984604224e-05,
+        "rounds": 6
+      },
+      {
+        "correlation": {
+          "absolute_is_biased_no_unbiased_absolute_claim": true,
+          "null_expected_raw_square": 0.0009765625,
+          "signed": 0.12109375,
+          "squared_unbiased": 0.013700513196480938
+        },
+        "count": 574,
+        "discovery_holm_p": 1.0,
+        "discovery_key": 1,
+        "event": {
+          "kind": "linear_agreement",
+          "p0": 0.5
+        },
+        "input_sha256": "fcb61edb18480a2d26168c42b824d2af7aec9279c047727ab0d1fd6678d9995c",
+        "mask": {
+          "id": 119,
+          "input_bit": 39,
+          "output_bit": 65,
+          "output_rotation": 26
+        },
+        "n": 1024,
+        "raw_p": 0.00011904656004012869,
+        "rounds": 8
+      }
+    ],
+    "selected_masks_per_key": [
+      {
+        "key_correlations": [
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 455,
+            "key_index": 0,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": -0.111328125,
+            "squared_unbiased": 0.011428549608993158
+          },
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 509,
+            "key_index": 1,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": -0.005859375,
+            "squared_unbiased": -0.0009431512707722385
+          },
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 505,
+            "key_index": 2,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": -0.013671875,
+            "squared_unbiased": -0.0007904142228739002
+          },
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 522,
+            "key_index": 3,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": 0.01953125,
+            "squared_unbiased": -0.0005956744868035191
+          },
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 535,
+            "key_index": 4,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": 0.044921875,
+            "squared_unbiased": 0.0010424303519061583
+          },
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 514,
+            "key_index": 5,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": 0.00390625,
+            "squared_unbiased": -0.0009622434017595308
+          },
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 497,
+            "key_index": 6,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": -0.029296875,
+            "squared_unbiased": -0.00011837121212121212
+          },
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 508,
+            "key_index": 7,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": -0.0078125,
+            "squared_unbiased": -0.0009164222873900294
+          }
+        ],
+        "mask": {
+          "id": 197,
+          "input_bit": 65,
+          "output_bit": 91,
+          "output_rotation": 26
+        },
+        "rounds": 4
+      },
+      {
+        "key_correlations": [
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 510,
+            "key_index": 0,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": -0.00390625,
+            "squared_unbiased": -0.0009622434017595308
+          },
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 513,
+            "key_index": 1,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": 0.001953125,
+            "squared_unbiased": -0.0009736986803519062
+          },
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 568,
+            "key_index": 2,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": 0.109375,
+            "squared_unbiased": 0.010997067448680353
+          },
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 523,
+            "key_index": 3,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": 0.021484375,
+            "squared_unbiased": -0.0005154875366568915
+          },
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 520,
+            "key_index": 4,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": 0.015625,
+            "squared_unbiased": -0.0007331378299120235
+          },
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 485,
+            "key_index": 5,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": -0.052734375,
+            "squared_unbiased": 0.0018061155913978494
+          },
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 508,
+            "key_index": 6,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": -0.0078125,
+            "squared_unbiased": -0.0009164222873900294
+          },
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 487,
+            "key_index": 7,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": -0.048828125,
+            "squared_unbiased": 0.0014089992668621701
+          }
+        ],
+        "mask": {
+          "id": 332,
+          "input_bit": 110,
+          "output_bit": 8,
+          "output_rotation": 26
+        },
+        "rounds": 5
+      },
+      {
+        "key_correlations": [
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 496,
+            "key_index": 0,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": -0.03125,
+            "squared_unbiased": 0.0
+          },
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 491,
+            "key_index": 1,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": -0.041015625,
+            "squared_unbiased": 0.0007064088465298143
+          },
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 500,
+            "key_index": 2,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": -0.0234375,
+            "squared_unbiased": -0.000427663734115347
+          },
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 494,
+            "key_index": 3,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": -0.03515625,
+            "squared_unbiased": 0.00025965298142717496
+          },
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 507,
+            "key_index": 4,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": -0.009765625,
+            "squared_unbiased": -0.0008820564516129032
+          },
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 506,
+            "key_index": 5,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": -0.01171875,
+            "squared_unbiased": -0.0008400537634408602
+          },
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 512,
+            "key_index": 6,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": 0.0,
+            "squared_unbiased": -0.0009775171065493646
+          },
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 441,
+            "key_index": 7,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": -0.138671875,
+            "squared_unbiased": 0.01827116935483871
+          }
+        ],
+        "mask": {
+          "id": 242,
+          "input_bit": 80,
+          "output_bit": 106,
+          "output_rotation": 26
+        },
+        "rounds": 6
+      },
+      {
+        "key_correlations": [
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 504,
+            "key_index": 0,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": -0.015625,
+            "squared_unbiased": -0.0007331378299120235
+          },
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 574,
+            "key_index": 1,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": 0.12109375,
+            "squared_unbiased": 0.013700513196480938
+          },
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 523,
+            "key_index": 2,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": 0.021484375,
+            "squared_unbiased": -0.0005154875366568915
+          },
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 534,
+            "key_index": 3,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": 0.04296875,
+            "squared_unbiased": 0.0008706011730205278
+          },
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 494,
+            "key_index": 4,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": -0.03515625,
+            "squared_unbiased": 0.00025965298142717496
+          },
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 528,
+            "key_index": 5,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": 0.03125,
+            "squared_unbiased": 0.0
+          },
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 510,
+            "key_index": 6,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": -0.00390625,
+            "squared_unbiased": -0.0009622434017595308
+          },
+          {
+            "absolute_is_biased_no_unbiased_absolute_claim": true,
+            "count": 495,
+            "key_index": 7,
+            "n": 1024,
+            "null_expected_raw_square": 0.0009765625,
+            "signed": -0.033203125,
+            "squared_unbiased": 0.00012600806451612903
+          }
+        ],
+        "mask": {
+          "id": 119,
+          "input_bit": 39,
+          "output_bit": 65,
+          "output_rotation": 26
+        },
+        "rounds": 8
+      }
+    ],
+    "selected_sha256": "3fd34fa379cb15e6e0fe206b79f55ae21e33faaa664f5e188b82940a3b672223",
+    "sign_agreement_required": false
+  },
+  "status": "complete"
+}
