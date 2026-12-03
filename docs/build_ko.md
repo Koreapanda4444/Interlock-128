@@ -42,3 +42,7 @@ ASAN_OPTIONS=detect_leaks=1:halt_on_error=1 UBSAN_OPTIONS=halt_on_error=1:print_
 Windows MSVC x64에서는 실제 OpenSSL/vcpkg toolchain·triplet을 configure에 전달하고 `Release/`의 실행파일과 `--config Release`를 사용합니다. macOS는 Homebrew 등의 실제 prefix를 지정합니다. CI는 이를 탐지해 Ubuntu GCC/Clang·macOS AppleClang·Windows MSVC를 빌드합니다. 의존성 설치·runner 대기와 코드 실패를 구분하며 미실행 환경을 성공으로 간주하지 않습니다.
 
 과거 로컬 결과:1~13번은 GCC13.3/OpenSSL3.0.13,14번 이후는 GCC14.2/OpenSSL3.5.7/Python3.12입니다. 현재 실측 환경은 결과 JSON과 해당 SHA의 CI 로그를 참조합니다.
+
+## 2차 연구와 현재 검사 구성
+
+2차 도구는 `python -m pip install -r research/phase2/requirements.txt`로 고정 의존성을 준비하고 `CRYPTO_BUILD_PHASE2=ON`을 추가한 별도 build에서 실행합니다. Linux의 1·2차 연구·벤치 전체 구성은 현재 35개 CTest입니다. 2차의 `phase2-smoke`와 전체 실행 조건은 [보고서](phase2/report_ko.md)에 있습니다. 제품 전용 빌드에서는 `CRYPTO_BUILD_PHASE2=OFF`도 유지합니다. 기존 연구 시점별 인수 기록은 각각의 소스 SHA에 대한 결과입니다.

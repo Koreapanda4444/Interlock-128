@@ -1,30 +1,32 @@
 # 구현·연구 인계
 
-## 현재 범위
+## 완료 범위
 
-규범 사양은 [spec_ko.md](spec_ko.md) 하나입니다. C11 전체28라운드 공개 API, OpenSSL SHAKE 키 확장, Python 독립 oracle, 모든 prefix·실패·버퍼·수명·동시성·sanitizer·설치 소비자 검사, 제한된 연구, 비용 측정과 AES 참고가 구현됐습니다. 계획1~32번과 clean-checkout 인수를 완료했습니다. [최종 인수 기록](acceptance_ko.md)에 실제 검증 SHA와 범위를 남겼습니다. 공개 인터페이스의 키/블록 길이·도메인·KAT는 유지했습니다.
+Interlock-128의 1·2차 연구를 완료했습니다. 규범 사양은 [spec_ko.md](spec_ko.md)이며 128비트 블록·256비트 키·28라운드, 도메인·직렬화·KAT·공개 API와 연구 증거를 유지했습니다. C11 라이브러리, 독립 Python 대조, 실패·버퍼·수명·동시성 검사, 설치 소비자, 제한된 암호분석과 측정 자료를 제공합니다.
 
-| 읽을 문서 | 확인할 내용 |
+| 문서 | 내용 |
 | --- | --- |
-| [build_ko.md](build_ko.md) | 실제 의존성·옵션·처음부터 실행할 명령 |
-| [api_ko.md](api_ko.md) | 유효 객체·NULL 초기화·부분 중첩 거부·출력 보존·수명·소거 |
-| [validation_ko.md](validation_ko.md), [sanitizers_ko.md](sanitizers_ko.md) | 독립 대조와 실제 계측 범위·로컬 LSan 제외 |
-| [implementation_audit_ko.md](implementation_audit_ko.md) | GCC 대표 산출물의 검토 범위와 spill 한계 |
-| [research_ko.md](research_ko.md), [security_ko.md](security_ko.md) | seed/등록·성공한 축소 라운드 공격·holdout·미탐색 |
-| [benchmark_ko.md](benchmark_ko.md) | 준비/해제/공개 블록/새 키 비용, AES 단일/배치·가속 조건, 미채택 최적화 |
-| [progress_ko.md](progress_ko.md) | 계획32개와 실제 SHA·추가 수정·CI 이력 |
+| [build_ko.md](build_ko.md), [api_ko.md](api_ko.md) | 빌드·설치·외부 소비자, 소유권·출력 보존·오류 계약 |
+| [validation_ko.md](validation_ko.md), [sanitizers_ko.md](sanitizers_ko.md) | 독립 대조와 실제 계측 범위 |
+| [implementation_audit_ko.md](implementation_audit_ko.md) | 생성 코드·비밀 접근 검토 범위 |
+| [security_ko.md](security_ko.md), [phase2/report_ko.md](phase2/report_ko.md) | 1·2차 결과·질의 가정·계수·witness |
+| [benchmark_ko.md](benchmark_ko.md) | 실측과 비교 조건, 기존 코어 유지 판단 |
+| [acceptance_ko.md](acceptance_ko.md), [phase2/acceptance_ko.md](phase2/acceptance_ko.md) | 각 연구 시점의 인수 소스·검사·실행 자료 |
 
-## 완료 판정의 구분
+## 확인한 결과
 
-기능·메모리 계약 일치, 제한된 컴파일 산출물 검토, 축소 라운드 분석, 성능 측정을 구별합니다. 1R의 k0/k3 복구는 확장키64비트이며 마스터키나28R 복구가 아닙니다. 2R/3R 성질을 전라운드 보안 여유로 바꾸지 않습니다. discovery에서 고른 후보는 다른 키·새 표본의 holdout으로 확인했습니다. 4R/key4의 개별 Wilson 구간이0.5를 제외한 관측도 기록했고 다중 비교 확증으로 해석하지 않습니다.
+1차의 1라운드 k0/k3 복구는 확장 서브키 64비트이며 마스터키 복구가 아닙니다. 2차에서는 실제 SHAKE 일정의 32개 시험 키에서 키당 선택평문 512회로 2라운드 확장 서브키 한 워드 32비트를 복구했습니다. 2라운드 boomerang은 암호화·복호화 오라클을 사용하는 별도 모델에서 새 표본·새 키로 재현했습니다.
 
-스칼라 ANF 변형은 KAT·모든 prefix·full 연구 결과가 같았지만 속도가 일관되지 않아 기존 코어를 유지했습니다. AES 참고는 EVP 호출 단위·가속 사용 가능 조건이 다른 성능 참고이며 동일 보안 강도를 주장하지 않습니다. 제품은 연구 기준선이며 실제 기밀 보호의 승인이 아닙니다.
+기존 2·3라운드 성질의 단순 확장에는 4라운드부터 구체 반례가 있습니다. 등록한 4·5·6·8라운드 차분·선형 후보는 확인 표본에서 관심 효과를 재현하지 못했습니다. 28라운드 공격의 진입 조건을 만족한 후보가 없어 해당 분기는 미실행이며, 공격 부재나 안전성 증명으로 세지 않습니다. [full 요약](../research/phase2/results/full-summary.json)에 단계별 원본·관측 해시와 수행량을 보존했습니다.
 
-## 다음 검토에서 필요한 결정
+스칼라 ANF 후보는 정확성을 유지했지만 일관된 성능 이득을 확보하지 못해 기존 코어를 유지했습니다. AES 실측은 호출 단위·가속 조건이 다른 성능 참고이며 동일 안전 강도 비교가 아닙니다.
 
-- 공개 배포 전에 소유자가 저장소 라이선스를 선택해야 합니다. 현재 임의의 라이선스를 추가하지 않았습니다. OpenSSL 등 의존성의 고지는 각각의 라이선스에 따릅니다.
-- 전체 trail/hull, 다중 차분·MITM·boomerang·관련키·대수 공격은 별도 범위·계산 예산을 정한 후 수행합니다. 현재 미검출은 안전성 증명이 아닙니다.
-- 4R 관측의 원인을 확인하려면 새 seed/키군과 검사 수·예산·다중 비교 처리를 미리 정한 독립 실험이 필요합니다.
-- compiler/CPU/provider별 실제 부채널·spill·더 넓은 기계어 검토와 전문 암호분석은 현재 검사와 분리합니다.
+## 최종 정비 검증
 
-기존 ZIP·옛 채팅·다른 암호 프로젝트 없이 이 저장소에서 재현할 수 있습니다. GUI·운용모드·AEAD·언어 바인딩·배포 릴리즈는 이32개 계획에 포함하지 않습니다. 알고리즘 재설계는 별도 작업으로 다룹니다.
+2026-12-04 정비는 연구 마감 소스 `9e2f297d5fa160e72fdc17d2d73774ba65c54f16`에서 시작했습니다. 암호 코어·공개 헤더·규범 명세·벡터·연구 실행기·결과는 수정하지 않았습니다. 영어 기본 README와 별도 한국어 README를 작성하고 완료 결과·API·재현 자료를 연결했습니다.
+
+Linux GCC 14.2.0 / OpenSSL 3.5.9에서 1·2차 연구·벤치 옵션 ON Release CTest 35/35와 ASan·UBSan 35/35를 통과했습니다. 후자는 `detect_leaks=0`이며 기본 LSan 실행은 실제 ptrace 오류로 차단되어 로컬 누수 검사 성공으로 기록하지 않습니다. CTest에는 53개 동결 파일, 저장 증거 무결성·변조 거부, 독립 C/Python 대조, 설치 prefix 이동·외부 소비자·비공개 심볼 격리가 포함됩니다. 장시간 full 캠페인을 재실행하거나 저장 결과를 덮어쓰지 않았습니다.
+
+연구 마감 SHA의 [portable CI](https://github.com/Koreapanda4444/Interlock-128/actions/runs/46721438677)와 [2차 CI](https://github.com/Koreapanda4444/Interlock-128/actions/runs/46721438577)는 성공했습니다. 정비 커밋의 원격 실행은 해당 HEAD의 [Actions](https://github.com/Koreapanda4444/Interlock-128/actions)에서 구별합니다.
+
+배포 라이선스는 소유자가 선택하지 않은 상태이며 의존성 라이선스는 별도로 적용됩니다. 구현 일치·한정된 기계어 검토·축소 라운드 관측은 전체 암호의 안전성 승인이 아닙니다.

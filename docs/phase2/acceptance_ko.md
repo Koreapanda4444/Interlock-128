@@ -17,7 +17,7 @@
 
 26번에는 저장된 단계 원본 hash·관측 hash·요약 주장의 일치와 계수 변조 거부를 검사하는 테스트를 추가했다. 현재 변경의 Release 검사 **35/35**가 통과했다. `--stages`로 일부 단계만 실행했을 때 전체 필수 연구를 완료했다고 표시하던 상태도 수정하고 실제 부분 실행에서 false임을 확인했다. 이 수정은 암호 수식·생성된 표본·관측값을 바꾸지 않는다.
 
-발행된 [인수 실행 코드](../../research/phase2/acceptance.py)는 위 검사에 더해, 기록한 과거 소스 hash를 해당 Git 커밋의 원본과 대조하고 현재 full의 재귀 hash도 새 체크아웃 파일과 대조한다. 최종26번 SHA 발행 후 같은 코드로 다시 새 체크아웃을 검증하며, 최종 SHA·실측·원격 CI는 인계 응답에서 확인한다. 사전 인수의 driver hash와 발행된 driver는 이 추적성 검사 추가로 다를 수 있다. 위 표의 관측을 최종 SHA에서 이미 실행한 것처럼 기록하지 않는다.
+발행된 [인수 실행 코드](../../research/phase2/acceptance.py)는 위 검사에 더해, 기록한 과거 소스 hash를 해당 Git 커밋의 원본과 대조하고 현재 full의 재귀 hash도 새 체크아웃 파일과 대조한다. 발행된 26번 연구 마감 SHA는 `9e2f297d5fa160e72fdc17d2d73774ba65c54f16`이다. 위 표는 25번 사전 인수의 기록이며 이후 문서 정비에서 전체 캠페인을 다시 실행한 결과로 바꾸지 않는다. 사전 인수의 driver hash와 발행된 driver는 이 추적성 검사 추가로 다를 수 있다. 위 표의 관측을 최종 SHA에서 이미 실행한 것처럼 기록하지 않는다.
 
 ## 완료와 미실행 범위
 
@@ -39,4 +39,4 @@ smoke에는120초, full에는4시간·8GiB·solver60초/질의·최대64질의�
 
 `phase-two-research`는 Linux/Python3.12에서 고정 의존성, 전체 CTest와120초 상한 smoke를 수행하고 실행 자료를 artifact로 보존한다. 기존 `portable-c11`은 Linux GCC/Clang의 Release·ASan/UBSan/LSan, macOS, Windows MSVC의 기존 제품 회귀를 유지한다. macOS/Windows의2차 solver 실험까지 실행했다고 주장하지 않는다.
 
-25번의2차 전용 workflow는 성공했고 Linux GCC/Clang 제품·sanitizer job도 성공했다. 26번 발행 전 관측 시점의 macOS/Windows job은 진행 중이었다. 최종26번의 CI를 별도로 확인하며, 중간 커밋의 cancelled·queued·in_progress를 success로 바꾸지 않는다. workflow/ref별 최신 실행을 유지하는 추가 수정이 중간 실행을 취소할 수 있다.
+25번의2차 전용 workflow는 성공했고 Linux GCC/Clang 제품·sanitizer job도 성공했다. 26번 발행 전 관측 시점의 macOS/Windows job은 진행 중이었다. 최종26번의 [portable CI](https://github.com/Koreapanda4444/Interlock-128/actions/runs/46721438677)와 [2차 CI](https://github.com/Koreapanda4444/Interlock-128/actions/runs/46721438577)는 성공했다. 중간 커밋의 cancelled·queued·in_progress 스냅샷은 당시 기록으로 유지한다. workflow/ref별 최신 실행을 유지하는 추가 수정이 중간 실행을 취소할 수 있다.
