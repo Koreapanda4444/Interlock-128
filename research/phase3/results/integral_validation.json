@@ -1,0 +1,11 @@
+{
+  "data": {
+    "candidates": 0,
+    "checks_executed": 0,
+    "gate_evaluated": true,
+    "missing_is_not_negative": true,
+    "reason": "no registered full-cube monomial exclusion at4/5/6/8/12/28R",
+    "universal_integral_discovered": false
+  },
+  "status": "not_run_gate_unmet"
+}

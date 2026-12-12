@@ -22,8 +22,8 @@
 | 16 | `feat: derive algebraic component representations` | 완료 | `db400eff599cdd1ab3787c4ae67cfe0d1635230d` / Sbox정확ANF2/3/3/3·Booleancarry정확다항식/진리표Möbius 독립일치·멱등/상쇄·32비트FS/FM/정역회로 참조대조
 | 17 | `feat: calculate algebraic degree bounds across rounds` | 완료 | `610f9c277b8f3692dd314aa59b61685d9947e253` / 정/역0..28R128좌표의 차수/변수지원 상계·분포/포화 저장·key차수0·Boolean지원합집합/균형127조건; 실제차수와구분
 | 18 | `feat: measure exact degrees on registered subspaces` | 완료 | `9e6ae2a9308fe701943207c325f3e495135884f5` / 등록2000사례/8038400블록 전수·128좌표정확ANF/최고항/XOR·역Möbius/독립부분집합parity/4000Python블록대조·압축사례와hash 보존
-| 19 | `feat: encode sound monomial propagation constraints` | 완료 | 건전한downward-closed단항식/공유copy/Boolean곱·Sbox출력곱16관계전수·carry/XOR오류대조·등록36질의/216정확공간비교
-| 20 | `test: verify higher-order integral candidates` | 대기 | — |
+| 19 | `feat: encode sound monomial propagation constraints` | 완료 | `68da3f97ed7953d33db73d0c1220debc519d7644` / 건전한downward-closed단항식/공유copy/Boolean곱·Sbox출력곱16관계전수·carry/XOR오류대조·등록36질의/216정확공간비교
+| 20 | `test: verify higher-order integral candidates` | 완료 | 216정확공간과단항식예측/최고항일치·신규적분배제후보0이므로새키확증미진입·상계/제한정확차수/전수검증범위보고
 | 21 | `feat: evaluate bidirectional structural candidates` | 대기 | — |
 | 22 | `docs: evaluate key-schedule attack assumptions` | 대기 | — |
 | 23 | `test: validate structural candidates on independent samples` | 대기 | — |

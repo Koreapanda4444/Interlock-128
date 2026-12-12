@@ -19,9 +19,9 @@ def transform(values):
     return result
 
 
-def cube(structure,structure_index,key,base):
+def cube(structure,structure_index,key,base,label='base'):
     variables=structure['variables'];d=len(variables);indices=np.arange(1<<d,dtype=np.uint32)
-    fixed=int.from_bytes(stream('base',300+structure_index,0,key,base,16),'little')
+    fixed=int.from_bytes(stream(label,300+structure_index,0,key,base,16),'little')
     fixed&=~sum(1<<b for b in variables)
     words=np.empty((1<<d,2),dtype='<u8');words[:,0]=fixed&((1<<64)-1);words[:,1]=fixed>>64
     for i,variable in enumerate(variables):
