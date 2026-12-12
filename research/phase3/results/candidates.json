@@ -1,0 +1,15 @@
+{
+  "data": {
+    "CPA_CCA_or_related_key_experiment_executed": false,
+    "attack_ready_candidates": [],
+    "formal_integral_exclusions": 0,
+    "formal_join_exclusions": 0,
+    "full28_attack_hypotheses_tested": 0,
+    "full28_negative_or_security_proof": false,
+    "gate_evaluated": true,
+    "new_boomerang_switch_basis": false,
+    "phase2_boomerang_recounted_as_new": false,
+    "reason": "no registered, actually applicable full-round attack/data relation"
+  },
+  "status": "not_run_gate_unmet"
+}

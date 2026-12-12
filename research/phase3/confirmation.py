@@ -41,6 +41,12 @@ def integrals(ctx):
 
 def candidates(ctx):
     joins=stage(ctx,'joins');monomial=stage(ctx,'monomial')
+    actual_exclusions=[q for q in monomial['queries'] if q['excluded']]
+    if actual_exclusions!=monomial['certified_integral_candidates']:
+        raise AssertionError('integral candidate inventory disagrees with model query outcomes')
+    join_exclusions=[q for q in joins['queries'] if q['disjoint']]
+    if actual_exclusions or join_exclusions:
+        raise AssertionError('new structural exclusion needs an explicit registered attacker/data model; cannot silently label it no-candidate')
     new_boomerang=False
     # A support compatibility result is not a distinguisher; neither SAT nor a
     # zero-correlation identity supplies a .02 empirical bias by itself.
