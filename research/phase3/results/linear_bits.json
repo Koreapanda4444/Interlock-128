@@ -56,7 +56,7 @@
         "certificate": null,
         "compressed_bytes": 12532,
         "externally_checked": false,
-        "generation_and_serialization_seconds": 0.07787255099992763,
+        "generation_and_serialization_seconds": 0.09949417300003915,
         "kind": "linear",
         "lower_bound": 1,
         "quantification": "nonzero128-bit input and all free same-key schedules",
@@ -70,10 +70,10 @@
         "solver": "Z3 5.4.1",
         "solver_conditional": false,
         "solver_limit_seconds": 2,
-        "solver_seconds": 0.1833197209998616,
+        "solver_seconds": 0.17427798400012762,
         "threshold": 2,
         "verified_word_lower_bound": 1,
-        "wall_seconds": 0.32060159399998156
+        "wall_seconds": 0.34693237699957535
       },
       {
         "actual_upper_bound": null,
@@ -138,7 +138,7 @@
         "certificate": null,
         "compressed_bytes": 18655,
         "externally_checked": false,
-        "generation_and_serialization_seconds": 0.1266108360000544,
+        "generation_and_serialization_seconds": 0.13133234899987656,
         "kind": "linear",
         "lower_bound": 1,
         "quantification": "nonzero128-bit input and all free same-key schedules",
@@ -152,10 +152,10 @@
         "solver": "Z3 5.4.1",
         "solver_conditional": false,
         "solver_limit_seconds": 2,
-        "solver_seconds": 0.5422696939999696,
+        "solver_seconds": 0.5601281770000242,
         "threshold": 2,
         "verified_word_lower_bound": 1,
-        "wall_seconds": 0.7271704929999032
+        "wall_seconds": 0.76752697000029
       },
       {
         "actual_upper_bound": null,
@@ -164,7 +164,7 @@
         "certificate": null,
         "compressed_bytes": 24732,
         "externally_checked": false,
-        "generation_and_serialization_seconds": 0.16610088900006303,
+        "generation_and_serialization_seconds": 0.15022275000001173,
         "kind": "linear",
         "lower_bound": 2,
         "quantification": "nonzero128-bit input and all free same-key schedules",
@@ -177,10 +177,10 @@
         "solver": "Z3 5.4.1",
         "solver_conditional": false,
         "solver_limit_seconds": 2,
-        "solver_seconds": 2.0048575820001133,
+        "solver_seconds": 2.0041271850000157,
         "threshold": 3,
         "verified_word_lower_bound": 2,
-        "wall_seconds": 2.2262573640000483
+        "wall_seconds": 2.215171652999743
       },
       {
         "actual_upper_bound": null,
@@ -189,7 +189,7 @@
         "certificate": null,
         "compressed_bytes": 37130,
         "externally_checked": false,
-        "generation_and_serialization_seconds": 0.22490628100013055,
+        "generation_and_serialization_seconds": 0.25795291000031284,
         "kind": "linear",
         "lower_bound": 3,
         "quantification": "nonzero128-bit input and all free same-key schedules",
@@ -202,10 +202,10 @@
         "solver": "Z3 5.4.1",
         "solver_conditional": false,
         "solver_limit_seconds": 2,
-        "solver_seconds": 2.005794313000024,
+        "solver_seconds": 2.0059954099997412,
         "threshold": 4,
         "verified_word_lower_bound": 3,
-        "wall_seconds": 2.2870034610000403
+        "wall_seconds": 2.3235015260002
       },
       {
         "actual_upper_bound": null,
@@ -214,7 +214,7 @@
         "certificate": null,
         "compressed_bytes": 49464,
         "externally_checked": false,
-        "generation_and_serialization_seconds": 0.3140240709999489,
+        "generation_and_serialization_seconds": 0.3099444949998542,
         "kind": "linear",
         "lower_bound": 4,
         "quantification": "nonzero128-bit input and all free same-key schedules",
@@ -227,10 +227,10 @@
         "solver": "Z3 5.4.1",
         "solver_conditional": false,
         "solver_limit_seconds": 2,
-        "solver_seconds": 2.009216201000072,
+        "solver_seconds": 2.0104775469999367,
         "threshold": 5,
         "verified_word_lower_bound": 4,
-        "wall_seconds": 2.3843486670002676
+        "wall_seconds": 2.375705931000084
       },
       {
         "actual_upper_bound": null,
@@ -239,7 +239,7 @@
         "certificate": null,
         "compressed_bytes": 74182,
         "externally_checked": false,
-        "generation_and_serialization_seconds": 0.4700886000000537,
+        "generation_and_serialization_seconds": 0.45288516799973877,
         "kind": "linear",
         "lower_bound": 6,
         "quantification": "nonzero128-bit input and all free same-key schedules",
@@ -252,10 +252,10 @@
         "solver": "Z3 5.4.1",
         "solver_conditional": false,
         "solver_limit_seconds": 2,
-        "solver_seconds": 2.022114300999874,
+        "solver_seconds": 2.022507549000238,
         "threshold": 7,
         "verified_word_lower_bound": 6,
-        "wall_seconds": 2.5551195230000303
+        "wall_seconds": 2.542989333999685
       },
       {
         "actual_upper_bound": null,
@@ -264,7 +264,7 @@
         "certificate": null,
         "compressed_bytes": 98756,
         "externally_checked": false,
-        "generation_and_serialization_seconds": 0.6257816600000297,
+        "generation_and_serialization_seconds": 0.6051128310000422,
         "kind": "linear",
         "lower_bound": 8,
         "quantification": "nonzero128-bit input and all free same-key schedules",
@@ -277,10 +277,10 @@
         "solver": "Z3 5.4.1",
         "solver_conditional": false,
         "solver_limit_seconds": 2,
-        "solver_seconds": 2.0430103230000896,
+        "solver_seconds": 2.0427752589998818,
         "threshold": 9,
         "verified_word_lower_bound": 8,
-        "wall_seconds": 2.7371405829999276
+        "wall_seconds": 2.714025329999913
       },
       {
         "actual_upper_bound": null,
@@ -289,7 +289,7 @@
         "certificate": null,
         "compressed_bytes": 123340,
         "externally_checked": false,
-        "generation_and_serialization_seconds": 0.7483422830000563,
+        "generation_and_serialization_seconds": 0.7720067489999565,
         "kind": "linear",
         "lower_bound": 10,
         "quantification": "nonzero128-bit input and all free same-key schedules",
@@ -302,10 +302,10 @@
         "solver": "Z3 5.4.1",
         "solver_conditional": false,
         "solver_limit_seconds": 2,
-        "solver_seconds": 2.0707555569997567,
+        "solver_seconds": 2.068377332000182,
         "threshold": 11,
         "verified_word_lower_bound": 10,
-        "wall_seconds": 2.8878705110000737
+        "wall_seconds": 2.9329146360000777
       },
       {
         "actual_upper_bound": null,
@@ -314,7 +314,7 @@
         "certificate": null,
         "compressed_bytes": 147886,
         "externally_checked": false,
-        "generation_and_serialization_seconds": 0.8830019910001283,
+        "generation_and_serialization_seconds": 0.8954230609997467,
         "kind": "linear",
         "lower_bound": 12,
         "quantification": "nonzero128-bit input and all free same-key schedules",
@@ -327,10 +327,10 @@
         "solver": "Z3 5.4.1",
         "solver_conditional": false,
         "solver_limit_seconds": 2,
-        "solver_seconds": 2.1068367789998774,
+        "solver_seconds": 2.1050563320000037,
         "threshold": 13,
         "verified_word_lower_bound": 12,
-        "wall_seconds": 3.068787908000104
+        "wall_seconds": 3.0799252729998443
       },
       {
         "actual_upper_bound": null,
@@ -339,7 +339,7 @@
         "certificate": null,
         "compressed_bytes": 172458,
         "externally_checked": false,
-        "generation_and_serialization_seconds": 1.0637117979999857,
+        "generation_and_serialization_seconds": 1.0338212770002428,
         "kind": "linear",
         "lower_bound": 14,
         "quantification": "nonzero128-bit input and all free same-key schedules",
@@ -352,10 +352,10 @@
         "solver": "Z3 5.4.1",
         "solver_conditional": false,
         "solver_limit_seconds": 2,
-        "solver_seconds": 2.150920031000169,
+        "solver_seconds": 2.171926305999932,
         "threshold": 15,
         "verified_word_lower_bound": 14,
-        "wall_seconds": 3.3000544619999346
+        "wall_seconds": 3.296298626999942
       }
     ]
   },

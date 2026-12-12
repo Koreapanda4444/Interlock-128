@@ -1,6 +1,6 @@
 {
   "execution_complete": true,
-  "experiment_commit": "7f87de7855a3d89d1258638c7c67a31dd1b39cf7",
+  "experiment_commit": "7538e2001ed4b8ce4a7583e823d721c01f0ffa07",
   "new_full28_attack": "not_run_gate_unmet",
   "observation_sha256": {
     "candidates": "aa681edce8977d596242c34036453e5886c528b725e550048da0ecfb81d33477",
@@ -25,13 +25,13 @@
     "blocks": 8038628,
     "master_key_expansions": 2093,
     "requests": 2093,
-    "wall_seconds": 7.332965904000957
+    "wall_seconds": 6.697688786987328
   },
-  "original_report_sha256": "dc76e50d18b20830c34d41a5f47b50a743c4c0ec5594d3a71673c0e5f1a30b3c",
+  "original_report_sha256": "adab0cff5810692b922952660a58e6c0e63df4281d7344634cc0de837364fcad",
   "profile": "full",
   "provenance": {
     "baseline_commit": "0df38076c5eb682e1dac1685cdfb8e4a176986d1",
-    "binary_sha256": "18935cb9163af5624a42720fa2925489ec8ba35cee8701a7e7a2cca3ec2ce104",
+    "binary_sha256": "3798b4434beeaab6a1c0e5d0d43f10b16a4277bd20603ecf7880a0533ea39722",
     "build_cache": {
       "CMAKE_BUILD_TYPE": "Release",
       "CMAKE_C_COMPILER": "/usr/bin/cc",
@@ -43,15 +43,16 @@
     "host": "Linux-6.18.64-x86_64-with-glibc2.41",
     "normative_spec_sha256": "0855f81b1ef34e856f756965e98ddbb55a514475db850cdf047d110d991da183",
     "python": "3.12.16",
-    "source_manifest_sha256": "33244f7a1074853ee46c8c541faf7e56e0e761baa173a0e2a6a6399a97ed82d3",
+    "source_manifest_sha256": "3e3a678f80492fe06d5890a822e0488332796ad5380db75a2a32a21af13715e6",
     "source_sha256": {
       ".github/workflows/ci.yml": "1b793ef4cf952c8217bd4d855229c92a5bcdb5b0895d208ed982167351dce053",
       ".github/workflows/phase2.yml": "a1a683f7530c13c8a317b0438864c6c85b1a1e5b7a18e879d1efb75d144de2ce",
+      ".github/workflows/phase3.yml": "7f6a92b489846b690a25e910ff6c3ecb708e856d380f7453853eb8653a1b0168",
       "CMakeLists.txt": "320be5577802eb475450788c89c333ae2ad12b51167d882f254c17ecf040f70a",
       "cmake/Bench.cmake": "638f9369ce0e9da06c4836ff2c6c6873e3ae09e8cb406df7899835da3892f753",
       "cmake/Interlock128Config.cmake.in": "fcfea0cc4a3d976334c07c7b181074cc1e34a5f91fc131611ce3337bec1cc794",
       "cmake/Phase2.cmake": "a44196bf7f600faf912c063751327b47e2b5c637857349f836f27eb9c83e5fa9",
-      "cmake/Phase3.cmake": "99b8e4428b41f28a201d1be500e0406f6448a571997908d389c39290fb62d206",
+      "cmake/Phase3.cmake": "3132d837bf61693c45a29af83d3af2aaba323f34bbf8b643feefd35b9d872372",
       "cmake/Research.cmake": "01cae6efe769997aa3ebe45481787b8776b43167f26e6432a54ec716ecddc73c",
       "docs/phase2/protocol_ko.md": "be16922ebaea41122055a518f0a713944830c455ceda52ce35e31bb6edb2d484",
       "docs/phase3/algebraic_ko.md": "35397aca4386c1528a417c2bc9feb759e0697c88756ad86e5a4d92f880ba4724",
@@ -188,16 +189,16 @@
   "result_sha256": {
     "candidates.json": "236b374f53de5dac52cd186f8480f2ddaf42caa98e7c07411010a57b80b14062",
     "components.json": "89ee0e5e299cfc630b89d92b399a6267cdcfd6924839a2c586610d6717efdd42",
-    "consolidation.json": "dddda3bb4da541ef0697996f29ab37f2df4dc5a536a75cb135fa77f1c59b1dcd",
+    "consolidation.json": "8fef51f39c542a55098c4ca5aa86d4db8f103b8b6128c90ff45f14c99cc5619e",
     "degree.json": "817b730400e2b774f710eec3dc0f3eaec090a730832121c68b001a1348f26a8a",
-    "differential_bits.json": "039a743c91fd226df1121d165f092fa88b2d695d1dfacae3427291b3058de200",
-    "differential_paths.json": "11b1d55f86412e6fc0a2414743d164aec4b0f4b41303b4f7f559552eab144477",
+    "differential_bits.json": "8aa94c034be787216e083e5e876af10669443c9d17eb2ae83416c6413f9eba3c",
+    "differential_paths.json": "db7167d95d73fc4e2f7fc7568201ec9d346a599f106b911828383f9ffd14145a",
     "differential_word.json": "8a862cc34a9b85b0ae29b9a38aa5518dd8f87c92d0d7b37ff3e1ba8cfa15026a",
     "foundation.json": "dfc52ebdb190bdf652f9955f7b27ce5fb4104649255355c74c19c4cfed6a7e40",
     "integral_validation.json": "30dbba307cc42d7e0bbc133dfbc4bc31d5820777250716608bfde6a35aed84f6",
     "joins.json": "e02cd0c71103a538dd918944a9db068fbe2e56172d3a88108168e6de3ef52c4c",
     "key_models.json": "45d34151d002e5992b5e3a01acf9d139a244711a1f8978069ecc0b9ef3190254",
-    "linear_bits.json": "799c2a81a52f48ca453c07ceeb8b83c3f057aa7f67fe42dc227ba08ff253adf3",
+    "linear_bits.json": "38a5375264c19fe395b3ddf0c7eb04e4031386706704662fff22354837e5e619",
     "linear_hulls.json": "0fe7f66ae2b9525c6ee424dc968d288bf8498f58db79722e5666a43856f79f3f",
     "linear_word.json": "f5d169daf4f29e2577eb10e0b999891fc1c6ff1228ef170bf394667ee187cb7f",
     "monomial.json": "e4769ce9e17b9c609fb5955e6256834906ddfd5b181c3bfcf1b4e296d03e5227",
@@ -208,16 +209,16 @@
   "security_proof": false,
   "solver_queries": 24,
   "solver_result_comparison": "timeout/SAT assignments and any solver-conditional strengthening are retained in raw records but excluded from deterministic replay equality; every query is independently scope/assignment-checked",
-  "source_worktree_dirty": true,
+  "source_worktree_dirty": false,
   "status": "complete",
   "supervisor": {
     "actual_workers": 1,
     "memory_enforcement": "sampled process-tree RSS; POSIX per-worker3GiB AS; not a cgroup instantaneous-memory proof",
     "memory_limit_bytes": 8589934592,
-    "peak_process_tree_rss": 542650368,
+    "peak_process_tree_rss": 517713920,
     "returncode": 0,
     "sample_period_seconds": 0.05,
     "termination_reason": null,
-    "wall_seconds": 77.06026646499959
+    "wall_seconds": 75.20937053599982
   }
 }

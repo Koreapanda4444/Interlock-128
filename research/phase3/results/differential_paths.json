@@ -142,7 +142,7 @@
         "certificate": null,
         "compressed_bytes": 8138,
         "externally_checked": false,
-        "generation_and_serialization_seconds": 0.0695338420000553,
+        "generation_and_serialization_seconds": 0.0708612630000971,
         "kind": "exact",
         "quantification": "two plaintexts, concrete SHAKE master0",
         "query_wall_ceiling_seconds": 90,
@@ -154,9 +154,9 @@
         "solver": "Z3 5.4.1",
         "solver_conditional": false,
         "solver_limit_seconds": 2,
-        "solver_seconds": 2.005501555000137,
+        "solver_seconds": 2.005615112000214,
         "threshold": 2,
-        "wall_seconds": 2.1310609150000346
+        "wall_seconds": 2.1326725690000785
       },
       {
         "actual_upper_bound": null,
@@ -164,7 +164,7 @@
         "certificate": null,
         "compressed_bytes": 19654,
         "externally_checked": false,
-        "generation_and_serialization_seconds": 0.16660138500037647,
+        "generation_and_serialization_seconds": 0.1606994499998109,
         "kind": "exact",
         "quantification": "two plaintexts, concrete SHAKE master0",
         "query_wall_ceiling_seconds": 90,
@@ -176,9 +176,9 @@
         "solver": "Z3 5.4.1",
         "solver_conditional": false,
         "solver_limit_seconds": 2,
-        "solver_seconds": 2.0131061829997634,
+        "solver_seconds": 2.011538175000169,
         "threshold": 3,
-        "wall_seconds": 2.247409327999776
+        "wall_seconds": 2.2379169400001047
       }
     ],
     "exact_positive_controls": [
@@ -218,7 +218,7 @@
         "certificate": null,
         "compressed_bytes": 8169,
         "externally_checked": false,
-        "generation_and_serialization_seconds": 0.07250317300031384,
+        "generation_and_serialization_seconds": 0.06719269699988217,
         "is_unpinned_optimization": false,
         "kind": "exact_control",
         "quantification": "pinned plaintext0 and1, concrete SHAKE master0",
@@ -232,9 +232,9 @@
         "solver": "Z3 5.4.1",
         "solver_conditional": false,
         "solver_limit_seconds": 2,
-        "solver_seconds": 0.01960640399965996,
+        "solver_seconds": 0.016559022000365076,
         "threshold": 2,
-        "wall_seconds": 0.17115030000013576
+        "wall_seconds": 0.13950883600000452
       },
       {
         "C_and_independent_Python_replayed": true,
@@ -272,7 +272,7 @@
         "certificate": null,
         "compressed_bytes": 19684,
         "externally_checked": false,
-        "generation_and_serialization_seconds": 0.1629744700003357,
+        "generation_and_serialization_seconds": 0.21765369100012322,
         "is_unpinned_optimization": false,
         "kind": "exact_control",
         "quantification": "pinned plaintext0 and1, concrete SHAKE master0",
@@ -286,9 +286,9 @@
         "solver": "Z3 5.4.1",
         "solver_conditional": false,
         "solver_limit_seconds": 2,
-        "solver_seconds": 0.06421129399996062,
+        "solver_seconds": 0.07646806299999298,
         "threshold": 17,
-        "wall_seconds": 0.3052855939999972
+        "wall_seconds": 0.37581186800025534
       }
     ],
     "finite_spaces": [
