@@ -13,11 +13,12 @@ def xor_support(a,b):
     return (a|b,) if not a or not b else (0,1)
 
 
-def graph():
+def graph(mode="differential"):
     edges = {}
     for start in range(1,16):
         frontier=[([start>>i&1 for i in range(4)],[],[start])]
         for target,source,kind in UPDATES:
+            if mode=="linear":target,source=source,target
             new=[]
             for state,costs,path in frontier:
                 input_active=state[source]
@@ -25,7 +26,7 @@ def graph():
                 for output in outputs:
                     for changed in xor_support(state[target],output):
                         after=state.copy();after[target]=changed
-                        if support(after):new.append((after,costs+[input_active],path+[support(after)]))
+                        if support(after):new.append((after,costs+[input_active if mode=="differential" or kind=="FS" else 0],path+[support(after)]))
             frontier=new
         for state,parts,path in frontier:
             end=support([state[2],state[0],state[3],state[1]])
@@ -34,20 +35,21 @@ def graph():
     return edges
 
 
-def independent_graph():
+def independent_graph(mode="differential"):
     """Exhaust every two-bit word value and allowed local difference value."""
     edges={}
     for initial in itertools.product(range(4),repeat=4):
         if not any(initial):continue
         states=[(initial,0)]
         for target,source,kind in UPDATES:
+            if mode=="linear":target,source=source,target
             new=[]
             for state,cost in states:
                 possibilities=(0,) if not state[source] else range(1,4) if kind=='FS' else range(4)
                 for delta in possibilities:
                     after=list(state);after[target]^=delta
                     assert any(after)
-                    new.append((tuple(after),cost+bool(state[source])))
+                    new.append((tuple(after),cost+bool(state[source])*(mode=="differential" or kind=="FS")))
             states=new
         for state,cost in states:
             identity=(support(initial),support([state[2],state[0],state[3],state[1]]))
@@ -116,3 +118,15 @@ def bounds(edges):
     return {'round_bounds':rows,'bellman_distances':certificate,
             'independent_min_plus_matrix_power_verified':True,
             'prefix_and_arbitrary_segment':'round structure identical; bound holds on any consecutive segment with a common schedule; actual segment keys need not be independent'}
+
+
+def linear(ctx):
+    edges=graph('linear')
+    assert {edge:value[0] for edge,value in edges.items()}==independent_graph('linear')
+    ctx.accept('linear-word-transition-and-all-round-bounds')
+    return {'evidence':'verified_bound','key_model':'every fixed same-key schedule',
+        'cost_definition':'FS active LAT input nibbles only; no unproved FM nonlinear activity charged',
+        'soundness':'target mask preserved across XOR shear; source masks XOR with function input mask; FS nonzero target implies nonzero input contribution; FM may have zero contribution',
+        'independent_two_bit_relation_exhausted':True,
+        'transitions':[{'input':a,'output':b,'cost':v[0],'micro_supports':v[2]} for (a,b),v in sorted(edges.items())],
+        **bounds(edges)}
