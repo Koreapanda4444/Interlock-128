@@ -1,0 +1,766 @@
+{
+  "data": {
+    "all128_output_coordinates_queried": false,
+    "certified_integral_candidates": [],
+    "controls": {
+      "Boolean_carry_8variable_truth_space_checked": true,
+      "Sbox_output_product_exact_supports": [
+        [
+          0
+        ],
+        [
+          1,
+          4,
+          6,
+          8
+        ],
+        [
+          2,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13
+        ],
+        [
+          3,
+          7,
+          8,
+          9,
+          11,
+          12
+        ],
+        [
+          0,
+          3,
+          4,
+          8,
+          9,
+          10,
+          11,
+          13
+        ],
+        [
+          1,
+          3,
+          5,
+          9,
+          10,
+          14
+        ],
+        [
+          2,
+          3,
+          6,
+          7,
+          9,
+          11
+        ],
+        [
+          10,
+          11,
+          13,
+          14
+        ],
+        [
+          0,
+          1,
+          2,
+          6,
+          7,
+          8,
+          11,
+          13
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          7,
+          10,
+          12,
+          13
+        ],
+        [
+          3,
+          6,
+          9,
+          10,
+          11,
+          13
+        ],
+        [
+          3,
+          7,
+          10,
+          14
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          11,
+          12
+        ],
+        [
+          7,
+          10,
+          11,
+          14
+        ],
+        [
+          9,
+          10,
+          13,
+          14
+        ],
+        [
+          10,
+          11,
+          14,
+          15
+        ]
+      ],
+      "copy_and_idempotence_checked": true,
+      "proof": "each signal covers all actual monomials by downward closure; XOR union includes cancellation; AND union of variable masks implements Boolean idempotence; maximalization preserves closure; cap replacement only enlarges it",
+      "random_checks_are_soundness_proof": false,
+      "rotation_direction_checked": true,
+      "stronger_than_degree_example": {
+        "degree_bound": 2,
+        "excluded_by_variable_aware_model": true,
+        "polynomial": "x0*x1 XOR x2*x3",
+        "target_degree": 2,
+        "target_monomial": "x0*x2"
+      },
+      "wrong_XOR_and_nonBoolean_product_mutants_detected": true
+    },
+    "evidence": "exact_math, explicit sound monomial support abstraction",
+    "exact_restricted_cases_compared": 216,
+    "queried_output_bits": [
+      0
+    ],
+    "queries": [
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 8,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 0,
+        "full_cube_mask": 255,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          255
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 4,
+        "structure": "d8-s0"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 8,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 0,
+        "full_cube_mask": 255,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          255
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 5,
+        "structure": "d8-s0"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 8,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 0,
+        "full_cube_mask": 255,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          255
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 6,
+        "structure": "d8-s0"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 8,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 0,
+        "full_cube_mask": 255,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          255
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 8,
+        "structure": "d8-s0"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 8,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 0,
+        "full_cube_mask": 255,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          255
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 12,
+        "structure": "d8-s0"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 8,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 0,
+        "full_cube_mask": 255,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          255
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 28,
+        "structure": "d8-s0"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 8,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 0,
+        "full_cube_mask": 255,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          255
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 4,
+        "structure": "d8-s4"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 8,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 0,
+        "full_cube_mask": 255,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          255
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 5,
+        "structure": "d8-s4"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 8,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 0,
+        "full_cube_mask": 255,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          255
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 6,
+        "structure": "d8-s4"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 8,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 0,
+        "full_cube_mask": 255,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          255
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 8,
+        "structure": "d8-s4"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 8,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 0,
+        "full_cube_mask": 255,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          255
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 12,
+        "structure": "d8-s4"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 8,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 0,
+        "full_cube_mask": 255,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          255
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 28,
+        "structure": "d8-s4"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 12,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 55,
+        "full_cube_mask": 4095,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          4095
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 4,
+        "structure": "d12-s0"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 12,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 55,
+        "full_cube_mask": 4095,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          4095
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 5,
+        "structure": "d12-s0"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 12,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 55,
+        "full_cube_mask": 4095,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          4095
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 6,
+        "structure": "d12-s0"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 12,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 55,
+        "full_cube_mask": 4095,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          4095
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 8,
+        "structure": "d12-s0"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 12,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 55,
+        "full_cube_mask": 4095,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          4095
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 12,
+        "structure": "d12-s0"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 12,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 55,
+        "full_cube_mask": 4095,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          4095
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 28,
+        "structure": "d12-s0"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 12,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 44,
+        "full_cube_mask": 4095,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          4095
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 4,
+        "structure": "d12-s4"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 12,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 44,
+        "full_cube_mask": 4095,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          4095
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 5,
+        "structure": "d12-s4"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 12,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 44,
+        "full_cube_mask": 4095,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          4095
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 6,
+        "structure": "d12-s4"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 12,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 44,
+        "full_cube_mask": 4095,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          4095
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 8,
+        "structure": "d12-s4"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 12,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 44,
+        "full_cube_mask": 4095,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          4095
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 12,
+        "structure": "d12-s4"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 12,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 44,
+        "full_cube_mask": 4095,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          4095
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 28,
+        "structure": "d12-s4"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 16,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 158,
+        "full_cube_mask": 65535,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          65535
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 4,
+        "structure": "d16-s0"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 16,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 158,
+        "full_cube_mask": 65535,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          65535
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 5,
+        "structure": "d16-s0"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 16,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 158,
+        "full_cube_mask": 65535,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          65535
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 6,
+        "structure": "d16-s0"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 16,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 158,
+        "full_cube_mask": 65535,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          65535
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 8,
+        "structure": "d16-s0"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 16,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 158,
+        "full_cube_mask": 65535,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          65535
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 12,
+        "structure": "d16-s0"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 16,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 158,
+        "full_cube_mask": 65535,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          65535
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 28,
+        "structure": "d16-s0"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 16,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 110,
+        "full_cube_mask": 65535,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          65535
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 4,
+        "structure": "d16-s2"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 16,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 110,
+        "full_cube_mask": 65535,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          65535
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 5,
+        "structure": "d16-s2"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 16,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 110,
+        "full_cube_mask": 65535,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          65535
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 6,
+        "structure": "d16-s2"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 16,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 110,
+        "full_cube_mask": 65535,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          65535
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 8,
+        "structure": "d16-s2"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 16,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 110,
+        "full_cube_mask": 65535,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          65535
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 12,
+        "structure": "d16-s2"
+      },
+      {
+        "actual_coefficient_inferred_one": false,
+        "degree_only_test": false,
+        "dimension": 16,
+        "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+        "excluded": false,
+        "fallback_count": 110,
+        "full_cube_mask": 65535,
+        "key_model": "all fixed schedules and basepoints",
+        "maximal_masks": [
+          65535
+        ],
+        "output_bit": 0,
+        "result": "possible_in_overapproximation",
+        "rounds": 28,
+        "structure": "d16-s2"
+      }
+    ],
+    "scope": "a coarser downward-closure abstraction, not complete bit-based division-property optimization; possible monomial is not coefficient1"
+  },
+  "status": "complete"
+}
