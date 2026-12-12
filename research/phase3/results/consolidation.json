@@ -1,0 +1,1751 @@
+{
+  "data": {
+    "UNSAT_external_proof_checker_run": false,
+    "all_registered_model_questions_solved": false,
+    "evidence": "mixed, retained per model",
+    "full28_security_proved": false,
+    "mandatory_28R_coverage": {
+      "actual28_prefix_control": "performed by foundation and concrete path stages",
+      "degree_0_to28_both_directions": true,
+      "differential_bit28_attempted": true,
+      "exact28_cases": 200,
+      "linear_bit28_attempted": true,
+      "monomial28_queries": 6,
+      "word_bounds_1_to28": true
+    },
+    "new_empirical_attack_success": false,
+    "new_full28_attack": "not_run_gate_unmet",
+    "not_solved_is_not_not_executed": true,
+    "previous_reproduced_attack_scope": {
+      "CCA_boomerang_separate_model": true,
+      "CPA_encryptions_per_key": 512,
+      "keys_tested": 32,
+      "phase": "phase2 baseline only",
+      "rounds": 2,
+      "target": "32-bit expanded k3; not256-bit master"
+    },
+    "rows": [
+      {
+        "differential_strengthening": null,
+        "forward_degree_max_upper": 64,
+        "full_cipher_correlation_bound": null,
+        "full_cipher_differential_probability_bound": null,
+        "integral_queries": [],
+        "inverse_degree_max_upper": 64,
+        "linear_single_Walsh_expansion_term_abs_bound": "2^-0",
+        "linear_strengthening": null,
+        "restriction_is_exact_full_degree": false,
+        "rounds": 1,
+        "selected_key_restriction_degree_max_seen": 16,
+        "verified_differential_word_lower": 1,
+        "verified_linear_FS_word_lower": 0
+      },
+      {
+        "differential_strengthening": {
+          "actual_upper_bound": null,
+          "archive": "differential-r2-t3.smt2.zlib",
+          "bound_evidence": "verified_bound (word only)",
+          "certificate": null,
+          "compressed_bytes": 34901,
+          "externally_checked": false,
+          "generation_and_serialization_seconds": 0.25005497600000126,
+          "kind": "differential",
+          "lower_bound": 2,
+          "quantification": "nonzero128-bit input and all free same-key schedules",
+          "query_wall_ceiling_seconds": 90,
+          "raw_smt2_bytes": 262226,
+          "raw_smt2_sha256": "d917dd4a52ac20145d4ce6ccb1df8c92a610d201a1bc3a0014affa49d73c6fc1",
+          "reason": "timeout",
+          "result": "timeout",
+          "rounds": 2,
+          "solver": "Z3 5.4.1",
+          "solver_conditional": false,
+          "solver_limit_seconds": 2,
+          "solver_seconds": 2.005218039000056,
+          "threshold": 3,
+          "verified_word_lower_bound": 2,
+          "wall_seconds": 2.3444558169999254
+        },
+        "forward_degree_max_upper": 127,
+        "full_cipher_correlation_bound": null,
+        "full_cipher_differential_probability_bound": null,
+        "integral_queries": [],
+        "inverse_degree_max_upper": 127,
+        "linear_single_Walsh_expansion_term_abs_bound": "2^-1",
+        "linear_strengthening": {
+          "actual_upper_bound": null,
+          "archive": "linear-r2-t2.smt2.zlib",
+          "assignment": {
+            "FS_LAT_masks": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                234881024,
+                201326592
+              ]
+            ],
+            "cost": 1,
+            "kind": "relaxed mask trail; FM Walsh values/signs are unconstrained, not an actual trail upper bound",
+            "mask_states": [
+              [
+                0,
+                3101040537,
+                1073741824,
+                1480654848
+              ],
+              [
+                0,
+                0,
+                0,
+                3452350716
+              ],
+              [
+                0,
+                448,
+                530168022,
+                0
+              ]
+            ]
+          },
+          "bound_evidence": "verified_bound (word only)",
+          "certificate": null,
+          "compressed_bytes": 12532,
+          "externally_checked": false,
+          "generation_and_serialization_seconds": 0.11825769000006403,
+          "kind": "linear",
+          "lower_bound": 1,
+          "quantification": "nonzero128-bit input and all free same-key schedules",
+          "query_wall_ceiling_seconds": 90,
+          "raw_smt2_bytes": 91563,
+          "raw_smt2_sha256": "a827bb1043178e21b6c9d4853bc827869ba8876447fe68cde76c32188a796257",
+          "reason": null,
+          "result": "sat",
+          "rounds": 2,
+          "satisfies_all_recorded_constraints": true,
+          "solver": "Z3 5.4.1",
+          "solver_conditional": false,
+          "solver_limit_seconds": 2,
+          "solver_seconds": 0.17728686100008417,
+          "threshold": 2,
+          "verified_word_lower_bound": 1,
+          "wall_seconds": 0.3773841409999932
+        },
+        "restriction_is_exact_full_degree": false,
+        "rounds": 2,
+        "selected_key_restriction_degree_max_seen": 16,
+        "verified_differential_word_lower": 2,
+        "verified_linear_FS_word_lower": 1
+      },
+      {
+        "differential_strengthening": {
+          "actual_upper_bound": null,
+          "archive": "differential-r3-t4.smt2.zlib",
+          "bound_evidence": "verified_bound (word only)",
+          "certificate": null,
+          "compressed_bytes": 52351,
+          "externally_checked": false,
+          "generation_and_serialization_seconds": 0.29284193300009065,
+          "kind": "differential",
+          "lower_bound": 3,
+          "quantification": "nonzero128-bit input and all free same-key schedules",
+          "query_wall_ceiling_seconds": 90,
+          "raw_smt2_bytes": 400490,
+          "raw_smt2_sha256": "f216f20d55ce026c5c40335ddbb3a7886e34c138254c01f215cfd07c90244e8e",
+          "reason": "timeout",
+          "result": "timeout",
+          "rounds": 3,
+          "solver": "Z3 5.4.1",
+          "solver_conditional": false,
+          "solver_limit_seconds": 2,
+          "solver_seconds": 2.007573621000006,
+          "threshold": 4,
+          "verified_word_lower_bound": 3,
+          "wall_seconds": 2.35411033999992
+        },
+        "forward_degree_max_upper": 127,
+        "full_cipher_correlation_bound": null,
+        "full_cipher_differential_probability_bound": null,
+        "integral_queries": [],
+        "inverse_degree_max_upper": 127,
+        "linear_single_Walsh_expansion_term_abs_bound": "2^-1",
+        "linear_strengthening": {
+          "actual_upper_bound": null,
+          "archive": "linear-r3-t2.smt2.zlib",
+          "assignment": {
+            "FS_LAT_masks": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                32,
+                224
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "cost": 1,
+            "kind": "relaxed mask trail; FM Walsh values/signs are unconstrained, not an actual trail upper bound",
+            "mask_states": [
+              [
+                0,
+                4054703920,
+                35705998,
+                50331680
+              ],
+              [
+                0,
+                0,
+                0,
+                2274193145
+              ],
+              [
+                0,
+                262144,
+                3744526765,
+                0
+              ],
+              [
+                1303606769,
+                0,
+                0,
+                8192
+              ]
+            ]
+          },
+          "bound_evidence": "verified_bound (word only)",
+          "certificate": null,
+          "compressed_bytes": 18655,
+          "externally_checked": false,
+          "generation_and_serialization_seconds": 0.12897924799995053,
+          "kind": "linear",
+          "lower_bound": 1,
+          "quantification": "nonzero128-bit input and all free same-key schedules",
+          "query_wall_ceiling_seconds": 90,
+          "raw_smt2_bytes": 137998,
+          "raw_smt2_sha256": "2a39ae75a080ca4bfdd55f42da6c9aa8cfb16d56bbe9b2c380e8f79e6cdfeea9",
+          "reason": null,
+          "result": "sat",
+          "rounds": 3,
+          "satisfies_all_recorded_constraints": true,
+          "solver": "Z3 5.4.1",
+          "solver_conditional": false,
+          "solver_limit_seconds": 2,
+          "solver_seconds": 0.5209084509999684,
+          "threshold": 2,
+          "verified_word_lower_bound": 1,
+          "wall_seconds": 0.7054040089999489
+        },
+        "restriction_is_exact_full_degree": false,
+        "rounds": 3,
+        "selected_key_restriction_degree_max_seen": 16,
+        "verified_differential_word_lower": 3,
+        "verified_linear_FS_word_lower": 1
+      },
+      {
+        "differential_strengthening": {
+          "actual_upper_bound": null,
+          "archive": "differential-r4-t5.smt2.zlib",
+          "bound_evidence": "verified_bound (word only)",
+          "certificate": null,
+          "compressed_bytes": 69648,
+          "externally_checked": false,
+          "generation_and_serialization_seconds": 0.38727414200002386,
+          "kind": "differential",
+          "lower_bound": 4,
+          "quantification": "nonzero128-bit input and all free same-key schedules",
+          "query_wall_ceiling_seconds": 90,
+          "raw_smt2_bytes": 538956,
+          "raw_smt2_sha256": "c48efe45b4942a5da93c4da7a84f877856be71c27f34834d8e3fdbc973c5e9f3",
+          "reason": "timeout",
+          "result": "timeout",
+          "rounds": 4,
+          "solver": "Z3 5.4.1",
+          "solver_conditional": false,
+          "solver_limit_seconds": 2,
+          "solver_seconds": 2.010455415000024,
+          "threshold": 5,
+          "verified_word_lower_bound": 4,
+          "wall_seconds": 2.453862084999969
+        },
+        "forward_degree_max_upper": 127,
+        "full_cipher_correlation_bound": null,
+        "full_cipher_differential_probability_bound": null,
+        "integral_queries": [
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 8,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 0,
+            "full_cube_mask": 255,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              255
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 4,
+            "structure": "d8-s0"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 8,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 0,
+            "full_cube_mask": 255,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              255
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 4,
+            "structure": "d8-s4"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 12,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 55,
+            "full_cube_mask": 4095,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              4095
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 4,
+            "structure": "d12-s0"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 12,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 44,
+            "full_cube_mask": 4095,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              4095
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 4,
+            "structure": "d12-s4"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 16,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 158,
+            "full_cube_mask": 65535,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              65535
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 4,
+            "structure": "d16-s0"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 16,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 110,
+            "full_cube_mask": 65535,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              65535
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 4,
+            "structure": "d16-s2"
+          }
+        ],
+        "inverse_degree_max_upper": 127,
+        "linear_single_Walsh_expansion_term_abs_bound": "2^-2",
+        "linear_strengthening": {
+          "actual_upper_bound": null,
+          "archive": "linear-r4-t3.smt2.zlib",
+          "bound_evidence": "verified_bound (word only)",
+          "certificate": null,
+          "compressed_bytes": 24732,
+          "externally_checked": false,
+          "generation_and_serialization_seconds": 0.1780755570000565,
+          "kind": "linear",
+          "lower_bound": 2,
+          "quantification": "nonzero128-bit input and all free same-key schedules",
+          "query_wall_ceiling_seconds": 90,
+          "raw_smt2_bytes": 184433,
+          "raw_smt2_sha256": "2aa27dd12bc7ebe595135e8521a77b40c63f7126dba3b20a2549673b382460d7",
+          "reason": "timeout",
+          "result": "timeout",
+          "rounds": 4,
+          "solver": "Z3 5.4.1",
+          "solver_conditional": false,
+          "solver_limit_seconds": 2,
+          "solver_seconds": 2.0042919119998714,
+          "threshold": 3,
+          "verified_word_lower_bound": 2,
+          "wall_seconds": 2.2446480880000763
+        },
+        "restriction_is_exact_full_degree": false,
+        "rounds": 4,
+        "selected_key_restriction_degree_max_seen": 16,
+        "verified_differential_word_lower": 4,
+        "verified_linear_FS_word_lower": 2
+      },
+      {
+        "differential_strengthening": null,
+        "forward_degree_max_upper": 127,
+        "full_cipher_correlation_bound": null,
+        "full_cipher_differential_probability_bound": null,
+        "integral_queries": [
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 8,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 0,
+            "full_cube_mask": 255,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              255
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 5,
+            "structure": "d8-s0"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 8,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 0,
+            "full_cube_mask": 255,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              255
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 5,
+            "structure": "d8-s4"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 12,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 55,
+            "full_cube_mask": 4095,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              4095
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 5,
+            "structure": "d12-s0"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 12,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 44,
+            "full_cube_mask": 4095,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              4095
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 5,
+            "structure": "d12-s4"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 16,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 158,
+            "full_cube_mask": 65535,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              65535
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 5,
+            "structure": "d16-s0"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 16,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 110,
+            "full_cube_mask": 65535,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              65535
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 5,
+            "structure": "d16-s2"
+          }
+        ],
+        "inverse_degree_max_upper": 127,
+        "linear_single_Walsh_expansion_term_abs_bound": "2^-2",
+        "linear_strengthening": null,
+        "restriction_is_exact_full_degree": false,
+        "rounds": 5,
+        "selected_key_restriction_degree_max_seen": 16,
+        "verified_differential_word_lower": 7,
+        "verified_linear_FS_word_lower": 2
+      },
+      {
+        "differential_strengthening": {
+          "actual_upper_bound": null,
+          "archive": "differential-r6-t9.smt2.zlib",
+          "bound_evidence": "verified_bound (word only)",
+          "certificate": null,
+          "compressed_bytes": 104560,
+          "externally_checked": false,
+          "generation_and_serialization_seconds": 0.5475110159999304,
+          "kind": "differential",
+          "lower_bound": 8,
+          "quantification": "nonzero128-bit input and all free same-key schedules",
+          "query_wall_ceiling_seconds": 90,
+          "raw_smt2_bytes": 816132,
+          "raw_smt2_sha256": "823fbb630773de2053aa757120a9fe3db279f8ee6c85c420d1ec78599e82f16f",
+          "reason": "timeout",
+          "result": "timeout",
+          "rounds": 6,
+          "solver": "Z3 5.4.1",
+          "solver_conditional": false,
+          "solver_limit_seconds": 2,
+          "solver_seconds": 2.0187862160000805,
+          "threshold": 9,
+          "verified_word_lower_bound": 8,
+          "wall_seconds": 2.6322872299999744
+        },
+        "forward_degree_max_upper": 127,
+        "full_cipher_correlation_bound": null,
+        "full_cipher_differential_probability_bound": null,
+        "integral_queries": [
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 8,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 0,
+            "full_cube_mask": 255,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              255
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 6,
+            "structure": "d8-s0"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 8,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 0,
+            "full_cube_mask": 255,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              255
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 6,
+            "structure": "d8-s4"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 12,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 55,
+            "full_cube_mask": 4095,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              4095
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 6,
+            "structure": "d12-s0"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 12,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 44,
+            "full_cube_mask": 4095,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              4095
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 6,
+            "structure": "d12-s4"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 16,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 158,
+            "full_cube_mask": 65535,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              65535
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 6,
+            "structure": "d16-s0"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 16,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 110,
+            "full_cube_mask": 65535,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              65535
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 6,
+            "structure": "d16-s2"
+          }
+        ],
+        "inverse_degree_max_upper": 127,
+        "linear_single_Walsh_expansion_term_abs_bound": "2^-3",
+        "linear_strengthening": {
+          "actual_upper_bound": null,
+          "archive": "linear-r6-t4.smt2.zlib",
+          "bound_evidence": "verified_bound (word only)",
+          "certificate": null,
+          "compressed_bytes": 37130,
+          "externally_checked": false,
+          "generation_and_serialization_seconds": 0.22291610299998865,
+          "kind": "linear",
+          "lower_bound": 3,
+          "quantification": "nonzero128-bit input and all free same-key schedules",
+          "query_wall_ceiling_seconds": 90,
+          "raw_smt2_bytes": 283779,
+          "raw_smt2_sha256": "6afe73e2136f016539022b14db3781f9f0a5c14a41b890099aea37f376cedb37",
+          "reason": "timeout",
+          "result": "timeout",
+          "rounds": 6,
+          "solver": "Z3 5.4.1",
+          "solver_conditional": false,
+          "solver_limit_seconds": 2,
+          "solver_seconds": 2.0059737659998973,
+          "threshold": 4,
+          "verified_word_lower_bound": 3,
+          "wall_seconds": 2.296339540999952
+        },
+        "restriction_is_exact_full_degree": false,
+        "rounds": 6,
+        "selected_key_restriction_degree_max_seen": 16,
+        "verified_differential_word_lower": 8,
+        "verified_linear_FS_word_lower": 3
+      },
+      {
+        "differential_strengthening": null,
+        "forward_degree_max_upper": 127,
+        "full_cipher_correlation_bound": null,
+        "full_cipher_differential_probability_bound": null,
+        "integral_queries": [],
+        "inverse_degree_max_upper": 127,
+        "linear_single_Walsh_expansion_term_abs_bound": "2^-3",
+        "linear_strengthening": null,
+        "restriction_is_exact_full_degree": false,
+        "rounds": 7,
+        "selected_key_restriction_degree_max_seen": null,
+        "verified_differential_word_lower": 9,
+        "verified_linear_FS_word_lower": 3
+      },
+      {
+        "differential_strengthening": {
+          "actual_upper_bound": null,
+          "archive": "differential-r8-t11.smt2.zlib",
+          "bound_evidence": "verified_bound (word only)",
+          "certificate": null,
+          "compressed_bytes": 139340,
+          "externally_checked": false,
+          "generation_and_serialization_seconds": 0.7695957189999945,
+          "kind": "differential",
+          "lower_bound": 10,
+          "quantification": "nonzero128-bit input and all free same-key schedules",
+          "query_wall_ceiling_seconds": 90,
+          "raw_smt2_bytes": 1094618,
+          "raw_smt2_sha256": "0ce5c0d6a875d4f83ce1a4af1ccbf017768ec264051c15e52f6dd8cbe3fb8e66",
+          "reason": "timeout",
+          "result": "timeout",
+          "rounds": 8,
+          "solver": "Z3 5.4.1",
+          "solver_conditional": false,
+          "solver_limit_seconds": 2,
+          "solver_seconds": 2.030092104000005,
+          "threshold": 11,
+          "verified_word_lower_bound": 10,
+          "wall_seconds": 2.868359299000076
+        },
+        "forward_degree_max_upper": 127,
+        "full_cipher_correlation_bound": null,
+        "full_cipher_differential_probability_bound": null,
+        "integral_queries": [
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 8,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 0,
+            "full_cube_mask": 255,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              255
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 8,
+            "structure": "d8-s0"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 8,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 0,
+            "full_cube_mask": 255,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              255
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 8,
+            "structure": "d8-s4"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 12,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 55,
+            "full_cube_mask": 4095,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              4095
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 8,
+            "structure": "d12-s0"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 12,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 44,
+            "full_cube_mask": 4095,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              4095
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 8,
+            "structure": "d12-s4"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 16,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 158,
+            "full_cube_mask": 65535,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              65535
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 8,
+            "structure": "d16-s0"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 16,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 110,
+            "full_cube_mask": 65535,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              65535
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 8,
+            "structure": "d16-s2"
+          }
+        ],
+        "inverse_degree_max_upper": 127,
+        "linear_single_Walsh_expansion_term_abs_bound": "2^-4",
+        "linear_strengthening": {
+          "actual_upper_bound": null,
+          "archive": "linear-r8-t5.smt2.zlib",
+          "bound_evidence": "verified_bound (word only)",
+          "certificate": null,
+          "compressed_bytes": 49464,
+          "externally_checked": false,
+          "generation_and_serialization_seconds": 0.29795265899997503,
+          "kind": "linear",
+          "lower_bound": 4,
+          "quantification": "nonzero128-bit input and all free same-key schedules",
+          "query_wall_ceiling_seconds": 90,
+          "raw_smt2_bytes": 383481,
+          "raw_smt2_sha256": "f40405497f161f07b05da4943502c57382249a56ca07e21a632063631919342b",
+          "reason": "timeout",
+          "result": "timeout",
+          "rounds": 8,
+          "solver": "Z3 5.4.1",
+          "solver_conditional": false,
+          "solver_limit_seconds": 2,
+          "solver_seconds": 2.0091373279999516,
+          "threshold": 5,
+          "verified_word_lower_bound": 4,
+          "wall_seconds": 2.3736428299998806
+        },
+        "restriction_is_exact_full_degree": false,
+        "rounds": 8,
+        "selected_key_restriction_degree_max_seen": 16,
+        "verified_differential_word_lower": 10,
+        "verified_linear_FS_word_lower": 4
+      },
+      {
+        "differential_strengthening": null,
+        "forward_degree_max_upper": 127,
+        "full_cipher_correlation_bound": null,
+        "full_cipher_differential_probability_bound": null,
+        "integral_queries": [],
+        "inverse_degree_max_upper": 127,
+        "linear_single_Walsh_expansion_term_abs_bound": "2^-4",
+        "linear_strengthening": null,
+        "restriction_is_exact_full_degree": false,
+        "rounds": 9,
+        "selected_key_restriction_degree_max_seen": null,
+        "verified_differential_word_lower": 12,
+        "verified_linear_FS_word_lower": 4
+      },
+      {
+        "differential_strengthening": null,
+        "forward_degree_max_upper": 127,
+        "full_cipher_correlation_bound": null,
+        "full_cipher_differential_probability_bound": null,
+        "integral_queries": [],
+        "inverse_degree_max_upper": 127,
+        "linear_single_Walsh_expansion_term_abs_bound": "2^-5",
+        "linear_strengthening": null,
+        "restriction_is_exact_full_degree": false,
+        "rounds": 10,
+        "selected_key_restriction_degree_max_seen": null,
+        "verified_differential_word_lower": 14,
+        "verified_linear_FS_word_lower": 5
+      },
+      {
+        "differential_strengthening": null,
+        "forward_degree_max_upper": 127,
+        "full_cipher_correlation_bound": null,
+        "full_cipher_differential_probability_bound": null,
+        "integral_queries": [],
+        "inverse_degree_max_upper": 127,
+        "linear_single_Walsh_expansion_term_abs_bound": "2^-5",
+        "linear_strengthening": null,
+        "restriction_is_exact_full_degree": false,
+        "rounds": 11,
+        "selected_key_restriction_degree_max_seen": null,
+        "verified_differential_word_lower": 15,
+        "verified_linear_FS_word_lower": 5
+      },
+      {
+        "differential_strengthening": {
+          "actual_upper_bound": null,
+          "archive": "differential-r12-t17.smt2.zlib",
+          "bound_evidence": "verified_bound (word only)",
+          "certificate": null,
+          "compressed_bytes": 208801,
+          "externally_checked": false,
+          "generation_and_serialization_seconds": 1.0938259970000672,
+          "kind": "differential",
+          "lower_bound": 16,
+          "quantification": "nonzero128-bit input and all free same-key schedules",
+          "query_wall_ceiling_seconds": 90,
+          "raw_smt2_bytes": 1652237,
+          "raw_smt2_sha256": "13c0579d90c9e3f65c2457a1c49d7c9c6d6bfa16c74695c3d7515031738e1959",
+          "reason": "timeout",
+          "result": "timeout",
+          "rounds": 12,
+          "solver": "Z3 5.4.1",
+          "solver_conditional": false,
+          "solver_limit_seconds": 2,
+          "solver_seconds": 2.059560239999996,
+          "threshold": 17,
+          "verified_word_lower_bound": 16,
+          "wall_seconds": 3.2226244660000702
+        },
+        "forward_degree_max_upper": 127,
+        "full_cipher_correlation_bound": null,
+        "full_cipher_differential_probability_bound": null,
+        "integral_queries": [
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 8,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 0,
+            "full_cube_mask": 255,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              255
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 12,
+            "structure": "d8-s0"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 8,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 0,
+            "full_cube_mask": 255,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              255
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 12,
+            "structure": "d8-s4"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 12,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 55,
+            "full_cube_mask": 4095,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              4095
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 12,
+            "structure": "d12-s0"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 12,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 44,
+            "full_cube_mask": 4095,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              4095
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 12,
+            "structure": "d12-s4"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 16,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 158,
+            "full_cube_mask": 65535,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              65535
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 12,
+            "structure": "d16-s0"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 16,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 110,
+            "full_cube_mask": 65535,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              65535
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 12,
+            "structure": "d16-s2"
+          }
+        ],
+        "inverse_degree_max_upper": 127,
+        "linear_single_Walsh_expansion_term_abs_bound": "2^-6",
+        "linear_strengthening": {
+          "actual_upper_bound": null,
+          "archive": "linear-r12-t7.smt2.zlib",
+          "bound_evidence": "verified_bound (word only)",
+          "certificate": null,
+          "compressed_bytes": 74182,
+          "externally_checked": false,
+          "generation_and_serialization_seconds": 0.45745697300003485,
+          "kind": "linear",
+          "lower_bound": 6,
+          "quantification": "nonzero128-bit input and all free same-key schedules",
+          "query_wall_ceiling_seconds": 90,
+          "raw_smt2_bytes": 582887,
+          "raw_smt2_sha256": "8b7982e96bc0026008be1543139e6b223557f1c78427712d68bea9525b071716",
+          "reason": "timeout",
+          "result": "timeout",
+          "rounds": 12,
+          "solver": "Z3 5.4.1",
+          "solver_conditional": false,
+          "solver_limit_seconds": 2,
+          "solver_seconds": 2.0211737980000635,
+          "threshold": 7,
+          "verified_word_lower_bound": 6,
+          "wall_seconds": 2.5372664579999764
+        },
+        "restriction_is_exact_full_degree": false,
+        "rounds": 12,
+        "selected_key_restriction_degree_max_seen": 16,
+        "verified_differential_word_lower": 16,
+        "verified_linear_FS_word_lower": 6
+      },
+      {
+        "differential_strengthening": null,
+        "forward_degree_max_upper": 127,
+        "full_cipher_correlation_bound": null,
+        "full_cipher_differential_probability_bound": null,
+        "integral_queries": [],
+        "inverse_degree_max_upper": 127,
+        "linear_single_Walsh_expansion_term_abs_bound": "2^-6",
+        "linear_strengthening": null,
+        "restriction_is_exact_full_degree": false,
+        "rounds": 13,
+        "selected_key_restriction_degree_max_seen": null,
+        "verified_differential_word_lower": 18,
+        "verified_linear_FS_word_lower": 6
+      },
+      {
+        "differential_strengthening": null,
+        "forward_degree_max_upper": 127,
+        "full_cipher_correlation_bound": null,
+        "full_cipher_differential_probability_bound": null,
+        "integral_queries": [],
+        "inverse_degree_max_upper": 127,
+        "linear_single_Walsh_expansion_term_abs_bound": "2^-7",
+        "linear_strengthening": null,
+        "restriction_is_exact_full_degree": false,
+        "rounds": 14,
+        "selected_key_restriction_degree_max_seen": null,
+        "verified_differential_word_lower": 20,
+        "verified_linear_FS_word_lower": 7
+      },
+      {
+        "differential_strengthening": null,
+        "forward_degree_max_upper": 127,
+        "full_cipher_correlation_bound": null,
+        "full_cipher_differential_probability_bound": null,
+        "integral_queries": [],
+        "inverse_degree_max_upper": 127,
+        "linear_single_Walsh_expansion_term_abs_bound": "2^-7",
+        "linear_strengthening": null,
+        "restriction_is_exact_full_degree": false,
+        "rounds": 15,
+        "selected_key_restriction_degree_max_seen": null,
+        "verified_differential_word_lower": 21,
+        "verified_linear_FS_word_lower": 7
+      },
+      {
+        "differential_strengthening": {
+          "actual_upper_bound": null,
+          "archive": "differential-r16-t23.smt2.zlib",
+          "bound_evidence": "verified_bound (word only)",
+          "certificate": null,
+          "compressed_bytes": 278779,
+          "externally_checked": false,
+          "generation_and_serialization_seconds": 1.4917623620000313,
+          "kind": "differential",
+          "lower_bound": 22,
+          "quantification": "nonzero128-bit input and all free same-key schedules",
+          "query_wall_ceiling_seconds": 90,
+          "raw_smt2_bytes": 2209977,
+          "raw_smt2_sha256": "2c41e0047ca178b6e575451dd6205985eb157f1c3ab8b0d49b8276ddb8445831",
+          "reason": "timeout",
+          "result": "timeout",
+          "rounds": 16,
+          "solver": "Z3 5.4.1",
+          "solver_conditional": false,
+          "solver_limit_seconds": 2,
+          "solver_seconds": 2.1605889129999696,
+          "threshold": 23,
+          "verified_word_lower_bound": 22,
+          "wall_seconds": 3.7292780059999586
+        },
+        "forward_degree_max_upper": 127,
+        "full_cipher_correlation_bound": null,
+        "full_cipher_differential_probability_bound": null,
+        "integral_queries": [],
+        "inverse_degree_max_upper": 127,
+        "linear_single_Walsh_expansion_term_abs_bound": "2^-8",
+        "linear_strengthening": {
+          "actual_upper_bound": null,
+          "archive": "linear-r16-t9.smt2.zlib",
+          "bound_evidence": "verified_bound (word only)",
+          "certificate": null,
+          "compressed_bytes": 98756,
+          "externally_checked": false,
+          "generation_and_serialization_seconds": 0.595438151000053,
+          "kind": "linear",
+          "lower_bound": 8,
+          "quantification": "nonzero128-bit input and all free same-key schedules",
+          "query_wall_ceiling_seconds": 90,
+          "raw_smt2_bytes": 782688,
+          "raw_smt2_sha256": "1de0d23dfead8a7383217e4f4b2ce2624120752826f4ee7a3aec4807e1098926",
+          "reason": "timeout",
+          "result": "timeout",
+          "rounds": 16,
+          "solver": "Z3 5.4.1",
+          "solver_conditional": false,
+          "solver_limit_seconds": 2,
+          "solver_seconds": 2.0436957829999756,
+          "threshold": 9,
+          "verified_word_lower_bound": 8,
+          "wall_seconds": 2.705578755000033
+        },
+        "restriction_is_exact_full_degree": false,
+        "rounds": 16,
+        "selected_key_restriction_degree_max_seen": 16,
+        "verified_differential_word_lower": 22,
+        "verified_linear_FS_word_lower": 8
+      },
+      {
+        "differential_strengthening": null,
+        "forward_degree_max_upper": 127,
+        "full_cipher_correlation_bound": null,
+        "full_cipher_differential_probability_bound": null,
+        "integral_queries": [],
+        "inverse_degree_max_upper": 127,
+        "linear_single_Walsh_expansion_term_abs_bound": "2^-8",
+        "linear_strengthening": null,
+        "restriction_is_exact_full_degree": false,
+        "rounds": 17,
+        "selected_key_restriction_degree_max_seen": null,
+        "verified_differential_word_lower": 24,
+        "verified_linear_FS_word_lower": 8
+      },
+      {
+        "differential_strengthening": null,
+        "forward_degree_max_upper": 127,
+        "full_cipher_correlation_bound": null,
+        "full_cipher_differential_probability_bound": null,
+        "integral_queries": [],
+        "inverse_degree_max_upper": 127,
+        "linear_single_Walsh_expansion_term_abs_bound": "2^-9",
+        "linear_strengthening": null,
+        "restriction_is_exact_full_degree": false,
+        "rounds": 18,
+        "selected_key_restriction_degree_max_seen": null,
+        "verified_differential_word_lower": 26,
+        "verified_linear_FS_word_lower": 9
+      },
+      {
+        "differential_strengthening": null,
+        "forward_degree_max_upper": 127,
+        "full_cipher_correlation_bound": null,
+        "full_cipher_differential_probability_bound": null,
+        "integral_queries": [],
+        "inverse_degree_max_upper": 127,
+        "linear_single_Walsh_expansion_term_abs_bound": "2^-9",
+        "linear_strengthening": null,
+        "restriction_is_exact_full_degree": false,
+        "rounds": 19,
+        "selected_key_restriction_degree_max_seen": null,
+        "verified_differential_word_lower": 27,
+        "verified_linear_FS_word_lower": 9
+      },
+      {
+        "differential_strengthening": {
+          "actual_upper_bound": null,
+          "archive": "differential-r20-t29.smt2.zlib",
+          "bound_evidence": "verified_bound (word only)",
+          "certificate": null,
+          "compressed_bytes": 348321,
+          "externally_checked": false,
+          "generation_and_serialization_seconds": 1.8257278290000158,
+          "kind": "differential",
+          "lower_bound": 28,
+          "quantification": "nonzero128-bit input and all free same-key schedules",
+          "query_wall_ceiling_seconds": 90,
+          "raw_smt2_bytes": 2777320,
+          "raw_smt2_sha256": "db955860ad24dd8e2d5cb6bc44eb7f085fba560f4fded92061fd2af9f98cadf4",
+          "reason": "timeout",
+          "result": "timeout",
+          "rounds": 20,
+          "solver": "Z3 5.4.1",
+          "solver_conditional": false,
+          "solver_limit_seconds": 2,
+          "solver_seconds": 2.1478160530000423,
+          "threshold": 29,
+          "verified_word_lower_bound": 28,
+          "wall_seconds": 4.08106659200007
+        },
+        "forward_degree_max_upper": 127,
+        "full_cipher_correlation_bound": null,
+        "full_cipher_differential_probability_bound": null,
+        "integral_queries": [],
+        "inverse_degree_max_upper": 127,
+        "linear_single_Walsh_expansion_term_abs_bound": "2^-10",
+        "linear_strengthening": {
+          "actual_upper_bound": null,
+          "archive": "linear-r20-t11.smt2.zlib",
+          "bound_evidence": "verified_bound (word only)",
+          "certificate": null,
+          "compressed_bytes": 123340,
+          "externally_checked": false,
+          "generation_and_serialization_seconds": 0.7428739250001399,
+          "kind": "linear",
+          "lower_bound": 10,
+          "quantification": "nonzero128-bit input and all free same-key schedules",
+          "query_wall_ceiling_seconds": 90,
+          "raw_smt2_bytes": 982585,
+          "raw_smt2_sha256": "27ab6af37c6bfedabbc82da6e62d593beb27e6d2bfeef15a82e21e8f68f0bf12",
+          "reason": "timeout",
+          "result": "timeout",
+          "rounds": 20,
+          "solver": "Z3 5.4.1",
+          "solver_conditional": false,
+          "solver_limit_seconds": 2,
+          "solver_seconds": 2.070047875,
+          "threshold": 11,
+          "verified_word_lower_bound": 10,
+          "wall_seconds": 2.884115393000002
+        },
+        "restriction_is_exact_full_degree": false,
+        "rounds": 20,
+        "selected_key_restriction_degree_max_seen": null,
+        "verified_differential_word_lower": 28,
+        "verified_linear_FS_word_lower": 10
+      },
+      {
+        "differential_strengthening": null,
+        "forward_degree_max_upper": 127,
+        "full_cipher_correlation_bound": null,
+        "full_cipher_differential_probability_bound": null,
+        "integral_queries": [],
+        "inverse_degree_max_upper": 127,
+        "linear_single_Walsh_expansion_term_abs_bound": "2^-10",
+        "linear_strengthening": null,
+        "restriction_is_exact_full_degree": false,
+        "rounds": 21,
+        "selected_key_restriction_degree_max_seen": null,
+        "verified_differential_word_lower": 30,
+        "verified_linear_FS_word_lower": 10
+      },
+      {
+        "differential_strengthening": null,
+        "forward_degree_max_upper": 127,
+        "full_cipher_correlation_bound": null,
+        "full_cipher_differential_probability_bound": null,
+        "integral_queries": [],
+        "inverse_degree_max_upper": 127,
+        "linear_single_Walsh_expansion_term_abs_bound": "2^-11",
+        "linear_strengthening": null,
+        "restriction_is_exact_full_degree": false,
+        "rounds": 22,
+        "selected_key_restriction_degree_max_seen": null,
+        "verified_differential_word_lower": 32,
+        "verified_linear_FS_word_lower": 11
+      },
+      {
+        "differential_strengthening": null,
+        "forward_degree_max_upper": 127,
+        "full_cipher_correlation_bound": null,
+        "full_cipher_differential_probability_bound": null,
+        "integral_queries": [],
+        "inverse_degree_max_upper": 127,
+        "linear_single_Walsh_expansion_term_abs_bound": "2^-11",
+        "linear_strengthening": null,
+        "restriction_is_exact_full_degree": false,
+        "rounds": 23,
+        "selected_key_restriction_degree_max_seen": null,
+        "verified_differential_word_lower": 33,
+        "verified_linear_FS_word_lower": 11
+      },
+      {
+        "differential_strengthening": {
+          "actual_upper_bound": null,
+          "archive": "differential-r24-t35.smt2.zlib",
+          "bound_evidence": "verified_bound (word only)",
+          "certificate": null,
+          "compressed_bytes": 418220,
+          "externally_checked": false,
+          "generation_and_serialization_seconds": 2.2367768399999477,
+          "kind": "differential",
+          "lower_bound": 34,
+          "quantification": "nonzero128-bit input and all free same-key schedules",
+          "query_wall_ceiling_seconds": 90,
+          "raw_smt2_bytes": 3365965,
+          "raw_smt2_sha256": "4784b0d8b7dd03a2eff1a4777efbd28786b21f439cf70d2e606b292892fe0223",
+          "reason": "timeout",
+          "result": "timeout",
+          "rounds": 24,
+          "solver": "Z3 5.4.1",
+          "solver_conditional": false,
+          "solver_limit_seconds": 2,
+          "solver_seconds": 2.2564090310000893,
+          "threshold": 35,
+          "verified_word_lower_bound": 34,
+          "wall_seconds": 4.61461625000004
+        },
+        "forward_degree_max_upper": 127,
+        "full_cipher_correlation_bound": null,
+        "full_cipher_differential_probability_bound": null,
+        "integral_queries": [],
+        "inverse_degree_max_upper": 127,
+        "linear_single_Walsh_expansion_term_abs_bound": "2^-12",
+        "linear_strengthening": {
+          "actual_upper_bound": null,
+          "archive": "linear-r24-t13.smt2.zlib",
+          "bound_evidence": "verified_bound (word only)",
+          "certificate": null,
+          "compressed_bytes": 147886,
+          "externally_checked": false,
+          "generation_and_serialization_seconds": 0.9179115599999932,
+          "kind": "linear",
+          "lower_bound": 12,
+          "quantification": "nonzero128-bit input and all free same-key schedules",
+          "query_wall_ceiling_seconds": 90,
+          "raw_smt2_bytes": 1182481,
+          "raw_smt2_sha256": "6251ee05b25c3ee27aa7d3370e217aab10f8d19111778f42bb7b319ab73747d7",
+          "reason": "timeout",
+          "result": "timeout",
+          "rounds": 24,
+          "solver": "Z3 5.4.1",
+          "solver_conditional": false,
+          "solver_limit_seconds": 2,
+          "solver_seconds": 2.103252459000032,
+          "threshold": 13,
+          "verified_word_lower_bound": 12,
+          "wall_seconds": 3.1083304270000554
+        },
+        "restriction_is_exact_full_degree": false,
+        "rounds": 24,
+        "selected_key_restriction_degree_max_seen": null,
+        "verified_differential_word_lower": 34,
+        "verified_linear_FS_word_lower": 12
+      },
+      {
+        "differential_strengthening": null,
+        "forward_degree_max_upper": 127,
+        "full_cipher_correlation_bound": null,
+        "full_cipher_differential_probability_bound": null,
+        "integral_queries": [],
+        "inverse_degree_max_upper": 127,
+        "linear_single_Walsh_expansion_term_abs_bound": "2^-12",
+        "linear_strengthening": null,
+        "restriction_is_exact_full_degree": false,
+        "rounds": 25,
+        "selected_key_restriction_degree_max_seen": null,
+        "verified_differential_word_lower": 36,
+        "verified_linear_FS_word_lower": 12
+      },
+      {
+        "differential_strengthening": null,
+        "forward_degree_max_upper": 127,
+        "full_cipher_correlation_bound": null,
+        "full_cipher_differential_probability_bound": null,
+        "integral_queries": [],
+        "inverse_degree_max_upper": 127,
+        "linear_single_Walsh_expansion_term_abs_bound": "2^-13",
+        "linear_strengthening": null,
+        "restriction_is_exact_full_degree": false,
+        "rounds": 26,
+        "selected_key_restriction_degree_max_seen": null,
+        "verified_differential_word_lower": 38,
+        "verified_linear_FS_word_lower": 13
+      },
+      {
+        "differential_strengthening": null,
+        "forward_degree_max_upper": 127,
+        "full_cipher_correlation_bound": null,
+        "full_cipher_differential_probability_bound": null,
+        "integral_queries": [],
+        "inverse_degree_max_upper": 127,
+        "linear_single_Walsh_expansion_term_abs_bound": "2^-13",
+        "linear_strengthening": null,
+        "restriction_is_exact_full_degree": false,
+        "rounds": 27,
+        "selected_key_restriction_degree_max_seen": null,
+        "verified_differential_word_lower": 39,
+        "verified_linear_FS_word_lower": 13
+      },
+      {
+        "differential_strengthening": {
+          "actual_upper_bound": null,
+          "archive": "differential-r28-t41.smt2.zlib",
+          "bound_evidence": "verified_bound (word only)",
+          "certificate": null,
+          "compressed_bytes": 488361,
+          "externally_checked": false,
+          "generation_and_serialization_seconds": 2.739126203000069,
+          "kind": "differential",
+          "lower_bound": 40,
+          "quantification": "nonzero128-bit input and all free same-key schedules",
+          "query_wall_ceiling_seconds": 90,
+          "raw_smt2_bytes": 3955067,
+          "raw_smt2_sha256": "55a7427f6c317972f7770a75c3ff3f02f7be0ba5d3f22a0b101550e554f2daad",
+          "reason": "timeout",
+          "result": "timeout",
+          "rounds": 28,
+          "solver": "Z3 5.4.1",
+          "solver_conditional": false,
+          "solver_limit_seconds": 2,
+          "solver_seconds": 2.350720800999966,
+          "threshold": 41,
+          "verified_word_lower_bound": 40,
+          "wall_seconds": 5.23133998000003
+        },
+        "forward_degree_max_upper": 127,
+        "full_cipher_correlation_bound": null,
+        "full_cipher_differential_probability_bound": null,
+        "integral_queries": [
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 8,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 0,
+            "full_cube_mask": 255,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              255
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 28,
+            "structure": "d8-s0"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 8,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 0,
+            "full_cube_mask": 255,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              255
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 28,
+            "structure": "d8-s4"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 12,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 55,
+            "full_cube_mask": 4095,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              4095
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 28,
+            "structure": "d12-s0"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 12,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 44,
+            "full_cube_mask": 4095,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              4095
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 28,
+            "structure": "d12-s4"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 16,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 158,
+            "full_cube_mask": 65535,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              65535
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 28,
+            "structure": "d16-s0"
+          },
+          {
+            "actual_coefficient_inferred_one": false,
+            "degree_only_test": false,
+            "dimension": 16,
+            "evidence": "exact_math (inductive support inclusion); no solver UNSAT claim",
+            "excluded": false,
+            "fallback_count": 110,
+            "full_cube_mask": 65535,
+            "key_model": "all fixed schedules and basepoints",
+            "maximal_masks": [
+              65535
+            ],
+            "output_bit": 0,
+            "result": "possible_in_overapproximation",
+            "rounds": 28,
+            "structure": "d16-s2"
+          }
+        ],
+        "inverse_degree_max_upper": 127,
+        "linear_single_Walsh_expansion_term_abs_bound": "2^-14",
+        "linear_strengthening": {
+          "actual_upper_bound": null,
+          "archive": "linear-r28-t15.smt2.zlib",
+          "bound_evidence": "verified_bound (word only)",
+          "certificate": null,
+          "compressed_bytes": 172458,
+          "externally_checked": false,
+          "generation_and_serialization_seconds": 1.0027331499998127,
+          "kind": "linear",
+          "lower_bound": 14,
+          "quantification": "nonzero128-bit input and all free same-key schedules",
+          "query_wall_ceiling_seconds": 90,
+          "raw_smt2_bytes": 1382377,
+          "raw_smt2_sha256": "4dd2e648e2327d359de193dc3743072bfaef241bb13644b6736c801b651b687b",
+          "reason": "timeout",
+          "result": "timeout",
+          "rounds": 28,
+          "solver": "Z3 5.4.1",
+          "solver_conditional": false,
+          "solver_limit_seconds": 2,
+          "solver_seconds": 2.1493026660000396,
+          "threshold": 15,
+          "verified_word_lower_bound": 14,
+          "wall_seconds": 3.2438555379999343
+        },
+        "restriction_is_exact_full_degree": false,
+        "rounds": 28,
+        "selected_key_restriction_degree_max_seen": 16,
+        "verified_differential_word_lower": 40,
+        "verified_linear_FS_word_lower": 14
+      }
+    ],
+    "unresolved_solver_questions": [
+      {
+        "family": "differential",
+        "rounds": 2,
+        "status": "timeout"
+      },
+      {
+        "family": "differential",
+        "rounds": 3,
+        "status": "timeout"
+      },
+      {
+        "family": "differential",
+        "rounds": 4,
+        "status": "timeout"
+      },
+      {
+        "family": "differential",
+        "rounds": 6,
+        "status": "timeout"
+      },
+      {
+        "family": "differential",
+        "rounds": 8,
+        "status": "timeout"
+      },
+      {
+        "family": "differential",
+        "rounds": 12,
+        "status": "timeout"
+      },
+      {
+        "family": "differential",
+        "rounds": 16,
+        "status": "timeout"
+      },
+      {
+        "family": "differential",
+        "rounds": 20,
+        "status": "timeout"
+      },
+      {
+        "family": "differential",
+        "rounds": 24,
+        "status": "timeout"
+      },
+      {
+        "family": "differential",
+        "rounds": 28,
+        "status": "timeout"
+      },
+      {
+        "family": "linear",
+        "rounds": 4,
+        "status": "timeout"
+      },
+      {
+        "family": "linear",
+        "rounds": 6,
+        "status": "timeout"
+      },
+      {
+        "family": "linear",
+        "rounds": 8,
+        "status": "timeout"
+      },
+      {
+        "family": "linear",
+        "rounds": 12,
+        "status": "timeout"
+      },
+      {
+        "family": "linear",
+        "rounds": 16,
+        "status": "timeout"
+      },
+      {
+        "family": "linear",
+        "rounds": 20,
+        "status": "timeout"
+      },
+      {
+        "family": "linear",
+        "rounds": 24,
+        "status": "timeout"
+      },
+      {
+        "family": "linear",
+        "rounds": 28,
+        "status": "timeout"
+      },
+      {
+        "family": "exact-two-state-optimization",
+        "rounds": 1,
+        "status": "timeout"
+      },
+      {
+        "family": "exact-two-state-optimization",
+        "rounds": 2,
+        "status": "timeout"
+      }
+    ]
+  },
+  "status": "complete"
+}
