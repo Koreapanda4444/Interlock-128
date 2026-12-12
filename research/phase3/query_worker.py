@@ -1,0 +1,45 @@
+"""A separate process makes the whole-query deadline enforceable."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import time
+import zlib
+import z3
+
+
+def main(args):
+    started=time.monotonic()
+    if args.kind=='differential':
+        from propagation import Model
+    elif args.kind=='linear':
+        from linear_model import Model
+    else:
+        from paths import ExactModel as Model
+    model=Model(args.rounds)
+    model.solver.add(z3.PbLe([(x,1) for x in model.activity],args.threshold-1))
+    model.solver.set(timeout=int(args.limit*1000))
+    raw=model.solver.to_smt2().encode();compressed=zlib.compress(raw,9)
+    path=args.output.with_suffix('.smt2.zlib');path.write_bytes(compressed)
+    before=time.monotonic();answer=model.solver.check();solve_seconds=time.monotonic()-before
+    result=str(answer)
+    if result=='unknown' and 'timeout' in model.solver.reason_unknown():result='timeout'
+    value={'result':result,'solver':'Z3 '+z3.get_version_string(),'certificate':None,
+           'externally_checked':False,'solver_conditional':result=='unsat',
+           'reason':model.solver.reason_unknown() if answer==z3.unknown else None,
+           'raw_smt2_sha256':hashlib.sha256(raw).hexdigest(),'raw_smt2_bytes':len(raw),
+           'compressed_bytes':len(compressed),'archive':path.name,
+           'generation_and_serialization_seconds':before-started,'solver_seconds':solve_seconds}
+    if answer==z3.sat:
+        assignment=model.solver.model()
+        assert all(z3.is_true(assignment.eval(c,model_completion=True)) for c in model.solver.assertions())
+        value['assignment']=model.witness(assignment)
+        value['satisfies_all_recorded_constraints']=True
+    args.output.write_text(json.dumps(value,indent=2)+'\n')
+
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser();p.add_argument('--kind',choices=('differential','linear','exact'),required=True)
+    p.add_argument('--rounds',type=int,required=True);p.add_argument('--threshold',type=int,required=True)
+    p.add_argument('--limit',type=float,required=True);p.add_argument('--output',type=Path,required=True)
+    main(p.parse_args())

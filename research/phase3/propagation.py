@@ -82,6 +82,18 @@ def local_checks():
 
 def run(ctx):
     checks=local_checks();ctx.accept('differential-bit-local-implications')
-    return {'evidence':'exact_math','local_checks':checks,'key_model':'all free same-key round schedules',
+    result={'evidence':'exact_math','local_checks':checks,'key_model':'all free same-key round schedules',
             'relaxation':'DDT projection drops S input/output value consistency; FM shared y and key, carries and AND preserved',
             'optimized_bounds':[], 'no_probability_product':True}
+    from words import bounds,graph
+    from queries import query
+    word={r['rounds']:r['lower_bound'] for r in bounds(graph())['round_bounds']}
+    rounds=[2] if ctx.profile=='smoke' else ctx.registration['threshold_rounds']
+    for r in rounds:
+        record=query(ctx,'differential',r,word[r]+1)
+        record['verified_word_lower_bound']=word[r]
+        record['lower_bound']=word[r]+int(record['result']=='unsat')
+        record['bound_evidence']='solver_conditional' if record['result']=='unsat' else 'verified_bound (word only)'
+        result['optimized_bounds'].append(record)
+    result['evidence']='mixed: exact_math local relations; verified word bound; solver_conditional UNSAT only'
+    return result
