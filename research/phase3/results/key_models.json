@@ -1,0 +1,81 @@
+{
+  "data": {
+    "MITM": {
+      "cost_without_new_structure": "two2^256 master searches or storage of all key-labelled midpoint states gives no established improvement over same-target exhaustive search",
+      "experiment_status": "not_run_gate_unmet",
+      "independent_master_partition_established": false,
+      "reason": "one SHAKE input consumes the full master; slicing output roundkeys does not establish independent master-bit partitions; no separation theorem or reduced-time master recovery derived"
+    },
+    "actual_SHAKE_information_theoretic_independence_claim": false,
+    "algebraic": {
+      "existing2R_expanded_word_recovery": "phase2 baseline only, not new phase3 master-key recovery",
+      "experiment_status": "not_run_gate_unmet",
+      "free_key_solutions_are_actual_master_solutions": false,
+      "grounded_new_simplification": false,
+      "size_is_not_an_attack_complexity_bound": true,
+      "system_sizes": [
+        {
+          "32bit_additions_per_execution": 4,
+          "SHAKE_circuit_included": false,
+          "Sbox_components_per_execution": 48,
+          "carry_wires_per_execution": 124,
+          "free_subkey_bits": 128,
+          "master_bits_with_actual_schedule": 256,
+          "rounds": 1,
+          "state_bits_per_execution": 256
+        },
+        {
+          "32bit_additions_per_execution": 8,
+          "SHAKE_circuit_included": false,
+          "Sbox_components_per_execution": 96,
+          "carry_wires_per_execution": 248,
+          "free_subkey_bits": 256,
+          "master_bits_with_actual_schedule": 256,
+          "rounds": 2,
+          "state_bits_per_execution": 384
+        },
+        {
+          "32bit_additions_per_execution": 16,
+          "SHAKE_circuit_included": false,
+          "Sbox_components_per_execution": 192,
+          "carry_wires_per_execution": 496,
+          "free_subkey_bits": 512,
+          "master_bits_with_actual_schedule": 256,
+          "rounds": 4,
+          "state_bits_per_execution": 640
+        },
+        {
+          "32bit_additions_per_execution": 32,
+          "SHAKE_circuit_included": false,
+          "Sbox_components_per_execution": 384,
+          "carry_wires_per_execution": 992,
+          "free_subkey_bits": 1024,
+          "master_bits_with_actual_schedule": 256,
+          "rounds": 8,
+          "state_bits_per_execution": 1152
+        },
+        {
+          "32bit_additions_per_execution": 112,
+          "SHAKE_circuit_included": false,
+          "Sbox_components_per_execution": 1344,
+          "carry_wires_per_execution": 3472,
+          "free_subkey_bits": 3584,
+          "master_bits_with_actual_schedule": 256,
+          "rounds": 28,
+          "state_bits_per_execution": 3712
+        }
+      ]
+    },
+    "evidence": "exact structural accounting; feasibility conclusions limited to this analysis",
+    "key_schedule_avalanche_rerun_as_evidence": false,
+    "master_key_recovered": false,
+    "related_master_key": {
+      "experiment_status": "not_run_gate_unmet",
+      "master_relation_and_nonrandom_hypothesis": null,
+      "reason": "no concrete master-key relation realizing useful related expanded words; arbitrary related subkeys are a different oracle model"
+    },
+    "schedule_image_bound": "at most2^256 schedules, compared with2^3584 arbitrary expanded schedules",
+    "schedule_source_sha256": "79584dbefe0f76f0a7ee05d8b7ab2881826869f6f1a66d1ea9adc8f9e33c1b93"
+  },
+  "status": "complete"
+}

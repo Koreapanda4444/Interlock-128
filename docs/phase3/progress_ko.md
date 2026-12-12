@@ -24,8 +24,8 @@
 | 18 | `feat: measure exact degrees on registered subspaces` | 완료 | `9e6ae2a9308fe701943207c325f3e495135884f5` / 등록2000사례/8038400블록 전수·128좌표정확ANF/최고항/XOR·역Möbius/독립부분집합parity/4000Python블록대조·압축사례와hash 보존
 | 19 | `feat: encode sound monomial propagation constraints` | 완료 | `68da3f97ed7953d33db73d0c1220debc519d7644` / 건전한downward-closed단항식/공유copy/Boolean곱·Sbox출력곱16관계전수·carry/XOR오류대조·등록36질의/216정확공간비교
 | 20 | `test: verify higher-order integral candidates` | 완료 | `4fc7d91891ea08692ba944e016b3394bba634ae9` / 216정확공간과단항식예측/최고항일치·신규적분배제후보0이므로새키확증미진입·상계/제한정확차수/전수검증범위보고
-| 21 | `feat: evaluate bidirectional structural candidates` | 완료 | 4/6/8/12R각4지원쌍D/L양방향32접합·독립경로계수와일치·사전개정유한AC/Walsh제곱관계·신규boomerang근거미확보
-| 22 | `docs: evaluate key-schedule attack assumptions` | 대기 | — |
+| 21 | `feat: evaluate bidirectional structural candidates` | 완료 | `1ec5f3db9888fda22c49a71d3d92467974aa774f` / 4/6/8/12R각4지원쌍D/L양방향32접합·독립경로계수와일치·사전개정유한AC/Walsh제곱관계·신규boomerang근거미확보
+| 22 | `docs: evaluate key-schedule attack assumptions` | 완료 | 실제전체master SHAKE입력·MITM독립분할미확보·r별대수state/Sbox/carry계수·related-master가설미확보; 후속key실험미진입
 | 23 | `test: validate structural candidates on independent samples` | 대기 | — |
 | 24 | `feat: consolidate full-round structural evidence` | 대기 | — |
 | 25 | `docs: assess round selection and cryptanalytic margins` | 대기 | — |
