@@ -1,6 +1,6 @@
 {
   "id": "P3/v1.0",
-  "revision": 2,
+  "revision": 3,
   "seed": 20261204,
   "domain": "Interlock-128/phase3/v1.0",
   "base_commit": "4c91a20b08b91ed2c21720be68926469f0435db6",
@@ -845,7 +845,7 @@
   },
   "resume": false,
   "selection_before_data": true,
-  "revision_note": "Before first pinned exact controls: add 1/2R plaintext0/1 master0 SAT/replay controls, separate from unchanged timed-out unpinned optimization queries. No search scope reduced.",
+  "revision_note": "Before first differential-linear identity checks: preregister full16-input Sbox and phase3 existing4-variable actual cubes rounds2/3/4, output bit0, full finite Walsh/autocorrelation equality; not new independent empirical evidence.",
   "exact_positive_controls": {
     "rounds": [
       1,
@@ -858,5 +858,18 @@
     "master_index": 0,
     "threshold": "independently calculated concrete trace cost+1",
     "purpose": "SAT witness encoding and C/Python replay, not unpinned optimal search"
+  },
+  "differential_linear_controls": {
+    "toy": "Sbox16-input full domain",
+    "actual_prefixes": [
+      2,
+      3,
+      4
+    ],
+    "actual_dimension": 4,
+    "actual_key_index": 0,
+    "output_mask_bit": 0,
+    "base_experiment_id": 201,
+    "independence_assumption": false
   }
 }
