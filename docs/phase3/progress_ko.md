@@ -19,8 +19,8 @@
 | 13 | `feat: encode and optimize linear propagation bounds` | 완료 | `33aab64b1735508cd39ede476e0fc7c13f736371` / FS LAT/L전치·순차fan-out mask결합·FM불투명과대근사로등록10라운드threshold실행·SAT완화경로/timeout/조건부하한 구분
 | 14 | `test: distinguish trail correlations from linear hulls` | 완료 | `413e9f42c10731821ef23b2a7767408b3a60dab9` / 6비트합성대조4096개정확Walsh합성·양/음trail상쇄/hull0 확인·16key전LAT부호shift 검증; 실제후보확증은후속gate
 | 15 | `docs: report linear bounds and key-model limitations` | 완료 | `dbefca6be9ccecb3fbd0f31c9c3d8509df90c0f2` / 차분/선형전라운드경계비교·고정키Walsh단일항2^-A_FS도출과28R2^-14범위·hull/ELP/SHAKE 전제미입증 구분
-| 16 | `feat: derive algebraic component representations` | 완료 | Sbox정확ANF2/3/3/3·Booleancarry정확다항식/진리표Möbius 독립일치·멱등/상쇄·32비트FS/FM/정역회로 참조대조
-| 17 | `feat: calculate algebraic degree bounds across rounds` | 대기 | — |
+| 16 | `feat: derive algebraic component representations` | 완료 | `db400eff599cdd1ab3787c4ae67cfe0d1635230d` / Sbox정확ANF2/3/3/3·Booleancarry정확다항식/진리표Möbius 독립일치·멱등/상쇄·32비트FS/FM/정역회로 참조대조
+| 17 | `feat: calculate algebraic degree bounds across rounds` | 완료 | 정/역0..28R128좌표의 차수/변수지원 상계·분포/포화 저장·key차수0·Boolean지원교집합/균형127조건; 실제차수와구분
 | 18 | `feat: measure exact degrees on registered subspaces` | 대기 | — |
 | 19 | `feat: encode sound monomial propagation constraints` | 대기 | — |
 | 20 | `test: verify higher-order integral candidates` | 대기 | — |

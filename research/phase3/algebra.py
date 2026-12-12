@@ -48,5 +48,58 @@ def components(ctx):
     ctx.accept('algebraic-components-and-Boolean-carry')
     return {'evidence':'exact_math','Sbox_ANF':S_ANF,'Sbox_coordinate_degrees':degrees,
             'carry_sum_degrees':[max(m.bit_count() for m in p) for p in sum_polys],
-            'Boolean_idempotence_and_cancellation':True,'C_spec_reference_circuit_checks':checks,
+            'Boolean_idempotence_and_cancellation':True,'independent_Python_circuit_checks':checks,
             'key_bits_are_plaintext_constants':True,'full128_variable_ANF_expanded':False}
+
+
+class DegreeOps:
+    """(degree upper, variable support, known constant or None)."""
+    def const(self,value):
+        return (-1 if value==0 else 0,0,value)
+    def xor(self,a,b):
+        if a[2]==0:return b
+        if b[2]==0:return a
+        if a[2] is not None and b[2] is not None:return self.const(a[2]^b[2])
+        return (max(a[0],b[0]),a[1]|b[1],None)
+    def and_(self,a,b):
+        if a[2]==0 or b[2]==0:return self.const(0)
+        if a[2]==1:return b
+        if b[2]==1:return a
+        support=a[1]|b[1]
+        return (min(a[0]+b[0],support.bit_count()),support,None)
+
+
+def degree_bounds():
+    import collections
+    ops=DegreeOps();circuit=Circuit(ops)
+    initial=tuple([(1,1<<(32*w+i),None) for i in range(32)] for w in range(4))
+    key=tuple([(0,0,None)]*32 for _ in range(4))
+    result={}
+    for direction in ('forward','inverse'):
+        state=initial;rows=[]
+        for r in range(29):
+            values=[v[0] for word in state for v in word]
+            rows.append({'rounds':r,'coordinate_upper_bounds':values,
+                'coordinate_supports_hex':[format(v[1],'032x') for word in state for v in word],
+                'minimum':min(values),'maximum':max(values),
+                'distribution':dict(sorted(collections.Counter(values).items()))})
+            if r<28:
+                state=getattr(circuit,'forward' if direction=='forward' else 'reverse')(state,key)
+                # Only permutation output coordinates are known to be balanced.
+                state=tuple([(min(d,127),s,c) for d,s,c in word] for word in state)
+        result[direction]=rows
+    return result
+
+
+def degree(ctx):
+    ops=DegreeOps()
+    assert ops.and_((4,15,None),(4,15,None))[0]==4
+    assert ops.xor((3,7,None),(3,7,None))[0]==3  # equality of bounds does not prove cancellation
+    result=degree_bounds()
+    assert all(row['maximum']<=127 for rows in result.values() for row in rows)
+    ctx.accept('all-round-forward-and-inverse-degree-upper-bounds')
+    return {'evidence':'verified_bound','key_model':'all fixed round schedules, plaintext degree only; key bits are degree0 constants',
+        'proof':'XOR degree<=max, product degree<=min(sum,union-support-size); unknown key constants overapproximated; Boolean variable repetition uses support union; only round-permutation coordinates capped127 by balance',
+        'exact_cancellation_computed':False,'actual_degree_equal_to_upper_bound':False,
+        'directions':result,'first_maximum127':{d:next((row['rounds'] for row in rows if row['maximum']==127),None) for d,rows in result.items()},
+        'full_cube_integral_from_general_balance':'128-variable full plaintext XOR of any permutation output coordinate is0; not a practical restricted-cube attack'}
