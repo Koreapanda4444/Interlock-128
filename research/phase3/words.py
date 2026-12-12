@@ -81,3 +81,38 @@ def differential(ctx):
         'abstract_witness_is_actual_trace':False}
     if 'bounds' in globals():result.update(bounds(graph()))
     return result
+
+
+def bounds(edges):
+    infinity=10**6
+    distances={state:0 for state in range(1,16)};paths={state:[state] for state in distances}
+    rows=[];certificate=[list(distances.values())]
+    for rounds in range(1,29):
+        next_cost={state:infinity for state in distances};next_paths={}
+        for (a,b),edge in sorted(edges.items()):
+            value=distances[a]+edge[0];path=paths[a]+[b]
+            if value<next_cost[b] or (value==next_cost[b] and path<next_paths[b]):
+                next_cost[b]=value;next_paths[b]=path
+        distances,paths=next_cost,next_paths
+        best=min(distances,key=lambda s:(distances[s],paths[s]))
+        rows.append({'rounds':rounds,'lower_bound':distances[best],
+                     'abstract_optimum':distances[best],'abstract_path':paths[best],
+                     'actual_upper_bound':None})
+        certificate.append([distances[s] for s in range(1,16)])
+    # Independent tropical matrix powers, including all start/end states.
+    matrix=[[edges.get((i,j),(infinity,))[0] for j in range(1,16)] for i in range(1,16)]
+    def multiply(a,b):
+        return [[min(a[i][k]+b[k][j] for k in range(15)) for j in range(15)] for i in range(15)]
+    def power(n):
+        result=[[0 if i==j else infinity for j in range(15)] for i in range(15)];base=matrix
+        while n:
+            if n&1:result=multiply(result,base)
+            n//=2
+            if n:base=multiply(base,base)
+        return result
+    for row in rows:
+        assert min(map(min,power(row['rounds'])))==row['abstract_optimum']
+        assert sum(edges[a,b][0] for a,b in zip(row['abstract_path'],row['abstract_path'][1:]))==row['abstract_optimum']
+    return {'round_bounds':rows,'bellman_distances':certificate,
+            'independent_min_plus_matrix_power_verified':True,
+            'prefix_and_arbitrary_segment':'round structure identical; bound holds on any consecutive segment with a common schedule; actual segment keys need not be independent'}
