@@ -13,8 +13,8 @@
 | 07 | `feat: encode carry-aware differential propagation` | 완료 | `2b040a9fac40529ef56659f67dc8ee433cf8e4de` / DDT필요조건·FM공유y/동일key·두carry덧셈/AND·순차비트모델·4비트carry/AND전수/오류변형검출·과대근사함의
 | 08 | `feat: optimize registered differential activity bounds` | 완료 | `de4c6d053d9bbfcafa101174f2b96bf8ddccad5f` / 등록10라운드 threshold 전부시도·SMT크기/hash/압축생성명령·모델생성포함90초격리; 모두2초timeout, 경계강화미확보·기존하한유지
 | 09 | `test: validate concrete differential paths and weights` | 완료 | `77cf6af5567f8a290ded4c668acf9974544568ed` / 실제4키×28R활성추적/C-Python·2/3/4R16입력전수·toy고정키vs독립키평균 확률대조·unpinned최적화미해결·사전개정pinned SAT정역재실행
-| 10 | `docs: report differential bounds and probability assumptions` | 완료 | 전라운드하한표/함의/Bellman논증·10강화timeout/2정확최적화미해결·pinned양성대조·고정키/Markov평균/trail-hull 구분보고
-| 11 | `feat: derive linear masks for ordered xor updates` | 대기 | — |
+| 10 | `docs: report differential bounds and probability assumptions` | 완료 | `3edc8a49f6175bcd3951ec5134a55d55c9bebf17` / 전라운드하한표/함의/Bellman논증·10강화timeout/2정확최적화미해결·pinned양성대조·고정키/Markov평균/trail-hull 구분보고
+| 11 | `feat: derive linear masks for ordered xor updates` | 완료 | Walsh XOR갱신관계2비트진리표전수·source/target순서·L전치/역전치·회전mask방향기저전수·FM가역성오류대조·부호LAT
 | 12 | `feat: calculate linear activity across all rounds` | 대기 | — |
 | 13 | `feat: encode and optimize linear propagation bounds` | 대기 | — |
 | 14 | `test: distinguish trail correlations from linear hulls` | 대기 | — |
