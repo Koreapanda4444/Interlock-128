@@ -27,8 +27,8 @@
 | 21 | `feat: evaluate bidirectional structural candidates` | 완료 | `1ec5f3db9888fda22c49a71d3d92467974aa774f` / 4/6/8/12R각4지원쌍D/L양방향32접합·독립경로계수와일치·사전개정유한AC/Walsh제곱관계·신규boomerang근거미확보
 | 22 | `docs: evaluate key-schedule attack assumptions` | 완료 | `55faeec53ea6d1c4151a0634e2f8a13b400b4d1d` / 실제전체master SHAKE입력·MITM독립분할미확보·r별대수state/Sbox/carry계수·related-master가설미확보; 후속key실험미진입
 | 23 | `test: validate structural candidates on independent samples` | 완료 | `50456f7867368ccd56cb276f859f5b4a75359bc9` / 32접합/36단항식질의의실제후보0 검증·위조후보/미평가재분류거부gate·A/B/28R확증미진입과음성결과분리
-| 24 | `feat: consolidate full-round structural evidence` | 완료 | 28R필수D/L지원/비트질의·정역차수·200개정확공간·6단항식질의統合; 모든라운드JSON/未해결/조건부공격 분리
-| 25 | `docs: assess round selection and cryptanalytic margins` | 대기 | — |
+| 24 | `feat: consolidate full-round structural evidence` | 완료 | `008dc5d137ab0d9d7005d07b07f98760839346b3` / 28R필수D/L지원/비트질의·정역차수·200개정확공간·6단항식질의統合; 모든라운드JSON/未해결/조건부공격 분리
+| 25 | `docs: assess round selection and cryptanalytic margins` | 완료 | 공격모델/비용/전라운드필수결과/미해결 종합·28R확산근거와미정당화범위·명목키길이/최대공격라운드차이의과장방지
 | 26 | `test: verify structural evidence independently` | 대기 | — |
 | 27 | `docs: publish phase-three structural cryptanalysis report` | 대기 | — |
 | 28 | `test: verify phase-three clean-checkout acceptance` | 대기 | — |
