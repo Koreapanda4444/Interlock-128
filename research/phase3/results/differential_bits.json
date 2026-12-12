@@ -1,0 +1,19 @@
+{
+  "data": {
+    "evidence": "exact_math",
+    "key_model": "all free same-key round schedules",
+    "local_checks": {
+      "DDT_relation_exact_by_256_input_pairs": true,
+      "carryless_mutation_detected": true,
+      "exhaustive_cases": 66048,
+      "proof_direction": "actual S pair implies DDT; actual shared y/key satisfies exact FM additions and AND; forgetting S value consistency only adds assignments",
+      "random_tests_prove_soundness": false,
+      "rotation_order": "same left rotations5/13/21/27 and ordered a,c,b,d as frozen value model",
+      "shared_key_AND_proof": "(y&K) XOR (yp&K) = (y XOR yp)&K"
+    },
+    "no_probability_product": true,
+    "optimized_bounds": [],
+    "relaxation": "DDT projection drops S input/output value consistency; FM shared y and key, carries and AND preserved"
+  },
+  "status": "complete"
+}

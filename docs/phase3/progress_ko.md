@@ -9,8 +9,8 @@
 | 03 | `feat: register bounded structural analysis experiments` | 완료 | `a74d655cb3ce466704b089d07f50184064dd466a` / 실행전28구조·2000전수사례/8038400블록·차분/선형각10threshold·36단항식질의·키/예산/gate 고정
 | 04 | `feat: integrate private structural research targets` | 완료 | `6e002b8b4211c685ccb05367cbcde1e59dffcfd5` / 3차 private target·6h/8GiB 감독·원자checkpoint·부분실행상태·동결oracle 재사용·새도메인 prefix 정역대조
 | 05 | `feat: derive differential word transition bounds` | 완료 | `1e693d72999c3188ebf4fffc34af042364e931aa` / FS가역/FM완화·순차XOR·비영불변식·15지원전체전이·독립2비트word전수 및 L32rank32 대조
-| 06 | `feat: calculate differential activity across all rounds` | 완료 | 1..28R min-plus 경계·완화최적경로/Bellman인증·별도행렬거듭제곱 전체재계산; 실제상계로 해석금지
-| 07 | `feat: encode carry-aware differential propagation` | 대기 | — |
+| 06 | `feat: calculate differential activity across all rounds` | 완료 | `811a9bec0b866ce53f7bc596427a6cffffc8ba1e` / 1..28R min-plus 경계·완화최적경로/Bellman인증·별도행렬거듭제곱 전체재계산; 실제상계로 해석금지
+| 07 | `feat: encode carry-aware differential propagation` | 완료 | DDT필요조건·FM공유y/동일key·두carry덧셈/AND·순차비트모델·4비트carry/AND전수/오류변형검출·과대근사함의
 | 08 | `feat: optimize registered differential activity bounds` | 대기 | — |
 | 09 | `test: validate concrete differential paths and weights` | 대기 | — |
 | 10 | `docs: report differential bounds and probability assumptions` | 대기 | — |
