@@ -17,8 +17,8 @@
 | 11 | `feat: derive linear masks for ordered xor updates` | 완료 | `e86829defacfe08a1932a974e52f5746b76d92c5` / Walsh XOR갱신관계2비트진리표전수·source/target순서·L전치/역전치·회전mask방향기저전수·FM가역성오류대조·부호LAT
 | 12 | `feat: calculate linear activity across all rounds` | 완료 | `326cb7fc7655771dcb46fcc112b72c9ef7def50d` / 별도선형15지원DP1..28R·FS마스크비용/FM비용0·순차source갱신/재배열·독립2비트전수/행렬거듭제곱
 | 13 | `feat: encode and optimize linear propagation bounds` | 완료 | `33aab64b1735508cd39ede476e0fc7c13f736371` / FS LAT/L전치·순차fan-out mask결합·FM불투명과대근사로등록10라운드threshold실행·SAT완화경로/timeout/조건부하한 구분
-| 14 | `test: distinguish trail correlations from linear hulls` | 완료 | 6비트합성대조4096개정확Walsh합성·양/음trail상쇄/hull0 확인·16key전LAT부호shift 검증; 실제후보확증은후속gate
-| 15 | `docs: report linear bounds and key-model limitations` | 대기 | — |
+| 14 | `test: distinguish trail correlations from linear hulls` | 완료 | `413e9f42c10731821ef23b2a7767408b3a60dab9` / 6비트합성대조4096개정확Walsh합성·양/음trail상쇄/hull0 확인·16key전LAT부호shift 검증; 실제후보확증은후속gate
+| 15 | `docs: report linear bounds and key-model limitations` | 완료 | 차분/선형전라운드경계비교·고정키Walsh단일항2^-A_FS도출과28R2^-14범위·hull/ELP/SHAKE 전제미입증 구분
 | 16 | `feat: derive algebraic component representations` | 대기 | — |
 | 17 | `feat: calculate algebraic degree bounds across rounds` | 대기 | — |
 | 18 | `feat: measure exact degrees on registered subspaces` | 대기 | — |
