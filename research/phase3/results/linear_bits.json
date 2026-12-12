@@ -1,0 +1,363 @@
+{
+  "data": {
+    "FM_relation": "opaque C_F(u,v), only v=0 forces u=0; cost0, no FM bijectivity assumption",
+    "FS_relation": "nonzero signed LAT entries after L transpose; key XOR contributes sign, not support",
+    "evidence": "mixed: sound relaxation, solver-conditional exclusions only",
+    "key_model": "all fixed round schedules; no independent-key averaging",
+    "mask_fanout": "source masks combine by XOR in exact sequential state",
+    "normalized_correlations_or_hulls_computed": false,
+    "optimized_bounds": [
+      {
+        "actual_upper_bound": null,
+        "archive": "linear-r2-t2.smt2.zlib",
+        "assignment": {
+          "FS_LAT_masks": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              234881024,
+              201326592
+            ]
+          ],
+          "cost": 1,
+          "kind": "relaxed mask trail; FM Walsh values/signs are unconstrained, not an actual trail upper bound",
+          "mask_states": [
+            [
+              0,
+              3101040537,
+              1073741824,
+              1480654848
+            ],
+            [
+              0,
+              0,
+              0,
+              3452350716
+            ],
+            [
+              0,
+              448,
+              530168022,
+              0
+            ]
+          ]
+        },
+        "bound_evidence": "verified_bound (word only)",
+        "certificate": null,
+        "compressed_bytes": 12532,
+        "externally_checked": false,
+        "generation_and_serialization_seconds": 0.11825769000006403,
+        "kind": "linear",
+        "lower_bound": 1,
+        "quantification": "nonzero128-bit input and all free same-key schedules",
+        "query_wall_ceiling_seconds": 90,
+        "raw_smt2_bytes": 91563,
+        "raw_smt2_sha256": "a827bb1043178e21b6c9d4853bc827869ba8876447fe68cde76c32188a796257",
+        "reason": null,
+        "result": "sat",
+        "rounds": 2,
+        "satisfies_all_recorded_constraints": true,
+        "solver": "Z3 5.4.1",
+        "solver_conditional": false,
+        "solver_limit_seconds": 2,
+        "solver_seconds": 0.17728686100008417,
+        "threshold": 2,
+        "verified_word_lower_bound": 1,
+        "wall_seconds": 0.3773841409999932
+      },
+      {
+        "actual_upper_bound": null,
+        "archive": "linear-r3-t2.smt2.zlib",
+        "assignment": {
+          "FS_LAT_masks": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              32,
+              224
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "cost": 1,
+          "kind": "relaxed mask trail; FM Walsh values/signs are unconstrained, not an actual trail upper bound",
+          "mask_states": [
+            [
+              0,
+              4054703920,
+              35705998,
+              50331680
+            ],
+            [
+              0,
+              0,
+              0,
+              2274193145
+            ],
+            [
+              0,
+              262144,
+              3744526765,
+              0
+            ],
+            [
+              1303606769,
+              0,
+              0,
+              8192
+            ]
+          ]
+        },
+        "bound_evidence": "verified_bound (word only)",
+        "certificate": null,
+        "compressed_bytes": 18655,
+        "externally_checked": false,
+        "generation_and_serialization_seconds": 0.12897924799995053,
+        "kind": "linear",
+        "lower_bound": 1,
+        "quantification": "nonzero128-bit input and all free same-key schedules",
+        "query_wall_ceiling_seconds": 90,
+        "raw_smt2_bytes": 137998,
+        "raw_smt2_sha256": "2a39ae75a080ca4bfdd55f42da6c9aa8cfb16d56bbe9b2c380e8f79e6cdfeea9",
+        "reason": null,
+        "result": "sat",
+        "rounds": 3,
+        "satisfies_all_recorded_constraints": true,
+        "solver": "Z3 5.4.1",
+        "solver_conditional": false,
+        "solver_limit_seconds": 2,
+        "solver_seconds": 0.5209084509999684,
+        "threshold": 2,
+        "verified_word_lower_bound": 1,
+        "wall_seconds": 0.7054040089999489
+      },
+      {
+        "actual_upper_bound": null,
+        "archive": "linear-r4-t3.smt2.zlib",
+        "bound_evidence": "verified_bound (word only)",
+        "certificate": null,
+        "compressed_bytes": 24732,
+        "externally_checked": false,
+        "generation_and_serialization_seconds": 0.1780755570000565,
+        "kind": "linear",
+        "lower_bound": 2,
+        "quantification": "nonzero128-bit input and all free same-key schedules",
+        "query_wall_ceiling_seconds": 90,
+        "raw_smt2_bytes": 184433,
+        "raw_smt2_sha256": "2aa27dd12bc7ebe595135e8521a77b40c63f7126dba3b20a2549673b382460d7",
+        "reason": "timeout",
+        "result": "timeout",
+        "rounds": 4,
+        "solver": "Z3 5.4.1",
+        "solver_conditional": false,
+        "solver_limit_seconds": 2,
+        "solver_seconds": 2.0042919119998714,
+        "threshold": 3,
+        "verified_word_lower_bound": 2,
+        "wall_seconds": 2.2446480880000763
+      },
+      {
+        "actual_upper_bound": null,
+        "archive": "linear-r6-t4.smt2.zlib",
+        "bound_evidence": "verified_bound (word only)",
+        "certificate": null,
+        "compressed_bytes": 37130,
+        "externally_checked": false,
+        "generation_and_serialization_seconds": 0.22291610299998865,
+        "kind": "linear",
+        "lower_bound": 3,
+        "quantification": "nonzero128-bit input and all free same-key schedules",
+        "query_wall_ceiling_seconds": 90,
+        "raw_smt2_bytes": 283779,
+        "raw_smt2_sha256": "6afe73e2136f016539022b14db3781f9f0a5c14a41b890099aea37f376cedb37",
+        "reason": "timeout",
+        "result": "timeout",
+        "rounds": 6,
+        "solver": "Z3 5.4.1",
+        "solver_conditional": false,
+        "solver_limit_seconds": 2,
+        "solver_seconds": 2.0059737659998973,
+        "threshold": 4,
+        "verified_word_lower_bound": 3,
+        "wall_seconds": 2.296339540999952
+      },
+      {
+        "actual_upper_bound": null,
+        "archive": "linear-r8-t5.smt2.zlib",
+        "bound_evidence": "verified_bound (word only)",
+        "certificate": null,
+        "compressed_bytes": 49464,
+        "externally_checked": false,
+        "generation_and_serialization_seconds": 0.29795265899997503,
+        "kind": "linear",
+        "lower_bound": 4,
+        "quantification": "nonzero128-bit input and all free same-key schedules",
+        "query_wall_ceiling_seconds": 90,
+        "raw_smt2_bytes": 383481,
+        "raw_smt2_sha256": "f40405497f161f07b05da4943502c57382249a56ca07e21a632063631919342b",
+        "reason": "timeout",
+        "result": "timeout",
+        "rounds": 8,
+        "solver": "Z3 5.4.1",
+        "solver_conditional": false,
+        "solver_limit_seconds": 2,
+        "solver_seconds": 2.0091373279999516,
+        "threshold": 5,
+        "verified_word_lower_bound": 4,
+        "wall_seconds": 2.3736428299998806
+      },
+      {
+        "actual_upper_bound": null,
+        "archive": "linear-r12-t7.smt2.zlib",
+        "bound_evidence": "verified_bound (word only)",
+        "certificate": null,
+        "compressed_bytes": 74182,
+        "externally_checked": false,
+        "generation_and_serialization_seconds": 0.45745697300003485,
+        "kind": "linear",
+        "lower_bound": 6,
+        "quantification": "nonzero128-bit input and all free same-key schedules",
+        "query_wall_ceiling_seconds": 90,
+        "raw_smt2_bytes": 582887,
+        "raw_smt2_sha256": "8b7982e96bc0026008be1543139e6b223557f1c78427712d68bea9525b071716",
+        "reason": "timeout",
+        "result": "timeout",
+        "rounds": 12,
+        "solver": "Z3 5.4.1",
+        "solver_conditional": false,
+        "solver_limit_seconds": 2,
+        "solver_seconds": 2.0211737980000635,
+        "threshold": 7,
+        "verified_word_lower_bound": 6,
+        "wall_seconds": 2.5372664579999764
+      },
+      {
+        "actual_upper_bound": null,
+        "archive": "linear-r16-t9.smt2.zlib",
+        "bound_evidence": "verified_bound (word only)",
+        "certificate": null,
+        "compressed_bytes": 98756,
+        "externally_checked": false,
+        "generation_and_serialization_seconds": 0.595438151000053,
+        "kind": "linear",
+        "lower_bound": 8,
+        "quantification": "nonzero128-bit input and all free same-key schedules",
+        "query_wall_ceiling_seconds": 90,
+        "raw_smt2_bytes": 782688,
+        "raw_smt2_sha256": "1de0d23dfead8a7383217e4f4b2ce2624120752826f4ee7a3aec4807e1098926",
+        "reason": "timeout",
+        "result": "timeout",
+        "rounds": 16,
+        "solver": "Z3 5.4.1",
+        "solver_conditional": false,
+        "solver_limit_seconds": 2,
+        "solver_seconds": 2.0436957829999756,
+        "threshold": 9,
+        "verified_word_lower_bound": 8,
+        "wall_seconds": 2.705578755000033
+      },
+      {
+        "actual_upper_bound": null,
+        "archive": "linear-r20-t11.smt2.zlib",
+        "bound_evidence": "verified_bound (word only)",
+        "certificate": null,
+        "compressed_bytes": 123340,
+        "externally_checked": false,
+        "generation_and_serialization_seconds": 0.7428739250001399,
+        "kind": "linear",
+        "lower_bound": 10,
+        "quantification": "nonzero128-bit input and all free same-key schedules",
+        "query_wall_ceiling_seconds": 90,
+        "raw_smt2_bytes": 982585,
+        "raw_smt2_sha256": "27ab6af37c6bfedabbc82da6e62d593beb27e6d2bfeef15a82e21e8f68f0bf12",
+        "reason": "timeout",
+        "result": "timeout",
+        "rounds": 20,
+        "solver": "Z3 5.4.1",
+        "solver_conditional": false,
+        "solver_limit_seconds": 2,
+        "solver_seconds": 2.070047875,
+        "threshold": 11,
+        "verified_word_lower_bound": 10,
+        "wall_seconds": 2.884115393000002
+      },
+      {
+        "actual_upper_bound": null,
+        "archive": "linear-r24-t13.smt2.zlib",
+        "bound_evidence": "verified_bound (word only)",
+        "certificate": null,
+        "compressed_bytes": 147886,
+        "externally_checked": false,
+        "generation_and_serialization_seconds": 0.9179115599999932,
+        "kind": "linear",
+        "lower_bound": 12,
+        "quantification": "nonzero128-bit input and all free same-key schedules",
+        "query_wall_ceiling_seconds": 90,
+        "raw_smt2_bytes": 1182481,
+        "raw_smt2_sha256": "6251ee05b25c3ee27aa7d3370e217aab10f8d19111778f42bb7b319ab73747d7",
+        "reason": "timeout",
+        "result": "timeout",
+        "rounds": 24,
+        "solver": "Z3 5.4.1",
+        "solver_conditional": false,
+        "solver_limit_seconds": 2,
+        "solver_seconds": 2.103252459000032,
+        "threshold": 13,
+        "verified_word_lower_bound": 12,
+        "wall_seconds": 3.1083304270000554
+      },
+      {
+        "actual_upper_bound": null,
+        "archive": "linear-r28-t15.smt2.zlib",
+        "bound_evidence": "verified_bound (word only)",
+        "certificate": null,
+        "compressed_bytes": 172458,
+        "externally_checked": false,
+        "generation_and_serialization_seconds": 1.0027331499998127,
+        "kind": "linear",
+        "lower_bound": 14,
+        "quantification": "nonzero128-bit input and all free same-key schedules",
+        "query_wall_ceiling_seconds": 90,
+        "raw_smt2_bytes": 1382377,
+        "raw_smt2_sha256": "4dd2e648e2327d359de193dc3743072bfaef241bb13644b6736c801b651b687b",
+        "reason": "timeout",
+        "result": "timeout",
+        "rounds": 28,
+        "solver": "Z3 5.4.1",
+        "solver_conditional": false,
+        "solver_limit_seconds": 2,
+        "solver_seconds": 2.1493026660000396,
+        "threshold": 15,
+        "verified_word_lower_bound": 14,
+        "wall_seconds": 3.2438555379999343
+      }
+    ]
+  },
+  "status": "complete"
+}
