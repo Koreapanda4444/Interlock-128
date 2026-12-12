@@ -1,0 +1,34 @@
+# 3차 연구 진행표
+
+시작 기준 `4c91a20b08b91ed2c21720be68926469f0435db6`, 기존62커밋 보존. 28개 순차 작업 및 필요한 수정만 추가한다.
+
+| 번호 | 제목 | 상태 | 증거 / SHA |
+| --- | --- | --- | --- |
+| 01 | `docs: define phase-three structural research protocol` | 완료 | 기준HEAD62커밋 일치·규범불변·필수28R/조건부공격·증거등급/예산·28단위 확정
+| 02 | `test: freeze completed cryptanalysis baselines` | 대기 | — |
+| 03 | `feat: register bounded structural analysis experiments` | 대기 | — |
+| 04 | `feat: integrate private structural research targets` | 대기 | — |
+| 05 | `feat: derive differential word transition bounds` | 대기 | — |
+| 06 | `feat: calculate differential activity across all rounds` | 대기 | — |
+| 07 | `feat: encode carry-aware differential propagation` | 대기 | — |
+| 08 | `feat: optimize registered differential activity bounds` | 대기 | — |
+| 09 | `test: validate concrete differential paths and weights` | 대기 | — |
+| 10 | `docs: report differential bounds and probability assumptions` | 대기 | — |
+| 11 | `feat: derive linear masks for ordered xor updates` | 대기 | — |
+| 12 | `feat: calculate linear activity across all rounds` | 대기 | — |
+| 13 | `feat: encode and optimize linear propagation bounds` | 대기 | — |
+| 14 | `test: distinguish trail correlations from linear hulls` | 대기 | — |
+| 15 | `docs: report linear bounds and key-model limitations` | 대기 | — |
+| 16 | `feat: derive algebraic component representations` | 대기 | — |
+| 17 | `feat: calculate algebraic degree bounds across rounds` | 대기 | — |
+| 18 | `feat: measure exact degrees on registered subspaces` | 대기 | — |
+| 19 | `feat: encode sound monomial propagation constraints` | 대기 | — |
+| 20 | `test: verify higher-order integral candidates` | 대기 | — |
+| 21 | `feat: evaluate bidirectional structural candidates` | 대기 | — |
+| 22 | `docs: evaluate key-schedule attack assumptions` | 대기 | — |
+| 23 | `test: validate structural candidates on independent samples` | 대기 | — |
+| 24 | `feat: consolidate full-round structural evidence` | 대기 | — |
+| 25 | `docs: assess round selection and cryptanalytic margins` | 대기 | — |
+| 26 | `test: verify structural evidence independently` | 대기 | — |
+| 27 | `docs: publish phase-three structural cryptanalysis report` | 대기 | — |
+| 28 | `test: verify phase-three clean-checkout acceptance` | 대기 | — |
