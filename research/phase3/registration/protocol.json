@@ -1,0 +1,848 @@
+{
+  "id": "P3/v1.0",
+  "revision": 1,
+  "seed": 20261204,
+  "domain": "Interlock-128/phase3/v1.0",
+  "base_commit": "4c91a20b08b91ed2c21720be68926469f0435db6",
+  "limits": {
+    "full_seconds": 21600,
+    "smoke_seconds": 120,
+    "memory_bytes": 8589934592,
+    "max_workers": 4,
+    "actual_workers": 1,
+    "solver_seconds": 2,
+    "max_solver_seconds": 90,
+    "max_solver_queries": 256,
+    "phase_seconds": {
+      "baseline": 1800,
+      "differential": 5400,
+      "linear": 5400,
+      "algebraic": 5400,
+      "consolidation": 3600
+    },
+    "unused_budget_transfer": "unused allocations may fund later phases without exceeding21600s"
+  },
+  "models": {
+    "differential": "DDT-supported first/second S layers; exact shared y/key two-addition/AND relation; local S value consistency relaxed; all free same-key schedules",
+    "linear": "exact FS LAT/transpose, ordered XOR fan-out; FM opaque Walsh relation, target0 implies source contribution0; no FM bijectivity or internal cost assumed",
+    "monomial": "downward-closed monomial antichain; XOR cancellation ignored; AND union support; bounded fallback replaces antichain with union maximal mask (overapproximation)"
+  },
+  "threshold_rounds": [
+    2,
+    3,
+    4,
+    6,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28
+  ],
+  "threshold_policy": "one query per round: cost < word_DP_min+1; limit2s; no retry after SAT/unknown/timeout; lower bound increases only on UNSAT, solver_conditional without external checker",
+  "concrete_optimization_rounds": [
+    1,
+    2
+  ],
+  "exact_rounds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    12,
+    16,
+    28
+  ],
+  "structures": [
+    {
+      "id": "d4-s0",
+      "dimension": 4,
+      "variables": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "keys": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "d4-s1",
+      "dimension": 4,
+      "variables": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "keys": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "d4-s2",
+      "dimension": 4,
+      "variables": [
+        64,
+        65,
+        66,
+        67
+      ],
+      "keys": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "d4-s3",
+      "dimension": 4,
+      "variables": [
+        96,
+        97,
+        98,
+        99
+      ],
+      "keys": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "d4-s4",
+      "dimension": 4,
+      "variables": [
+        0,
+        32,
+        64,
+        96
+      ],
+      "keys": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "d4-s5",
+      "dimension": 4,
+      "variables": [
+        32,
+        64,
+        96,
+        0
+      ],
+      "keys": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "d4-s6",
+      "dimension": 4,
+      "variables": [
+        64,
+        96,
+        0,
+        32
+      ],
+      "keys": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "d4-s7",
+      "dimension": 4,
+      "variables": [
+        96,
+        0,
+        32,
+        64
+      ],
+      "keys": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "d8-s0",
+      "dimension": 8,
+      "variables": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "keys": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "d8-s1",
+      "dimension": 8,
+      "variables": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "keys": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "d8-s2",
+      "dimension": 8,
+      "variables": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "keys": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "d8-s3",
+      "dimension": 8,
+      "variables": [
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103
+      ],
+      "keys": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "d8-s4",
+      "dimension": 8,
+      "variables": [
+        0,
+        32,
+        64,
+        96,
+        1,
+        33,
+        65,
+        97
+      ],
+      "keys": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "d8-s5",
+      "dimension": 8,
+      "variables": [
+        32,
+        64,
+        96,
+        0,
+        33,
+        65,
+        97,
+        1
+      ],
+      "keys": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "d8-s6",
+      "dimension": 8,
+      "variables": [
+        64,
+        96,
+        0,
+        32,
+        65,
+        97,
+        1,
+        33
+      ],
+      "keys": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "d8-s7",
+      "dimension": 8,
+      "variables": [
+        96,
+        0,
+        32,
+        64,
+        97,
+        1,
+        33,
+        65
+      ],
+      "keys": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "d12-s0",
+      "dimension": 12,
+      "variables": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "keys": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "d12-s1",
+      "dimension": 12,
+      "variables": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "keys": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "d12-s2",
+      "dimension": 12,
+      "variables": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      "keys": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "d12-s3",
+      "dimension": 12,
+      "variables": [
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107
+      ],
+      "keys": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "d12-s4",
+      "dimension": 12,
+      "variables": [
+        0,
+        32,
+        64,
+        96,
+        1,
+        33,
+        65,
+        97,
+        2,
+        34,
+        66,
+        98
+      ],
+      "keys": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "d12-s5",
+      "dimension": 12,
+      "variables": [
+        32,
+        64,
+        96,
+        0,
+        33,
+        65,
+        97,
+        1,
+        34,
+        66,
+        98,
+        2
+      ],
+      "keys": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "d12-s6",
+      "dimension": 12,
+      "variables": [
+        64,
+        96,
+        0,
+        32,
+        65,
+        97,
+        1,
+        33,
+        66,
+        98,
+        2,
+        34
+      ],
+      "keys": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "d12-s7",
+      "dimension": 12,
+      "variables": [
+        96,
+        0,
+        32,
+        64,
+        97,
+        1,
+        33,
+        65,
+        98,
+        2,
+        34,
+        66
+      ],
+      "keys": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "d16-s0",
+      "dimension": 16,
+      "variables": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "keys": [
+        0,
+        1
+      ],
+      "bases": [
+        0
+      ]
+    },
+    {
+      "id": "d16-s1",
+      "dimension": 16,
+      "variables": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      "keys": [
+        0,
+        1
+      ],
+      "bases": [
+        0
+      ]
+    },
+    {
+      "id": "d16-s2",
+      "dimension": 16,
+      "variables": [
+        0,
+        32,
+        64,
+        96,
+        1,
+        33,
+        65,
+        97,
+        2,
+        34,
+        66,
+        98,
+        3,
+        35,
+        67,
+        99
+      ],
+      "keys": [
+        0,
+        1
+      ],
+      "bases": [
+        0
+      ]
+    },
+    {
+      "id": "d16-s3",
+      "dimension": 16,
+      "variables": [
+        32,
+        64,
+        96,
+        0,
+        33,
+        65,
+        97,
+        1,
+        34,
+        66,
+        98,
+        2,
+        35,
+        67,
+        99,
+        3
+      ],
+      "keys": [
+        0,
+        1
+      ],
+      "bases": [
+        0
+      ]
+    }
+  ],
+  "exact_case_count": 2000,
+  "exact_block_count": 8038400,
+  "monomial_rounds": [
+    4,
+    5,
+    6,
+    8,
+    12,
+    28
+  ],
+  "monomial_structures": [
+    "d8-s0",
+    "d8-s4",
+    "d12-s0",
+    "d12-s4",
+    "d16-s0",
+    "d16-s2"
+  ],
+  "monomial_output_bits": [
+    0
+  ],
+  "join_rounds": [
+    4,
+    6,
+    8,
+    12
+  ],
+  "join_support_pairs": [
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      8,
+      8
+    ]
+  ],
+  "candidate_gate": "only exclusion certified by a sound monomial model or a disjoint necessary-support join; sorted rounds,structure,id; max8 per family; statistical boundary/trail scores alone cannot enter",
+  "confirmation": {
+    "keys": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "replication_keys": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "same_key_new_samples": true,
+    "bases": 2,
+    "max_plaintexts_per_cohort": 65536,
+    "effect": 0.02,
+    "power_target": 0.8,
+    "holm_alpha": 0.05,
+    "no_candidate": "not_run_gate_unmet",
+    "deterministic_property": "every registered cube enumerated, counterexample fails model; empirical checks do not prove all keys"
+  },
+  "key_labels": {
+    "key": "experiment/rounds/sample zero",
+    "base": "experiment_id=300+structure-index; rounds=0; key/base indices",
+    "discovery": "new structural candidates only",
+    "same-key": "same selected key, disjoint plaintext sample",
+    "new-key": "keys8..23",
+    "replication": "keys24..31",
+    "control": "synthetic controls"
+  },
+  "resume": false,
+  "selection_before_data": true
+}

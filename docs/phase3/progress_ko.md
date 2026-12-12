@@ -5,8 +5,8 @@
 | 번호 | 제목 | 상태 | 증거 / SHA |
 | --- | --- | --- | --- |
 | 01 | `docs: define phase-three structural research protocol` | 완료 | `d6f0e4de17776e301186da481b536b21b6ab4636` / 기준HEAD62커밋 일치·규범불변·필수28R/조건부공격·증거등급/예산·28단위 확정
-| 02 | `test: freeze completed cryptanalysis baselines` | 완료 | 기존163파일 동결·원래53manifest유지·62이력보존·Release35/35·1차6/2차18단계 full 관측재현
-| 03 | `feat: register bounded structural analysis experiments` | 대기 | — |
+| 02 | `test: freeze completed cryptanalysis baselines` | 완료 | `c24ebbc26755d4c829f3d976cba0584252425fa4` / 기존163파일 동결·원래53manifest유지·62이력보존·Release35/35·1차6/2차18단계 full 관측재현
+| 03 | `feat: register bounded structural analysis experiments` | 완료 | 실행전28구조·2000전수사례/8038400블록·차분/선형각10threshold·36단항식질의·키/예산/gate 고정
 | 04 | `feat: integrate private structural research targets` | 대기 | — |
 | 05 | `feat: derive differential word transition bounds` | 대기 | — |
 | 06 | `feat: calculate differential activity across all rounds` | 대기 | — |

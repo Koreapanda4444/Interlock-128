@@ -1,0 +1,2 @@
+# No additional dependency pins; install frozen phase2/requirements.txt in a separate environment.
+# Z3 5.4.1 (MIT), NumPy 2.3.5 (BSD), SciPy 1.17.0 (BSD), psutil 7.2.2 (BSD).
