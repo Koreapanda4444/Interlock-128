@@ -20,7 +20,7 @@
         "certificate": null,
         "compressed_bytes": 34901,
         "externally_checked": false,
-        "generation_and_serialization_seconds": 0.25005497600000126,
+        "generation_and_serialization_seconds": 0.26353305500015267,
         "kind": "differential",
         "lower_bound": 2,
         "quantification": "nonzero128-bit input and all free same-key schedules",
@@ -33,10 +33,10 @@
         "solver": "Z3 5.4.1",
         "solver_conditional": false,
         "solver_limit_seconds": 2,
-        "solver_seconds": 2.005218039000056,
+        "solver_seconds": 2.005742951999764,
         "threshold": 3,
         "verified_word_lower_bound": 2,
-        "wall_seconds": 2.3444558169999254
+        "wall_seconds": 2.3577919669996845
       },
       {
         "actual_upper_bound": null,
@@ -45,7 +45,7 @@
         "certificate": null,
         "compressed_bytes": 52351,
         "externally_checked": false,
-        "generation_and_serialization_seconds": 0.29284193300009065,
+        "generation_and_serialization_seconds": 0.29974240799992913,
         "kind": "differential",
         "lower_bound": 3,
         "quantification": "nonzero128-bit input and all free same-key schedules",
@@ -58,10 +58,10 @@
         "solver": "Z3 5.4.1",
         "solver_conditional": false,
         "solver_limit_seconds": 2,
-        "solver_seconds": 2.007573621000006,
+        "solver_seconds": 2.007615513000019,
         "threshold": 4,
         "verified_word_lower_bound": 3,
-        "wall_seconds": 2.35411033999992
+        "wall_seconds": 2.366526152000006
       },
       {
         "actual_upper_bound": null,
@@ -70,7 +70,7 @@
         "certificate": null,
         "compressed_bytes": 69648,
         "externally_checked": false,
-        "generation_and_serialization_seconds": 0.38727414200002386,
+        "generation_and_serialization_seconds": 0.42205734400022266,
         "kind": "differential",
         "lower_bound": 4,
         "quantification": "nonzero128-bit input and all free same-key schedules",
@@ -83,10 +83,10 @@
         "solver": "Z3 5.4.1",
         "solver_conditional": false,
         "solver_limit_seconds": 2,
-        "solver_seconds": 2.010455415000024,
+        "solver_seconds": 2.0096736559999044,
         "threshold": 5,
         "verified_word_lower_bound": 4,
-        "wall_seconds": 2.453862084999969
+        "wall_seconds": 2.4900838600001407
       },
       {
         "actual_upper_bound": null,
@@ -95,7 +95,7 @@
         "certificate": null,
         "compressed_bytes": 104560,
         "externally_checked": false,
-        "generation_and_serialization_seconds": 0.5475110159999304,
+        "generation_and_serialization_seconds": 0.556447726999977,
         "kind": "differential",
         "lower_bound": 8,
         "quantification": "nonzero128-bit input and all free same-key schedules",
@@ -108,10 +108,10 @@
         "solver": "Z3 5.4.1",
         "solver_conditional": false,
         "solver_limit_seconds": 2,
-        "solver_seconds": 2.0187862160000805,
+        "solver_seconds": 2.021570052000243,
         "threshold": 9,
         "verified_word_lower_bound": 8,
-        "wall_seconds": 2.6322872299999744
+        "wall_seconds": 2.6411045419999937
       },
       {
         "actual_upper_bound": null,
@@ -120,7 +120,7 @@
         "certificate": null,
         "compressed_bytes": 139340,
         "externally_checked": false,
-        "generation_and_serialization_seconds": 0.7695957189999945,
+        "generation_and_serialization_seconds": 0.77607647800005,
         "kind": "differential",
         "lower_bound": 10,
         "quantification": "nonzero128-bit input and all free same-key schedules",
@@ -133,10 +133,10 @@
         "solver": "Z3 5.4.1",
         "solver_conditional": false,
         "solver_limit_seconds": 2,
-        "solver_seconds": 2.030092104000005,
+        "solver_seconds": 2.030977881000126,
         "threshold": 11,
         "verified_word_lower_bound": 10,
-        "wall_seconds": 2.868359299000076
+        "wall_seconds": 2.873865897000087
       },
       {
         "actual_upper_bound": null,
@@ -145,7 +145,7 @@
         "certificate": null,
         "compressed_bytes": 208801,
         "externally_checked": false,
-        "generation_and_serialization_seconds": 1.0938259970000672,
+        "generation_and_serialization_seconds": 1.1351569650000783,
         "kind": "differential",
         "lower_bound": 16,
         "quantification": "nonzero128-bit input and all free same-key schedules",
@@ -158,10 +158,10 @@
         "solver": "Z3 5.4.1",
         "solver_conditional": false,
         "solver_limit_seconds": 2,
-        "solver_seconds": 2.059560239999996,
+        "solver_seconds": 2.0834801800001514,
         "threshold": 17,
         "verified_word_lower_bound": 16,
-        "wall_seconds": 3.2226244660000702
+        "wall_seconds": 3.3036744370001543
       },
       {
         "actual_upper_bound": null,
@@ -170,7 +170,7 @@
         "certificate": null,
         "compressed_bytes": 278779,
         "externally_checked": false,
-        "generation_and_serialization_seconds": 1.4917623620000313,
+        "generation_and_serialization_seconds": 1.7174931949998609,
         "kind": "differential",
         "lower_bound": 22,
         "quantification": "nonzero128-bit input and all free same-key schedules",
@@ -183,10 +183,10 @@
         "solver": "Z3 5.4.1",
         "solver_conditional": false,
         "solver_limit_seconds": 2,
-        "solver_seconds": 2.1605889129999696,
+        "solver_seconds": 2.104037857000094,
         "threshold": 23,
         "verified_word_lower_bound": 22,
-        "wall_seconds": 3.7292780059999586
+        "wall_seconds": 3.9415899619998527
       },
       {
         "actual_upper_bound": null,
@@ -195,7 +195,7 @@
         "certificate": null,
         "compressed_bytes": 348321,
         "externally_checked": false,
-        "generation_and_serialization_seconds": 1.8257278290000158,
+        "generation_and_serialization_seconds": 1.9101022730001205,
         "kind": "differential",
         "lower_bound": 28,
         "quantification": "nonzero128-bit input and all free same-key schedules",
@@ -208,10 +208,10 @@
         "solver": "Z3 5.4.1",
         "solver_conditional": false,
         "solver_limit_seconds": 2,
-        "solver_seconds": 2.1478160530000423,
+        "solver_seconds": 2.1442906610000136,
         "threshold": 29,
         "verified_word_lower_bound": 28,
-        "wall_seconds": 4.08106659200007
+        "wall_seconds": 4.144483882000259
       },
       {
         "actual_upper_bound": null,
@@ -220,7 +220,7 @@
         "certificate": null,
         "compressed_bytes": 418220,
         "externally_checked": false,
-        "generation_and_serialization_seconds": 2.2367768399999477,
+        "generation_and_serialization_seconds": 2.2729899289997775,
         "kind": "differential",
         "lower_bound": 34,
         "quantification": "nonzero128-bit input and all free same-key schedules",
@@ -233,10 +233,10 @@
         "solver": "Z3 5.4.1",
         "solver_conditional": false,
         "solver_limit_seconds": 2,
-        "solver_seconds": 2.2564090310000893,
+        "solver_seconds": 2.593599197000003,
         "threshold": 35,
         "verified_word_lower_bound": 34,
-        "wall_seconds": 4.61461625000004
+        "wall_seconds": 4.974605586000052
       },
       {
         "actual_upper_bound": null,
@@ -245,7 +245,7 @@
         "certificate": null,
         "compressed_bytes": 488361,
         "externally_checked": false,
-        "generation_and_serialization_seconds": 2.739126203000069,
+        "generation_and_serialization_seconds": 2.65303174499968,
         "kind": "differential",
         "lower_bound": 40,
         "quantification": "nonzero128-bit input and all free same-key schedules",
@@ -258,10 +258,10 @@
         "solver": "Z3 5.4.1",
         "solver_conditional": false,
         "solver_limit_seconds": 2,
-        "solver_seconds": 2.350720800999966,
+        "solver_seconds": 2.14559665600018,
         "threshold": 41,
         "verified_word_lower_bound": 40,
-        "wall_seconds": 5.23133998000003
+        "wall_seconds": 4.932907841999622
       }
     ],
     "relaxation": "DDT projection drops S input/output value consistency; FM shared y and key, carries and AND preserved"

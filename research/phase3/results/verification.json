@@ -1,0 +1,17 @@
+{
+  "data": {
+    "block_inventory": 8038400,
+    "exact_case_inventory": 2000,
+    "exact_witness_cost_via_Boolean_circuit": true,
+    "external_UNSAT_proof_checker": false,
+    "frozen": {
+      "base": "4c91a20b08b91ed2c21720be68926469f0435db6",
+      "protected_files": 163,
+      "status": "passed"
+    },
+    "independent_DP_and_bit_assignments": true,
+    "local_polynomial_operator_cases": 131072,
+    "verified_stages": 16
+  },
+  "status": "complete"
+}

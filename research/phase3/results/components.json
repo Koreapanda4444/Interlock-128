@@ -1,7 +1,6 @@
 {
   "data": {
     "Boolean_idempotence_and_cancellation": true,
-    "C_spec_reference_circuit_checks": 130,
     "Sbox_ANF": [
       [
         1,
@@ -53,6 +52,7 @@
     ],
     "evidence": "exact_math",
     "full128_variable_ANF_expanded": false,
+    "independent_Python_circuit_checks": 130,
     "key_bits_are_plaintext_constants": true
   },
   "status": "complete"

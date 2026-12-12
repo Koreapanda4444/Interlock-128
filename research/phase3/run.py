@@ -27,10 +27,12 @@ def worker(args):
             if not Path(__file__).with_name(module+'.py').exists(): raise ImportError('registered stage unimplemented: '+current)
             value=getattr(importlib.import_module(module),function)(ctx);ctx.save(current,value)
         ctx.report['status']='complete'
-        ctx.report['execution_complete']=set(names)==set(STAGES)
+        ctx.report['selected_stages_complete']=True
+        ctx.report['execution_complete']=args.profile=='full' and set(names)==set(STAGES)
+        ctx.report['registered_smoke_complete']=args.profile=='smoke' and set(names)==set(STAGES)
         ctx.report['conditional_not_run']=[n for n,v in ctx.report['stages'].items() if v['status']=='not_run_gate_unmet']
     except Exception as exc:
-        status='incomplete' if isinstance(exc,(TimeoutError,subprocess.TimeoutExpired)) else 'blocked' if isinstance(exc,ImportError) else 'failed'
+        status='incomplete' if isinstance(exc,(TimeoutError,subprocess.TimeoutExpired,MemoryError)) else 'blocked' if isinstance(exc,(ImportError,FileNotFoundError)) else 'failed'
         if ctx:
             ctx.report.update(status=status,error={'stage':current,'type':type(exc).__name__,'message':str(exc)})
         else:
@@ -73,7 +75,7 @@ def supervise(args):
     path=args.work/'report.json';report=json.loads(path.read_text()) if path.exists() else {}
     if reason or report.get('status') in (None,'running'):
         report.update(status='incomplete' if reason else 'failed',execution_complete=False,error=reason or 'worker exited without final checkpoint');atomic(path,report)
-    return code or (2 if reason else 0)
+    return 2 if reason else code
 
 
 if __name__=='__main__':

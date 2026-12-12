@@ -3,6 +3,7 @@ import importlib
 import importlib.metadata
 import json
 import sys
+import subprocess
 import time
 from pathlib import Path
 from bootstrap import ROOT, ORACLE, frozen, load, digest
@@ -45,9 +46,15 @@ class Context:
         p = ROOT/'docs/phase3/protocol_ko.md'
         import hashlib
         provenance['source_sha256']['docs/phase3/protocol_ko.md'] = hashlib.sha256(p.read_bytes()).hexdigest()
+        for folder,pattern in (('docs/phase3','*.md'),('.github/workflows','*.yml')):
+            for path in (ROOT/folder).glob(pattern):
+                if path.name in ('progress_ko.md','report_ko.md','acceptance_ko.md'):continue
+                provenance['source_sha256'][path.relative_to(ROOT).as_posix()]=hashlib.sha256(path.read_bytes()).hexdigest()
         provenance['source_manifest_sha256'] = digest(provenance['source_sha256'])
         self.report = {'status':'running','profile':self.profile,'registration_sha256':digest(self.registration),
             'baseline':frozen(),'provenance':provenance,'stages':{},'execution_complete':False,
+            'experiment_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
+            'source_worktree_dirty':bool(subprocess.check_output(['git','status','--porcelain'],cwd=ROOT,text=True).strip()),
             'dependencies':{n:importlib.metadata.version(n) for n in ('numpy','scipy','psutil','z3-solver')}}
         self.flush()
     def accept(self, identity):

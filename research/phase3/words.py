@@ -41,7 +41,8 @@ def independent_graph(mode="differential"):
     for initial in itertools.product(range(4),repeat=4):
         if not any(initial):continue
         states=[(initial,0)]
-        for target,source,kind in UPDATES:
+        # Independent of the mutable model's UPDATES constant.
+        for target,source,kind in ((0,1,'FS'),(2,3,'FM'),(1,2,'FM'),(3,0,'FS')):
             if mode=="linear":target,source=source,target
             new=[]
             for state,cost in states:

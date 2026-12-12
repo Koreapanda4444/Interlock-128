@@ -142,7 +142,7 @@
         "certificate": null,
         "compressed_bytes": 8138,
         "externally_checked": false,
-        "generation_and_serialization_seconds": 0.11769886100000804,
+        "generation_and_serialization_seconds": 0.0695338420000553,
         "kind": "exact",
         "quantification": "two plaintexts, concrete SHAKE master0",
         "query_wall_ceiling_seconds": 90,
@@ -154,9 +154,9 @@
         "solver": "Z3 5.4.1",
         "solver_conditional": false,
         "solver_limit_seconds": 2,
-        "solver_seconds": 2.0058520820000467,
+        "solver_seconds": 2.005501555000137,
         "threshold": 2,
-        "wall_seconds": 2.21064534300001
+        "wall_seconds": 2.1310609150000346
       },
       {
         "actual_upper_bound": null,
@@ -164,7 +164,7 @@
         "certificate": null,
         "compressed_bytes": 19654,
         "externally_checked": false,
-        "generation_and_serialization_seconds": 0.18365632799998366,
+        "generation_and_serialization_seconds": 0.16660138500037647,
         "kind": "exact",
         "quantification": "two plaintexts, concrete SHAKE master0",
         "query_wall_ceiling_seconds": 90,
@@ -176,9 +176,119 @@
         "solver": "Z3 5.4.1",
         "solver_conditional": false,
         "solver_limit_seconds": 2,
-        "solver_seconds": 2.013941958000032,
+        "solver_seconds": 2.0131061829997634,
         "threshold": 3,
-        "wall_seconds": 2.2626892009999438
+        "wall_seconds": 2.247409327999776
+      }
+    ],
+    "exact_positive_controls": [
+      {
+        "C_and_independent_Python_replayed": true,
+        "actual_upper_bound": null,
+        "archive": "exact_control-r1-t2.smt2.zlib",
+        "assignment": {
+          "cost": 1,
+          "kind": "concrete two-state witness, fixed SHAKE master0",
+          "left": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "left_output": [
+            4284803420,
+            3634224693,
+            3516008926,
+            226285778
+          ],
+          "master_key": "e72af28c7d4550a05f14b9924fa90cac10a9fb3f57efeca025168850af2e65c8",
+          "right": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "right_output": [
+            4284803420,
+            3634232885,
+            3597797406,
+            226285778
+          ]
+        },
+        "certificate": null,
+        "compressed_bytes": 8169,
+        "externally_checked": false,
+        "generation_and_serialization_seconds": 0.07250317300031384,
+        "is_unpinned_optimization": false,
+        "kind": "exact_control",
+        "quantification": "pinned plaintext0 and1, concrete SHAKE master0",
+        "query_wall_ceiling_seconds": 90,
+        "raw_smt2_bytes": 84013,
+        "raw_smt2_sha256": "83ef5b5fa07b5daef7689ef12651ecd82bcd17d4538f5c910efbb1dee8fa34e6",
+        "reason": null,
+        "result": "sat",
+        "rounds": 1,
+        "satisfies_all_recorded_constraints": true,
+        "solver": "Z3 5.4.1",
+        "solver_conditional": false,
+        "solver_limit_seconds": 2,
+        "solver_seconds": 0.01960640399965996,
+        "threshold": 2,
+        "wall_seconds": 0.17115030000013576
+      },
+      {
+        "C_and_independent_Python_replayed": true,
+        "actual_upper_bound": null,
+        "archive": "exact_control-r2-t17.smt2.zlib",
+        "assignment": {
+          "cost": 16,
+          "kind": "concrete two-state witness, fixed SHAKE master0",
+          "left": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "left_output": [
+            977136371,
+            3033956026,
+            4023583207,
+            3288683110
+          ],
+          "master_key": "e72af28c7d4550a05f14b9924fa90cac10a9fb3f57efeca025168850af2e65c8",
+          "right": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "right_output": [
+            3325940467,
+            3637929658,
+            3994748585,
+            761425583
+          ]
+        },
+        "certificate": null,
+        "compressed_bytes": 19684,
+        "externally_checked": false,
+        "generation_and_serialization_seconds": 0.1629744700003357,
+        "is_unpinned_optimization": false,
+        "kind": "exact_control",
+        "quantification": "pinned plaintext0 and1, concrete SHAKE master0",
+        "query_wall_ceiling_seconds": 90,
+        "raw_smt2_bytes": 203464,
+        "raw_smt2_sha256": "11fad7ac4388812220dce985e8d061fccf0d9ddefd835bc6adf7c0005f5bdc20",
+        "reason": null,
+        "result": "sat",
+        "rounds": 2,
+        "satisfies_all_recorded_constraints": true,
+        "solver": "Z3 5.4.1",
+        "solver_conditional": false,
+        "solver_limit_seconds": 2,
+        "solver_seconds": 0.06421129399996062,
+        "threshold": 17,
+        "wall_seconds": 0.3052855939999972
       }
     ],
     "finite_spaces": [
@@ -521,117 +631,7 @@
         }
       ],
       "synthetic_only": true
-    },
-    "exact_positive_controls": [
-      {
-        "result": "sat",
-        "solver": "Z3 5.4.1",
-        "certificate": null,
-        "externally_checked": false,
-        "solver_conditional": false,
-        "reason": null,
-        "raw_smt2_sha256": "83ef5b5fa07b5daef7689ef12651ecd82bcd17d4538f5c910efbb1dee8fa34e6",
-        "raw_smt2_bytes": 84013,
-        "compressed_bytes": 8169,
-        "archive": "exact_control-r1-t2.smt2.zlib",
-        "generation_and_serialization_seconds": 0.12506316100007098,
-        "solver_seconds": 0.01980859400009649,
-        "assignment": {
-          "left": [
-            0,
-            0,
-            0,
-            0
-          ],
-          "right": [
-            1,
-            0,
-            0,
-            0
-          ],
-          "left_output": [
-            4284803420,
-            3634224693,
-            3516008926,
-            226285778
-          ],
-          "right_output": [
-            4284803420,
-            3634232885,
-            3597797406,
-            226285778
-          ],
-          "master_key": "e72af28c7d4550a05f14b9924fa90cac10a9fb3f57efeca025168850af2e65c8",
-          "cost": 1,
-          "kind": "concrete two-state witness, fixed SHAKE master0"
-        },
-        "satisfies_all_recorded_constraints": true,
-        "kind": "exact_control",
-        "rounds": 1,
-        "threshold": 2,
-        "wall_seconds": 0.2226974519999203,
-        "solver_limit_seconds": 2,
-        "query_wall_ceiling_seconds": 90,
-        "quantification": "pinned plaintext0 and1, concrete SHAKE master0",
-        "actual_upper_bound": null,
-        "C_and_independent_Python_replayed": true,
-        "is_unpinned_optimization": false
-      },
-      {
-        "result": "sat",
-        "solver": "Z3 5.4.1",
-        "certificate": null,
-        "externally_checked": false,
-        "solver_conditional": false,
-        "reason": null,
-        "raw_smt2_sha256": "11fad7ac4388812220dce985e8d061fccf0d9ddefd835bc6adf7c0005f5bdc20",
-        "raw_smt2_bytes": 203464,
-        "compressed_bytes": 19684,
-        "archive": "exact_control-r2-t17.smt2.zlib",
-        "generation_and_serialization_seconds": 0.2104054440001164,
-        "solver_seconds": 0.07820795099996758,
-        "assignment": {
-          "left": [
-            0,
-            0,
-            0,
-            0
-          ],
-          "right": [
-            1,
-            0,
-            0,
-            0
-          ],
-          "left_output": [
-            977136371,
-            3033956026,
-            4023583207,
-            3288683110
-          ],
-          "right_output": [
-            3325940467,
-            3637929658,
-            3994748585,
-            761425583
-          ],
-          "master_key": "e72af28c7d4550a05f14b9924fa90cac10a9fb3f57efeca025168850af2e65c8",
-          "cost": 16,
-          "kind": "concrete two-state witness, fixed SHAKE master0"
-        },
-        "satisfies_all_recorded_constraints": true,
-        "kind": "exact_control",
-        "rounds": 2,
-        "threshold": 17,
-        "wall_seconds": 0.3696552229998815,
-        "solver_limit_seconds": 2,
-        "query_wall_ceiling_seconds": 90,
-        "quantification": "pinned plaintext0 and1, concrete SHAKE master0",
-        "actual_upper_bound": null,
-        "C_and_independent_Python_replayed": true,
-        "is_unpinned_optimization": false
-      }
-    ]
+    }
   },
   "status": "complete"
 }

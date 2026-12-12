@@ -9,7 +9,7 @@ import time
 def query(ctx,kind,rounds,threshold):
     ctx.count_solver();folder=ctx.work/'queries';folder.mkdir(exist_ok=True)
     output=folder/f'{kind}-r{rounds}-t{threshold}.json'
-    limit=.2 if ctx.profile=='smoke' else ctx.registration['limits']['solver_seconds']
+    limit=.2 if ctx.profile=='smoke' and kind!='exact_control' else ctx.registration['limits']['solver_seconds']
     command=[sys.executable,str(Path(__file__).with_name('query_worker.py')),'--kind',kind,
              '--rounds',str(rounds),'--threshold',str(threshold),'--limit',str(limit),'--output',str(output)]
     start=time.monotonic()
