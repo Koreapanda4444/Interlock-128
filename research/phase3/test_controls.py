@@ -64,6 +64,21 @@ def integrity():
     rejected(lambda:candidates(ctx))
     expected=hashlib.shake_256(b'Interlock-128/phase3/v1.0\0control\0'+struct.pack('<5I',20261204,17,3,5,7)).digest(48)
     assert stream('control',17,3,5,7,48)==expected
+    # Synthetic serialized query only: verify byte integrity, not a cipher claim.
+    from verify_archives import verify as verify_archives
+    with tempfile.TemporaryDirectory() as temp:
+        folder=Path(temp);(folder/'queries').mkdir()
+        raw=b'(assert true)\n(check-sat)\n';compressed=zlib.compress(raw)
+        archive=folder/'queries/control.smt2.zlib';archive.write_bytes(compressed)
+        value={'profile':'smoke','execution_complete':False,'experiment_commit':'synthetic-control',
+            'solver_queries':1,'stages':{'differential_bits':{'data':{'optimized_bounds':[
+                {'kind':'control','rounds':0,'result':'unknown','archive':archive.name,
+                 'raw_smt2_bytes':len(raw),'raw_smt2_sha256':hashlib.sha256(raw).hexdigest(),'compressed_bytes':len(compressed)}]}}}}
+        (folder/'report.json').write_text(json.dumps(value));assert verify_archives(folder)['queries_checked']==1
+        archive.write_bytes(compressed[:-1]+bytes((compressed[-1]^1,)))
+        try:verify_archives(folder)
+        except (AssertionError,zlib.error):pass
+        else:raise AssertionError('corrupted SMT archive accepted')
 
 
 if __name__=='__main__':

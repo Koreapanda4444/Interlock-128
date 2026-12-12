@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "archive_integrity_only": true,
+  "queries_checked": 24,
+  "queries_without_archive_due_to_unresolved_generation": [],
+  "profile": "full",
+  "campaign_execution_complete": true,
+  "experiment_commit": "417051c1a236284c2e56e081b01470ce27640da0",
+  "run_report_sha256": "860833faf3e4dc36bcbf1fdcdc94035e55b72a7beaf848b3b02cded49313c6cd",
+  "checker_sha256": "ceabc9dda1931cd003a915b6ae2f7e31f012e34af897658f8cd27bc8b3035b1e",
+  "UNSAT_proof_certificate_verified": false
+}
