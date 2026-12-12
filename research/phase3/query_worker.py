@@ -17,6 +17,9 @@ def main(args):
     else:
         from paths import ExactModel as Model
     model=Model(args.rounds)
+    if args.kind=='exact_control':
+        model.solver.add(*(x==0 for x in model.left))
+        model.solver.add(*(x==(1 if i==0 else 0) for i,x in enumerate(model.right)))
     model.solver.add(z3.PbLe([(x,1) for x in model.activity],args.threshold-1))
     model.solver.set(timeout=int(args.limit*1000))
     raw=model.solver.to_smt2().encode();compressed=zlib.compress(raw,9)
@@ -39,7 +42,7 @@ def main(args):
 
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--kind',choices=('differential','linear','exact'),required=True)
+    p=argparse.ArgumentParser();p.add_argument('--kind',choices=('differential','linear','exact','exact_control'),required=True)
     p.add_argument('--rounds',type=int,required=True);p.add_argument('--threshold',type=int,required=True)
     p.add_argument('--limit',type=float,required=True);p.add_argument('--output',type=Path,required=True)
     main(p.parse_args())

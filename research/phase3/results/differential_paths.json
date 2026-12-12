@@ -1,0 +1,637 @@
+{
+  "data": {
+    "actual_traces": [
+      {
+        "costs_1_to28": [
+          1,
+          18,
+          57,
+          100,
+          147,
+          194,
+          238,
+          284,
+          329,
+          375,
+          420,
+          465,
+          510,
+          557,
+          598,
+          645,
+          689,
+          736,
+          783,
+          826,
+          872,
+          913,
+          960,
+          1008,
+          1053,
+          1097,
+          1143,
+          1184
+        ],
+        "key_index": 0
+      },
+      {
+        "costs_1_to28": [
+          1,
+          17,
+          53,
+          99,
+          143,
+          186,
+          229,
+          275,
+          320,
+          366,
+          413,
+          457,
+          505,
+          552,
+          599,
+          644,
+          688,
+          734,
+          778,
+          823,
+          871,
+          917,
+          962,
+          1006,
+          1050,
+          1096,
+          1144,
+          1190
+        ],
+        "key_index": 1
+      },
+      {
+        "costs_1_to28": [
+          1,
+          17,
+          56,
+          96,
+          140,
+          186,
+          230,
+          275,
+          318,
+          364,
+          409,
+          455,
+          499,
+          546,
+          592,
+          639,
+          686,
+          729,
+          772,
+          819,
+          866,
+          912,
+          959,
+          1003,
+          1049,
+          1094,
+          1138,
+          1181
+        ],
+        "key_index": 2
+      },
+      {
+        "costs_1_to28": [
+          1,
+          15,
+          54,
+          98,
+          143,
+          190,
+          238,
+          280,
+          324,
+          372,
+          419,
+          464,
+          511,
+          556,
+          597,
+          642,
+          689,
+          734,
+          780,
+          819,
+          861,
+          906,
+          952,
+          1000,
+          1044,
+          1091,
+          1139,
+          1184
+        ],
+        "key_index": 3
+      }
+    ],
+    "evidence": "mixed: exact finite counts; empirical actual traces; conditional optimization",
+    "exact_optimization": [
+      {
+        "actual_upper_bound": null,
+        "archive": "exact-r1-t2.smt2.zlib",
+        "certificate": null,
+        "compressed_bytes": 8138,
+        "externally_checked": false,
+        "generation_and_serialization_seconds": 0.11769886100000804,
+        "kind": "exact",
+        "quantification": "two plaintexts, concrete SHAKE master0",
+        "query_wall_ceiling_seconds": 90,
+        "raw_smt2_bytes": 83789,
+        "raw_smt2_sha256": "5a7750ebda8d2cef6f08fdad3afa8583703fdb7891c8899c87e941db9c551d5b",
+        "reason": "timeout",
+        "result": "timeout",
+        "rounds": 1,
+        "solver": "Z3 5.4.1",
+        "solver_conditional": false,
+        "solver_limit_seconds": 2,
+        "solver_seconds": 2.0058520820000467,
+        "threshold": 2,
+        "wall_seconds": 2.21064534300001
+      },
+      {
+        "actual_upper_bound": null,
+        "archive": "exact-r2-t3.smt2.zlib",
+        "certificate": null,
+        "compressed_bytes": 19654,
+        "externally_checked": false,
+        "generation_and_serialization_seconds": 0.18365632799998366,
+        "kind": "exact",
+        "quantification": "two plaintexts, concrete SHAKE master0",
+        "query_wall_ceiling_seconds": 90,
+        "raw_smt2_bytes": 203239,
+        "raw_smt2_sha256": "051558f31befb91371b48464d52cf1d5d282d270b9e56a7cc0b761da6ff55ea7",
+        "reason": "timeout",
+        "result": "timeout",
+        "rounds": 2,
+        "solver": "Z3 5.4.1",
+        "solver_conditional": false,
+        "solver_limit_seconds": 2,
+        "solver_seconds": 2.013941958000032,
+        "threshold": 3,
+        "wall_seconds": 2.2626892009999438
+      }
+    ],
+    "finite_spaces": [
+      {
+        "DDT_product_is_actual_probability": false,
+        "enumerated_plaintexts": 16,
+        "exact_restricted_event_counts": [
+          {
+            "count": 2,
+            "delta": [
+              67127297,
+              905972736,
+              11010922,
+              3368701337
+            ],
+            "probability": 0.125
+          },
+          {
+            "count": 2,
+            "delta": [
+              67127297,
+              1509954560,
+              22021726,
+              1643717434
+            ],
+            "probability": 0.125
+          },
+          {
+            "count": 2,
+            "delta": [
+              1811945472,
+              1509954560,
+              63966494,
+              1699374182
+            ],
+            "probability": 0.125
+          },
+          {
+            "count": 2,
+            "delta": [
+              1811945472,
+              3623890944,
+              12979686,
+              371482859
+            ],
+            "probability": 0.125
+          },
+          {
+            "count": 2,
+            "delta": [
+              2483054593,
+              905972736,
+              11010922,
+              3510586024
+            ],
+            "probability": 0.125
+          },
+          {
+            "count": 2,
+            "delta": [
+              2483054593,
+              3019909120,
+              4852774,
+              3038603423
+            ],
+            "probability": 0.125
+          },
+          {
+            "count": 2,
+            "delta": [
+              4227872768,
+              3019909120,
+              21629094,
+              2655310887
+            ],
+            "probability": 0.125
+          },
+          {
+            "count": 2,
+            "delta": [
+              4227872768,
+              3623890944,
+              54919718,
+              1954409465
+            ],
+            "probability": 0.125
+          }
+        ],
+        "heuristic_weight_min_max": [
+          40.0,
+          47.0
+        ],
+        "input_delta": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rounds": 2,
+        "whole128_bit_hull_enumerated": false
+      },
+      {
+        "DDT_product_is_actual_probability": false,
+        "enumerated_plaintexts": 16,
+        "exact_restricted_event_counts": [
+          {
+            "count": 2,
+            "delta": [
+              917325425,
+              3516972672,
+              1651131244,
+              2123035519
+            ],
+            "probability": 0.125
+          },
+          {
+            "count": 2,
+            "delta": [
+              1501332987,
+              3852516224,
+              942557182,
+              370862687
+            ],
+            "probability": 0.125
+          },
+          {
+            "count": 2,
+            "delta": [
+              1696021624,
+              337659680,
+              480959008,
+              644722576
+            ],
+            "probability": 0.125
+          },
+          {
+            "count": 2,
+            "delta": [
+              2124402121,
+              2084581184,
+              2921134655,
+              3448183240
+            ],
+            "probability": 0.125
+          },
+          {
+            "count": 2,
+            "delta": [
+              2894131164,
+              270554400,
+              856794780,
+              493077319
+            ],
+            "probability": 0.125
+          },
+          {
+            "count": 2,
+            "delta": [
+              3929404717,
+              4131446848,
+              2162453504,
+              3375087438
+            ],
+            "probability": 0.125
+          },
+          {
+            "count": 2,
+            "delta": [
+              4094336881,
+              1069559776,
+              3692358789,
+              2241784641
+            ],
+            "probability": 0.125
+          },
+          {
+            "count": 2,
+            "delta": [
+              4211262306,
+              2915058656,
+              1893335503,
+              2587237025
+            ],
+            "probability": 0.125
+          }
+        ],
+        "heuristic_weight_min_max": [
+          139.0,
+          154.0
+        ],
+        "input_delta": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rounds": 3,
+        "whole128_bit_hull_enumerated": false
+      },
+      {
+        "DDT_product_is_actual_probability": false,
+        "enumerated_plaintexts": 16,
+        "exact_restricted_event_counts": [
+          {
+            "count": 2,
+            "delta": [
+              1036837357,
+              1091284758,
+              592009925,
+              1275649615
+            ],
+            "probability": 0.125
+          },
+          {
+            "count": 2,
+            "delta": [
+              1086854494,
+              3892949303,
+              3415830762,
+              430886602
+            ],
+            "probability": 0.125
+          },
+          {
+            "count": 2,
+            "delta": [
+              1554016424,
+              879442195,
+              1755784964,
+              741338162
+            ],
+            "probability": 0.125
+          },
+          {
+            "count": 2,
+            "delta": [
+              1927908410,
+              3220160804,
+              2933399320,
+              3381315045
+            ],
+            "probability": 0.125
+          },
+          {
+            "count": 2,
+            "delta": [
+              2098896811,
+              2135445697,
+              2375532387,
+              492993871
+            ],
+            "probability": 0.125
+          },
+          {
+            "count": 2,
+            "delta": [
+              2743343853,
+              131033910,
+              691846356,
+              3834620249
+            ],
+            "probability": 0.125
+          },
+          {
+            "count": 2,
+            "delta": [
+              3266384370,
+              2509804621,
+              2742545600,
+              692239126
+            ],
+            "probability": 0.125
+          },
+          {
+            "count": 2,
+            "delta": [
+              3538082793,
+              595777712,
+              74771642,
+              1145069170
+            ],
+            "probability": 0.125
+          }
+        ],
+        "heuristic_weight_min_max": [
+          254.0,
+          268.0
+        ],
+        "input_delta": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rounds": 4,
+        "whole128_bit_hull_enumerated": false
+      }
+    ],
+    "no_security_bits_conversion": true,
+    "synthetic_probability_control": {
+      "Markov_product_equals_independent_key_average": true,
+      "all15_nonzero_differences_16keys_16inputs": true,
+      "evidence": "exact_math",
+      "fixed_key_counterexamples": [
+        {
+          "actual_fixed_key_probability": 0.25,
+          "independent_intermediate_key_average": 0.125,
+          "input_delta": 1,
+          "output_delta": 2
+        },
+        {
+          "actual_fixed_key_probability": 0.125,
+          "independent_intermediate_key_average": 0.0625,
+          "input_delta": 1,
+          "output_delta": 3
+        },
+        {
+          "actual_fixed_key_probability": 0.25,
+          "independent_intermediate_key_average": 0.125,
+          "input_delta": 1,
+          "output_delta": 4
+        },
+        {
+          "actual_fixed_key_probability": 0.0,
+          "independent_intermediate_key_average": 0.125,
+          "input_delta": 1,
+          "output_delta": 6
+        },
+        {
+          "actual_fixed_key_probability": 0.0,
+          "independent_intermediate_key_average": 0.0625,
+          "input_delta": 1,
+          "output_delta": 7
+        },
+        {
+          "actual_fixed_key_probability": 0.125,
+          "independent_intermediate_key_average": 0.0625,
+          "input_delta": 1,
+          "output_delta": 8
+        }
+      ],
+      "synthetic_only": true
+    },
+    "exact_positive_controls": [
+      {
+        "result": "sat",
+        "solver": "Z3 5.4.1",
+        "certificate": null,
+        "externally_checked": false,
+        "solver_conditional": false,
+        "reason": null,
+        "raw_smt2_sha256": "83ef5b5fa07b5daef7689ef12651ecd82bcd17d4538f5c910efbb1dee8fa34e6",
+        "raw_smt2_bytes": 84013,
+        "compressed_bytes": 8169,
+        "archive": "exact_control-r1-t2.smt2.zlib",
+        "generation_and_serialization_seconds": 0.12506316100007098,
+        "solver_seconds": 0.01980859400009649,
+        "assignment": {
+          "left": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "right": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "left_output": [
+            4284803420,
+            3634224693,
+            3516008926,
+            226285778
+          ],
+          "right_output": [
+            4284803420,
+            3634232885,
+            3597797406,
+            226285778
+          ],
+          "master_key": "e72af28c7d4550a05f14b9924fa90cac10a9fb3f57efeca025168850af2e65c8",
+          "cost": 1,
+          "kind": "concrete two-state witness, fixed SHAKE master0"
+        },
+        "satisfies_all_recorded_constraints": true,
+        "kind": "exact_control",
+        "rounds": 1,
+        "threshold": 2,
+        "wall_seconds": 0.2226974519999203,
+        "solver_limit_seconds": 2,
+        "query_wall_ceiling_seconds": 90,
+        "quantification": "pinned plaintext0 and1, concrete SHAKE master0",
+        "actual_upper_bound": null,
+        "C_and_independent_Python_replayed": true,
+        "is_unpinned_optimization": false
+      },
+      {
+        "result": "sat",
+        "solver": "Z3 5.4.1",
+        "certificate": null,
+        "externally_checked": false,
+        "solver_conditional": false,
+        "reason": null,
+        "raw_smt2_sha256": "11fad7ac4388812220dce985e8d061fccf0d9ddefd835bc6adf7c0005f5bdc20",
+        "raw_smt2_bytes": 203464,
+        "compressed_bytes": 19684,
+        "archive": "exact_control-r2-t17.smt2.zlib",
+        "generation_and_serialization_seconds": 0.2104054440001164,
+        "solver_seconds": 0.07820795099996758,
+        "assignment": {
+          "left": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "right": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "left_output": [
+            977136371,
+            3033956026,
+            4023583207,
+            3288683110
+          ],
+          "right_output": [
+            3325940467,
+            3637929658,
+            3994748585,
+            761425583
+          ],
+          "master_key": "e72af28c7d4550a05f14b9924fa90cac10a9fb3f57efeca025168850af2e65c8",
+          "cost": 16,
+          "kind": "concrete two-state witness, fixed SHAKE master0"
+        },
+        "satisfies_all_recorded_constraints": true,
+        "kind": "exact_control",
+        "rounds": 2,
+        "threshold": 17,
+        "wall_seconds": 0.3696552229998815,
+        "solver_limit_seconds": 2,
+        "query_wall_ceiling_seconds": 90,
+        "quantification": "pinned plaintext0 and1, concrete SHAKE master0",
+        "actual_upper_bound": null,
+        "C_and_independent_Python_replayed": true,
+        "is_unpinned_optimization": false
+      }
+    ]
+  },
+  "status": "complete"
+}

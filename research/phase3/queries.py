@@ -22,7 +22,7 @@ def query(ctx,kind,rounds,threshold):
                'certificate':None,'externally_checked':False}
     value.update(kind=kind,rounds=rounds,threshold=threshold,wall_seconds=time.monotonic()-start,
                  solver_limit_seconds=limit,query_wall_ceiling_seconds=90,
-                 quantification='nonzero128-bit input and all free same-key schedules' if kind!='exact' else 'two plaintexts, concrete SHAKE master0',
+                 quantification='pinned plaintext0 and1, concrete SHAKE master0' if kind=='exact_control' else 'two plaintexts, concrete SHAKE master0' if kind=='exact' else 'nonzero128-bit input and all free same-key schedules',
                  actual_upper_bound=None)
     ctx.accept(f'{kind}-query:{rounds}:{threshold}')
     return value
