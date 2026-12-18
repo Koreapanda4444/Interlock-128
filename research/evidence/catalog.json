@@ -172,7 +172,7 @@
       "destination": "bench/run.py",
       "source_archived": true,
       "kind": "source",
-      "disposition": "unchanged"
+      "disposition": "refactored"
     },
     {
       "path": "cmake/Bench.cmake",

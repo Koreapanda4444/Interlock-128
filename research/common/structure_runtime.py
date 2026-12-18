@@ -6,6 +6,7 @@ from pathlib import Path as _Path
 _REPO_ROOT = _Path(__file__).resolve().parents[2]
 if str(_REPO_ROOT) not in _sys.path:
     _sys.path.insert(0, str(_REPO_ROOT))
+from research.common.layout import git_state
 from research.common.layout import resolve as _relocate, glob_paths as _glob_paths
 import importlib
 import importlib.metadata
@@ -59,10 +60,11 @@ class Context:
                 if path.name in ('progress_ko.md','report_ko.md','acceptance_ko.md'):continue
                 provenance['source_sha256'][path.relative_to(ROOT).as_posix()]=hashlib.sha256(_relocate(path).read_bytes()).hexdigest()
         provenance['source_manifest_sha256'] = digest(provenance['source_sha256'])
+        checkout = git_state(ROOT)
         self.report = {'status':'running','profile':self.profile,'registration_sha256':digest(self.registration),
             'baseline':frozen(),'provenance':provenance,'stages':{},'execution_complete':False,
-            'experiment_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
-            'source_worktree_dirty':bool(subprocess.check_output(['git','status','--porcelain'],cwd=ROOT,text=True).strip()),
+            'experiment_commit':checkout['git_head'],
+            'source_worktree_dirty':checkout['worktree_dirty'],
             'dependencies':{n:importlib.metadata.version(n) for n in ('numpy','scipy','psutil','z3-solver')}}
         self.flush()
     def accept(self, identity):

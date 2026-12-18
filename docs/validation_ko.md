@@ -52,11 +52,13 @@ Linux x86-64·GCC14.2·OpenSSL3.5.10·Python3.12.16에서 다음을 실행했다
 
 | 확인 | 결과 |
 | --- | --- |
-| 전체 연구 옵션 Release CTest | 40/40 통과 |
-| ASan·UBSan CTest | 39/39 통과 (`detect_leaks=0`) |
+| 전체 연구 옵션 Release CTest | 41/41 통과 |
+| ASan·UBSan CTest | 40/40 통과 (`detect_leaks=0`) |
 | Python 탐색을 차단한 라이브러리 전용 빌드·설치 | 통과 |
 | 원본 파일 size/SHA-256/Git blob·현 위치·규범 절 검사 | 통과 |
 | 실험 선택 CLI·원래 실행기 help | 통과 |
 | 증거·생산 코어 변조 거부 | 통과 |
 
 기본 LSan 실행은 세 저장소 모두 ptrace 환경의 fatal error로 실패했다. 따라서 위 sanitizer 결과를 로컬 누수 검사 통과로 표시하지 않는다. 원격 CI는 기존 누수 검사 설정을 유지한다. 설치 소비자와 KAT·독립 구현·오류/중첩 계약은 위 CTest에 포함된다.
+
+Git metadata가 없는 source archive에서도 benchmark를 실행할 수 있다. 실제 소스·binary 해시는 기록하고 `git_head`는null로 남긴다. 구조 실행기의 commit·worktree 상태도 Git정보가 없으면null로 기록한다. 상위의 무관한 Git저장소를 실행 소스로 오인하지 않는 회귀를 포함한다.

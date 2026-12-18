@@ -9,6 +9,13 @@ from pathlib import Path
 import platform
 import statistics
 import subprocess
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from research.common.layout import git_state
+
+
+def git_head(root):
+    return git_state(root)['git_head']
 
 
 def main(args):
@@ -49,7 +56,7 @@ def main(args):
     report["provenance"] = {
         "source_sha256": {p:hashlib.sha256((root/p).read_bytes()).hexdigest() for p in sorted(paths)},
         "driver_sha256": hashlib.sha256(args.driver.read_bytes()).hexdigest(),
-        "git_head": subprocess.check_output(["git","-C",str(root),"rev-parse","HEAD"],text=True).strip(),
+        "git_head": git_head(root),
         "command": [args.driver.name, *command[1:]],
     }
     report["environment"] = {"os":platform.platform(), "architecture":platform.machine(), "cpu":cpu,

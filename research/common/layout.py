@@ -78,6 +78,8 @@ def original_bytes(relative):
 def verify():
     """Verify original blobs, relocated evidence, and the live cipher/reference."""
     info = catalog()
+    archive = ROOT / 'research/evidence' / info['source_archive']
+    assert hashlib.sha256(archive.read_bytes()).hexdigest() == info['source_archive_sha256'], 'historical source archive changed'
     source = original_sources()
     evidence = live = archived = 0
     for row in info['records']:
@@ -155,3 +157,21 @@ def tool_sources():
     paths += list((ROOT / 'cmake').glob('*.cmake'))
     paths += [ROOT / 'CMakeLists.txt', ROOT / 'research/evidence/catalog.json']
     return sorted(set(paths))
+
+
+def git_state(root):
+    """Optional checkout metadata, without borrowing an enclosing repository."""
+    import subprocess
+    root = Path(root).resolve()
+    try:
+        lines = subprocess.check_output(
+            ['git', '-C', str(root), 'rev-parse', '--show-toplevel', 'HEAD'],
+            text=True, stderr=subprocess.DEVNULL).splitlines()
+        if len(lines) == 2 and Path(lines[0]).resolve() == root:
+            dirty = subprocess.check_output(
+                ['git', '-C', str(root), 'status', '--porcelain'],
+                text=True, stderr=subprocess.DEVNULL)
+            return {'git_head': lines[1], 'worktree_dirty': bool(dirty.strip())}
+    except (OSError, subprocess.CalledProcessError):
+        pass
+    return {'git_head': None, 'worktree_dirty': None}

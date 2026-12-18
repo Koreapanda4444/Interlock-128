@@ -8,7 +8,7 @@ from research.common import layout
 layout.verify()
 raw_read = Path.read_bytes
 rows = layout.catalog()['records']
-for row in [next(r for r in rows if not r['source_archived']), next(r for r in rows if r['path'].startswith('src/'))]:
+for row in [next(r for r in rows if not r['source_archived']), next(r for r in rows if r['path'].startswith('src/')), {'destination': 'research/evidence/' + layout.catalog()['source_archive']}]:
     target = layout.ROOT / row['destination']
     def corrupted(path):
         raw = raw_read(path)

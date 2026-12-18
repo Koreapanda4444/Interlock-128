@@ -13,6 +13,8 @@ set(INTERLOCK_BENCH_COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/be
 add_custom_target(bench COMMAND ${INTERLOCK_BENCH_COMMAND}
     --output ${CMAKE_CURRENT_BINARY_DIR}/bench/full.json DEPENDS interlock_bench VERBATIM)
 if(BUILD_TESTING)
+  add_test(NAME benchmark_provenance COMMAND ${Python3_EXECUTABLE}
+      ${CMAKE_CURRENT_SOURCE_DIR}/tests/test_bench_provenance.py)
   add_test(NAME benchmark_smoke COMMAND ${INTERLOCK_BENCH_COMMAND} --target-ms 1
       --output ${CMAKE_CURRENT_BINARY_DIR}/bench/smoke.json)
   set_tests_properties(benchmark_smoke PROPERTIES TIMEOUT 240)
