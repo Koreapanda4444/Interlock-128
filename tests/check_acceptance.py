@@ -3,6 +3,14 @@
 The caller separately verifies this commit against GitHub. This runner clones
 local objects without hard links; it never assumes network authentication.
 """
+
+# Allow direct script execution and qualified package imports from any working directory.
+import sys as _sys
+from pathlib import Path as _Path
+_REPO_ROOT = _Path(__file__).resolve().parents[1]
+if str(_REPO_ROOT) not in _sys.path:
+    _sys.path.insert(0, str(_REPO_ROOT))
+from research.common.layout import resolve as _relocate, command_arg as _command_arg
 import argparse
 import datetime
 import hashlib
@@ -16,27 +24,27 @@ import time
 
 
 def sha(path):
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+    return hashlib.sha256(_relocate(path).read_bytes()).hexdigest()
 
 
 def main(args):
     source, work = args.source.resolve(), args.work.resolve()
     if not work.is_relative_to(source) or not work.relative_to(source).parts[0].startswith("build"):
         raise ValueError("work must be a new child of an ignored build* directory")
-    if work.exists():
+    if _relocate(work).exists():
         raise ValueError("acceptance directory already exists; choose a fresh path")
-    work.mkdir(parents=True)
+    _relocate(work).mkdir(parents=True)
     report = {"status":"running","started_at_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),
               "host":platform.platform(),"driver_sha256":sha(Path(__file__)),"commands":[],
               "clone_method":"git clone --no-hardlinks --no-checkout from local objects; remote SHA checked separately through GitHub"}
     def flush():
-        args.output.parent.mkdir(parents=True,exist_ok=True)
-        args.output.write_text(json.dumps(report,indent=2,sort_keys=True)+"\n",encoding="utf-8")
+        _relocate(args.output.parent).mkdir(parents=True, exist_ok=True)
+        _relocate(args.output).write_text(json.dumps(report, indent=2, sort_keys=True) + '\n', encoding='utf-8')
     def run(label, command, env=None, allowed=(0,), timeout=1500):
         start=time.monotonic()
-        result=subprocess.run([str(x) for x in command],capture_output=True,text=True,env=env,timeout=timeout)
+        result=subprocess.run([str(_command_arg(x)) for x in command],capture_output=True,text=True,env=env,timeout=timeout)
         log=work/(label+".log")
-        log.write_text(result.stdout+result.stderr,encoding="utf-8")
+        _relocate(log).write_text(result.stdout + result.stderr, encoding='utf-8')
         entry={"check":label,"returncode":result.returncode,"elapsed_seconds":round(time.monotonic()-start,6),
                "log_sha256":sha(log)}
         if "ctest" in label:
@@ -44,7 +52,7 @@ def main(args):
             if match: entry["tests_passed"]=int(match[1])
         report["commands"].append(entry)
         flush()
-        print(label+": exit "+str(result.returncode),flush=True)
+        print(label+": exit "+str(_command_arg(result.returncode)),flush=True)
         if result.returncode not in allowed:
             raise RuntimeError(f"{label} failed; see {log}")
         return result
@@ -65,10 +73,10 @@ def main(args):
         run("release-ctest",[ctest,"--test-dir",release,"-C","Release","--output-on-failure"])
         for target in ("check-differential","research-smoke","research-full","bench"):
             run(target,[args.cmake,"--build",release,"--config","Release","--target",target])
-        research=json.loads((release/"research/full.json").read_text())
+        research=json.loads(_relocate(release / 'research/full.json').read_text())
         if research["status"] != "complete" or not all(v["status"] == "complete" for v in research["experiments"].values()):
             raise AssertionError("full research incomplete")
-        original=json.loads((checkout/"research/results/full-baseline.json").read_text())
+        original=json.loads(_relocate(checkout / 'research/results/full-baseline.json').read_text())
         for stage in ("harness","recovery","constraints","components"):
             if research["experiments"][stage]["data"] != original["experiments"][stage]["data"]:
                 raise AssertionError("exact/recovery results changed: "+stage)
@@ -80,11 +88,11 @@ def main(args):
                 raise AssertionError("holdout changed: "+field)
         report["research"]={"status":"complete","stages":list(research["experiments"]),
                             "data_matches_registered_baseline":True,"report_sha256":sha(release/"research/full.json")}
-        audit=json.loads((checkout/"docs/audit_gcc14_x86_64.json").read_text())
+        audit=json.loads(_relocate(checkout / 'docs/audit_gcc14_x86_64.json').read_text())
         report["core_source_sha256"]={name:sha(checkout/name) for name in audit["source_sha256"]}
         if report["core_source_sha256"] != audit["source_sha256"]:
             raise AssertionError("product core changed since reviewed baseline")
-        benchmark=json.loads((release/"bench/full.json").read_text())
+        benchmark=json.loads(_relocate(release / 'bench/full.json').read_text())
         if (benchmark["status"] != "complete" or len(benchmark["rows"]) != 33
             or any(len(r["samples"]) < 5 for r in benchmark["rows"])):
             raise AssertionError("benchmark incomplete")
@@ -124,11 +132,11 @@ def main(args):
         report["scope"]="spec9.1 commands and local acceptance; remote CI and licensing recorded separately; no cryptographic approval"
     except Exception as exc:
         report["status"]="failed"
-        report["error"]=str(exc)
+        report["error"]=str(_command_arg(exc))
         flush()
         raise
     flush()
-    print(json.dumps({"status":report["status"],"commit":report["commit"],"output":str(args.output)}),flush=True)
+    print(json.dumps({"status":report["status"],"commit":report["commit"],"output":str(_command_arg(args.output))}),flush=True)
 
 
 if __name__ == "__main__":

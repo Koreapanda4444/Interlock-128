@@ -4,85 +4,50 @@
 
 ## Overview
 
-Interlock-128 is an experimental block cipher with 128-bit blocks, a 256-bit key and 28 rounds. This repository contains its C11 implementation, an independent Python reference, bounded cryptanalysis and reproducible measurements. The [Korean specification](docs/spec_ko.md) is normative.
-
-The repository includes reduced-round attack experiments and structural analysis across all 28 rounds. The results and unresolved questions are scoped by their models; they do not establish full-round security or approval for protecting real secrets.
+Interlock-128 is a 128-bit block cipher with a 256-bit key and 28 rounds. This repository contains its normative definition, implementation, independent verification, analysis tools and preserved experimental evidence. It is a research project; full-round security and suitability for commercial use have not been established.
 
 ## Implementation
 
-The public header, [`interlock.h`](include/interlock.h), provides an opaque key context and fixed 28-round encryption/decryption. Key expansion uses OpenSSL SHAKE256 with the specified domain and little-endian serialization.
+C11 and OpenSSL 3 implement the fixed public cipher, immutable key contexts and checked block encryption/decryption. Exact in-place operation is supported; errors preserve output. The public header is `include/interlock.h`.
 
-The API checks lengths, output capacity and partial overlap, supports exact in-place processing, and preserves caller outputs on failure. Contexts own their expanded keys and cleanse them before release. Independent calls can share an immutable live context. The [API guide](docs/api_ko.md) defines ownership, error priority and buffer contracts.
-
-Reduced-round and free-subkey interfaces belong to private validation/research targets and are absent from the installed library. The public API processes individual blocks; it provides no authentication or encryption mode.
+The library uses C11, CMake 3.20+ and OpenSSL 3. Python 3.11+ supports tests and research; the recorded research environment uses Python 3.12. A library-only build does not need Python or solvers. Research interfaces and comparison candidates are excluded from the installed public library.
 
 ## Research results
 
-| Phase | Verified results |
-| --- | --- |
-| First | Component identities and inverse checks, one-round recovery of two expanded subkey words, and bounded differential, linear and structural experiments. |
-| Second | Exact bit-vector checks and concrete counterexamples to extending the earlier low-round property; recovery of one 32-bit round-two expanded subkey word using 512 chosen-plaintext queries per key on 32 test keys; independent reproduction of a two-round boomerang observation under encryption/decryption oracle access. |
-| Third | All-round structural lower bounds (28R: 40 differential activity units and 14 FS linear units), forward/inverse degree bounds, and 2,000 exhaustive restricted-space ANFs. Registered monomial/join analyses produced no new attack candidate; bounded solver questions remain unresolved. |
+- Reduced-round external transcripts recover expanded subkey words at one and two rounds. The two-round 32-bit recovery succeeded on 32 actual schedules with 512 chosen-plaintext queries per key; this is not master-key recovery.
+- Differential and linear support relaxations give 28-round costs of 40 and 14 active FS units respectively. The linear result bounds one specified Walsh expansion term, not the full hull or security bits.
+- Exact ANFs cover 2,000 registered subspaces (8,038,400 blocks). The observed 28-round degrees on 16-variable spaces are 15–16.
+- Registered higher-round candidates were not confirmed; 20 structural solver questions remain unresolved. The full-round attack gate was not met.
 
-Registered differential/linear candidates at 4, 5, 6 and 8 rounds did not reproduce the specified effect on confirmation samples. No candidate met the gate for a 28-round attack experiment, so that experiment was not run. Subkey recovery is not master-key recovery.
-
-The [third-phase report](docs/phase3/report_ko.md) explains the bound definitions, exact ANFs, unresolved queries and [evidence manifest](research/phase3/results/manifest.json). Activity counts are not full-cipher probabilities or security bits.
-
-The [second-phase report](docs/phase2/report_ko.md) links the equations, exact query assumptions, raw counts, witnesses and resource records. The [stored summary](research/phase2/results/full-summary.json) binds stage records and observation hashes. First-phase evidence remains in [`research/results/`](research/results/). Scalar optimization measurements did not justify replacing the original core; the [benchmark report](docs/benchmark_ko.md) records the decision and comparison conditions.
+The [integrated analysis](docs/cryptanalysis_ko.md) connects claims to assumptions, proofs, raw counts and unresolved outcomes. Detailed research documents are in Korean.
 
 ## Build and usage
 
-Requires CMake 3.20+, a C11 compiler and OpenSSL 3.x development files. Tests require Python 3.11+; the library itself does not.
-
 ```sh
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON
-cmake --build build --config Release --parallel 4
+cmake --build build --config Release --parallel 2
 ctest --test-dir build -C Release --output-on-failure
 ```
 
-To install only the public library:
+Use `-DBUILD_TESTING=OFF` for a library-only build. `cmake --install build --config Release --prefix /your/prefix` installs the public library and CMake package. Consumers use `find_package(Interlock128 CONFIG REQUIRED)` and link `Interlock128::interlock`. See the [API](docs/api_ko.md) for ownership, buffers, errors and examples.
+
+## Verification and reproducibility
 
 ```sh
-cmake -S . -B build-lib -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=OFF
-cmake --build build-lib --config Release
-cmake --install build-lib --config Release --prefix /your/prefix
-```
-
-Consumers use `find_package(Interlock128 CONFIG REQUIRED)` and `Interlock128::interlock`. The [standalone consumer](tests/consumer/consumer.c) demonstrates context lifetime, encryption/decryption and a fixed known-answer check. The installed package locates OpenSSL as an external dependency.
-
-Optional targets are enabled explicitly:
-
-```sh
-python -m pip install -r research/phase2/requirements.txt -r research/phase3/requirements.txt
-cmake -S . -B build-research -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=ON -DCRYPTO_BUILD_PHASE2=ON -DCRYPTO_BUILD_PHASE3=ON -DCRYPTO_BUILD_BENCHMARKS=ON
-cmake --build build-research --config Release --parallel 4
+python -m pip install -r research/requirements.txt
+cmake -S . -B build-research -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=ON -DCRYPTO_BUILD_BENCHMARKS=ON -DCRYPTO_BUILD_EXACT_RESEARCH=ON -DCRYPTO_BUILD_STRUCTURAL_RESEARCH=ON
+cmake --build build-research --config Release --parallel 2
 ctest --test-dir build-research -C Release --output-on-failure
-cmake --build build-research --config Release --target phase2-smoke
-cmake --build build-research --config Release --target phase3-smoke
-cmake --build build-research --config Release --target phase3-verify
+python -m research list
+python -m research verify
 ```
 
-Research and benchmark options default to OFF. Pinned scientific Python/Z3 packages are research dependencies only. Recorded full-run and measurement commands are in the [build guide](docs/build_ko.md) and [research report](docs/phase2/report_ko.md); outputs are written under the build directory.
+Research options default to OFF. `python -m research run EXPERIMENT --help` selects an existing runner without changing its registered inputs or budgets. Smoke checks and archived evidence replay do not repeat full research campaigns.
 
-## Verification
-
-Checks cover fixed KATs, independent C/Python comparison of 1,024 cases across all 29 prefixes, key schedules, failure injection, buffer/ownership contracts, concurrency and deterministic fuzzing. Installation tests relocate the prefix and build an external consumer, including checks for private-symbol isolation. Second-phase checks verify the frozen baseline, model agreement, attack boundaries and stored evidence integrity.
-
-For Linux GCC/Clang memory checks:
-
-```sh
-cmake -S . -B build-sanitize -DCMAKE_BUILD_TYPE=Debug -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=ON -DCRYPTO_ENABLE_SANITIZERS=ON
-cmake --build build-sanitize --parallel 4
-ctest --test-dir build-sanitize --output-on-failure
-```
-
-[GitHub Actions](https://github.com/Koreapanda4444/Interlock-128/actions) runs Linux GCC/Clang, macOS and Windows checks, Linux sanitizers with leak detection, and separate pinned second-phase and third-phase regression jobs. A local environment that blocks LeakSanitizer process inspection cannot provide a leak-check result; that limitation is documented separately from ASan/UBSan results.
+Tools and results are organized by subject under `research/`; shared execution and provenance code lives in `research/common`. The [evidence catalog](research/evidence/catalog.json) records original paths, sizes, SHA-256 and Git blobs alongside current locations. Immutable results, registrations and historical identifiers retain their original bytes. The source archive preserves hash-bound original source and methodology; it is distinct from the refactored active tools. Existing checkpoints may only resume with matching identities.
 
 ## Documentation
 
-- [Specification](docs/spec_ko.md) · [API](docs/api_ko.md) · [Build and installation](docs/build_ko.md)
-- [First-phase findings](docs/security_ko.md) · [Second-phase report](docs/phase2/report_ko.md) · [Research protocol](docs/phase2/protocol_ko.md)
-- [Validation](docs/validation_ko.md) · [Sanitizer scope](docs/sanitizers_ko.md) · [Implementation review](docs/implementation_audit_ko.md)
-- [Measurements](docs/benchmark_ko.md) · [Research handoff](docs/handoff_ko.md) · [Second-phase acceptance](docs/phase2/acceptance_ko.md)
-
-Detailed research documents remain in Korean. The owner has not selected a distribution license. OpenSSL is an external dependency with its own license.
+- [Normative specification](docs/spec_ko.md) · [API](docs/api_ko.md) · [Implementation](docs/implementation_ko.md)
+- [Cryptanalysis](docs/cryptanalysis_ko.md) · [Security assessment](docs/security_ko.md)
+- [Methodology](docs/research-methodology_ko.md) · [Build and verification](docs/validation_ko.md) · [Performance](docs/performance_ko.md)

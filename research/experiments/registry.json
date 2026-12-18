@@ -1,0 +1,7 @@
+{
+  "statistical": "research.experiments.statistical_suite",
+  "reduced-round": "research.experiments.reduced_round_suite",
+  "structural": "research.experiments.structure_suite",
+  "structure-evidence": "research.evidence.verify_structure",
+  "query-archives": "research.evidence.verify_queries"
+}

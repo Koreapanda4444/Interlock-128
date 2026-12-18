@@ -3,6 +3,14 @@
 The candidate is generated below build/, never added to the product or installed.
 Results, successful regressions and raw timing samples decide whether it helps.
 """
+
+# Allow direct script execution and qualified package imports from any working directory.
+import sys as _sys
+from pathlib import Path as _Path
+_REPO_ROOT = _Path(__file__).resolve().parents[1]
+if str(_REPO_ROOT) not in _sys.path:
+    _sys.path.insert(0, str(_REPO_ROOT))
+from research.common.layout import resolve as _relocate, glob_paths as _glob_paths, command_arg as _command_arg
 import argparse
 import hashlib
 import io
@@ -15,20 +23,20 @@ import time
 
 
 def run(command, log, timeout=1500):
-    command = [str(x) for x in command]
+    command = [str(_command_arg(x)) for x in command]
     result = subprocess.run(command, text=True, capture_output=True, timeout=timeout)
-    log.write_text(result.stdout+result.stderr, encoding="utf-8")
+    _relocate(log).write_text(result.stdout + result.stderr, encoding='utf-8')
     if result.returncode:
         raise RuntimeError(f"exit {result.returncode}: {command}; see {log}")
     return result.stdout
 
 
 def digest(path):
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+    return hashlib.sha256(_relocate(path).read_bytes()).hexdigest()
 
 
 def extract_archive(data, destination):
-    with tarfile.open(fileobj=io.BytesIO(data)) as tree:
+    with _relocate(tarfile).open(fileobj=io.BytesIO(data)) as tree:
         for member in tree.getmembers():
             if not (member.isfile() or member.isdir()) or not (destination/member.name).resolve().is_relative_to(destination.resolve()):
                 raise ValueError("archive contains unsupported entry or escaping path")
@@ -48,17 +56,17 @@ def main(args):
     if (not work.is_relative_to(root) or not work.name.startswith("scalar-")
         or not work.relative_to(root).parts[0].startswith("build")):
         raise ValueError("work must be a new scalar-* directory below this repository's build directory")
-    if work.exists():
+    if _relocate(work).exists():
         raise ValueError("work already exists; choose a fresh path to preserve evidence")
-    work.mkdir(parents=True)
+    _relocate(work).mkdir(parents=True)
     started = time.monotonic()
-    head = subprocess.check_output(["git","-C",str(root),"rev-parse","HEAD"],text=True).strip()
-    archive = subprocess.check_output(["git","-C",str(root),"archive","HEAD"])
+    head = subprocess.check_output(["git","-C",str(_command_arg(root)),"rev-parse","HEAD"],text=True).strip()
+    archive = subprocess.check_output(["git","-C",str(_command_arg(root)),"archive","HEAD"])
     candidate = work/"candidate-source"
-    candidate.mkdir()
+    _relocate(candidate).mkdir()
     extract_archive(archive, candidate)
     source = candidate/"src/interlock.c"
-    original = source.read_text()
+    original = _relocate(source).read_text()
     start = original.index("    uint32_t y0 =")
     stop = original.index("    return y0",start)
     replacement = '''    uint32_t t01 = x0 & x1, t12 = x1 & x2, t03 = x0 & x3;
@@ -69,7 +77,7 @@ def main(args):
     uint32_t y2 = lanes ^ t01 ^ x2 ^ x3 ^ t03 ^ t13 ^ t013 ^ t023;
     uint32_t y3 = lanes ^ x0 ^ x1 ^ t12 ^ t012 ^ x3 ^ t013 ^ t023;
 '''
-    source.write_text(original[:start]+replacement+original[stop:])
+    _relocate(source).write_text(original[:start] + replacement + original[stop:])
     report = {"status":"running","base_commit":head,"experiment":"explicit shared ANF monomials in scalar PRESENT substitution",
               "candidate_source_sha256":digest(source),"baseline_source_sha256":digest(root/"src/interlock.c"),
               "adoption_rule":"consider only if every paired 1MiB encryption AND decryption median improves at least 5%, full regressions agree, and machine code actually differs; no auto-adoption",
@@ -82,14 +90,14 @@ def main(args):
         print(f"{name}: configuring and running full regressions",flush=True)
         run([args.cmake,"-S",src,"-B",build,"-DCMAKE_BUILD_TYPE=Release","-DBUILD_TESTING=ON",
              "-DCRYPTO_BUILD_RESEARCH=ON","-DCRYPTO_BUILD_BENCHMARKS=ON"],work/(name+"-configure.log"))
-        compiler_file = next((build/"CMakeFiles").glob("*/CMakeCCompiler.cmake"))
-        metadata = compiler_file.read_text()
+        compiler_file = next(_glob_paths(build / 'CMakeFiles', '*/CMakeCCompiler.cmake', recursive=False))
+        metadata = _relocate(compiler_file).read_text()
         compilers[name] = tuple(re.search(r'set\(CMAKE_C_COMPILER_'+field+r' "([^"\n]+)"\)',metadata)[1] for field in ("ID","VERSION"))
         run([args.cmake,"--build",build,"-j","4"],work/(name+"-build.log"))
         ctest = args.cmake.with_name("ctest")
         run([ctest,"--test-dir",build,"--output-on-failure"],work/(name+"-ctest.log"))
         run([args.cmake,"--build",build,"--target","research-full"],work/(name+"-research.log"))
-        research = json.loads((build/"research/full.json").read_text())
+        research = json.loads(_relocate(build / 'research/full.json').read_text())
         if research["status"] != "complete" or not all(x["status"] == "complete" for x in research["experiments"].values()):
             raise AssertionError("full research incomplete")
         text_path = work/(name+"-text.bin")
@@ -99,8 +107,8 @@ def main(args):
             "full_research":"all six registered stages complete", "research_elapsed_seconds":research["elapsed_seconds"],
             "research_report_sha256":digest(build/"research/full.json"),"product_text_sha256":digest(text_path),
             "core_source_sha256":research["provenance"]["core_source_sha256"]}
-    before = json.loads((builds["baseline"]/"research/full.json").read_text())
-    after = json.loads((builds["candidate"]/"research/full.json").read_text())
+    before = json.loads(_relocate(builds['baseline'] / 'research/full.json').read_text())
+    after = json.loads(_relocate(builds['candidate'] / 'research/full.json').read_text())
     if invariants(before) != invariants(after):
         raise AssertionError("research invariants/counts differ")
     report["full_research_data_identical"] = True
@@ -114,7 +122,7 @@ def main(args):
                  "--driver",build/"interlock_bench","--build-dir",build,"--compiler-id",compilers[name][0],
                  "--compiler-version",compilers[name][1],"--config","Release","--target-ms","20",
                  "--output",output],work/f"{name}-timing-{pair}.log",240)
-            timing = json.loads(output.read_text())
+            timing = json.loads(_relocate(output).read_text())
             report["runs"].append({"pair":pair,"variant":name,
                 "rows":[r for r in timing["rows"] if r["backend"] == "Interlock-128"],
                 "driver_sha256":timing["provenance"]["driver_sha256"],"environment":timing["environment"],
@@ -135,8 +143,8 @@ def main(args):
     report["limits"] = "one GCC14 x86_64 shared-host scalar experiment, no affinity/frequency control; no proof across compilers/platforms; candidate kept only below ignored build/"
     report["elapsed_seconds"] = round(time.monotonic()-started,6)
     report["status"] = "complete"
-    args.output.parent.mkdir(parents=True,exist_ok=True)
-    args.output.write_text(json.dumps(report,indent=2,sort_keys=True)+"\n",encoding="utf-8")
+    _relocate(args.output.parent).mkdir(parents=True, exist_ok=True)
+    _relocate(args.output).write_text(json.dumps(report, indent=2, sort_keys=True) + '\n', encoding='utf-8')
     print(json.dumps({k:report[k] for k in ("status","decision","product_text_identical","meets_timing_rule","elapsed_seconds")}),flush=True)
 
 
